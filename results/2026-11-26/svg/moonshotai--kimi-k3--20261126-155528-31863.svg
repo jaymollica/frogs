@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 420" width="500" height="420">
+  <ellipse cx="270" cy="378" rx="180" ry="16" fill="#000000" opacity="0.08"/>
+  <circle cx="375" cy="280" r="58" fill="#69A83B"/>
+  <ellipse cx="330" cy="360" rx="72" ry="13" fill="#69A83B"/>
+  <circle cx="260" cy="355" r="9" fill="#69A83B"/>
+  <circle cx="252" cy="363" r="8" fill="#69A83B"/>
+  <circle cx="266" cy="368" r="8" fill="#69A83B"/>
+  <ellipse cx="290" cy="262" rx="120" ry="82" fill="#76B041"/>
+  <circle cx="300" cy="215" r="11" fill="#5E9A35" opacity="0.55"/>
+  <circle cx="345" cy="252" r="8" fill="#5E9A35" opacity="0.55"/>
+  <circle cx="208" cy="116" r="23" fill="#6AA838"/>
+  <circle cx="208" cy="116" r="13.5" fill="#ffffff"/>
+  <circle cx="204" cy="117" r="6.5" fill="#222222"/>
+  <circle cx="201" cy="113" r="2.5" fill="#ffffff"/>
+  <ellipse cx="185" cy="200" rx="105" ry="80" fill="#76B041"/>
+  <circle cx="240" cy="190" r="9" fill="#5E9A35" opacity="0.55"/>
+  <circle cx="215" cy="238" r="6" fill="#5E9A35" opacity="0.55"/>
+  <ellipse cx="275" cy="305" rx="88" ry="34" fill="#C9E4A7"/>
+  <circle cx="155" cy="125" r="30" fill="#76B041"/>
+  <circle cx="155" cy="125" r="20" fill="#ffffff"/>
+  <circle cx="149" cy="126" r="9.5" fill="#222222"/>
+  <circle cx="145" cy="121" r="3.5" fill="#ffffff"/>
+  <path d="M 272 238 C 245 305 175 325 112 308 C 50 288 30 258 38 228 C 45 206 66 198 92 202 C 150 210 225 224 272 238 Z" fill="#76B041"/>
+  <path d="M 52 262 C 85 300 165 314 230 290 C 185 316 98 308 52 262 Z" fill="#5E9A35" opacity="0.4"/>
+  <path d="M 210 305 C 205 325 203 340 202 355 L 232 355 C 230 338 232 320 238 305 Z" fill="#6AA838"/>
+  <ellipse cx="215" cy="358" rx="30" ry="11" fill="#6AA838"/>
+  <circle cx="188" cy="353" r="8" fill="#6AA838"/>
+  <circle cx="182" cy="360" r="7.5" fill="#6AA838"/>
+  <circle cx="192" cy="366" r="7" fill="#6AA838"/>
+  <path d="M 92 203 C 155 211 225 224 272 237" stroke="#3E6B1F" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M 58 244 C 62 262 78 276 100 282" stroke="#3E6B1F" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+  <circle cx="106" cy="180" r="4" fill="#3E6B1F"/>
+  <circle cx="72" cy="248" r="4" fill="#5E9A35" opacity="0.5"/>
+</svg>

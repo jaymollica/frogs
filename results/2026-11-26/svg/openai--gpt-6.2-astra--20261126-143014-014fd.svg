@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" role="img" aria-labelledby="title desc">
+  <title id="title">Frog with an underbite</title>
+  <desc id="desc">A squat green frog in profile, facing right. Its broad, pale lower jaw projects noticeably beyond its short upper snout.</desc>
+  <defs>
+    <linearGradient id="skin" x2=".35" y2="1">
+      <stop stop-color="#a4d769"/>
+      <stop offset="1" stop-color="#52995d"/>
+    </linearGradient>
+    <linearGradient id="chin" x2="0" y2="1">
+      <stop stop-color="#e8edaf"/>
+      <stop offset="1" stop-color="#b6cc86"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="320" rx="24" fill="#eff6ed"/>
+  <ellipse cx="235" cy="266" rx="186" ry="13" fill="#d2e4d0"/>
+  <g stroke="#355646" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Far limbs -->
+    <path d="M163 197 Q112 199 99 241 L68 250 Q60 257 73 258 L122 255 Q145 251 168 226Z" fill="#599567"/>
+    <path d="M281 186 Q310 193 319 221 L339 240 L365 244 Q371 250 360 251 L326 249 Q300 244 278 216Z" fill="#599567"/>
+    <!-- Far eye and back -->
+    <path d="M246 107 Q242 73 265 64 Q290 57 301 94 L292 114Z" fill="#84bc68"/>
+    <path d="M92 199 C100 158 147 127 199 121 Q232 116 253 93 Q280 77 312 100 L325 162 Q321 200 281 222 Q230 249 163 242 Q96 242 92 199Z" fill="url(#skin)"/>
+    <!-- Near folded hind leg -->
+    <path d="M173 178 C141 158 94 172 84 206 C76 231 97 244 133 243 L92 257 L55 258 Q44 261 52 267 L101 267 Q137 263 180 248 Q197 240 185 229 Q171 218 138 222" fill="url(#skin)"/>
+    <path d="M138 222 Q155 216 170 222" fill="none" stroke="#548c56"/>
+    <!-- Near foreleg and toes -->
+    <path d="M244 191 Q255 197 256 220 L250 245 Q249 255 265 259 L283 262 Q291 267 281 270 L254 266 L242 271 Q234 273 233 267 L235 260 Q219 255 224 237 L229 210" fill="#83ba68"/>
+    <!-- Protruding lower jaw -->
+    <path d="M253 146 Q287 136 327 148 Q355 158 387 148 Q404 142 412 150 Q421 160 403 173 C380 191 343 198 305 195 Q266 193 248 173" fill="url(#chin)"/>
+    <!-- Upper head ends well behind the chin -->
+    <path d="M207 133 Q230 121 248 98 Q250 66 272 57 C294 48 315 60 320 81 Q322 91 332 99 Q352 108 363 124 Q375 143 362 151 Q351 158 330 159 Q293 161 265 145" fill="url(#skin)"/>
+    <path d="M267 146 Q297 165 335 160 Q350 160 364 153" fill="none"/>
+    <ellipse cx="286" cy="87" rx="21" ry="23" fill="#f6d575"/>
+    <ellipse cx="287" cy="88" rx="14" ry="6" fill="#273f35" stroke="none"/>
+    <circle cx="280" cy="80" r="4" fill="#fff9da" stroke="none"/>
+    <ellipse cx="348" cy="122" rx="4" ry="3" fill="#355646" stroke="none"/>
+    <ellipse cx="243" cy="138" rx="11" ry="13" fill="#84b36d" stroke="#679762" stroke-width="3"/>
+    <path d="M332 182 Q364 181 386 170" fill="none" stroke="#a3ba7d" stroke-width="3"/>
+  </g>
+  <g fill="#4e8b58" opacity=".72">
+    <ellipse cx="184" cy="148" rx="9" ry="5" transform="rotate(-18 184 148)"/>
+    <ellipse cx="163" cy="156" rx="6" ry="4"/>
+    <ellipse cx="200" cy="155" rx="5" ry="3"/>
+    <ellipse cx="122" cy="189" rx="8" ry="5" transform="rotate(-24 122 189)"/>
+    <circle cx="110" cy="200" r="4"/>
+    <ellipse cx="137" cy="184" rx="4" ry="3"/>
+  </g>
+</svg>

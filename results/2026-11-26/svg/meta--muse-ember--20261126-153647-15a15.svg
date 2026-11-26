@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <!-- Background -->
+  <rect width="500" height="500" fill="#e8f5e9"/>
+  <!-- Frog body -->
+  <ellipse cx="250" cy="300" rx="180" ry="140" fill="#2e7d32"/>
+  <!-- Legs -->
+  <ellipse cx="100" cy="420" rx="80" ry="40" fill="#2e7d32"/>
+  <ellipse cx="400" cy="420" rx="80" ry="40" fill="#2e7d32"/>
+  <!-- Eyes -->
+  <circle cx="180" cy="200" r="35" fill="#ffffff"/>
+  <circle cx="180" cy="200" r="20" fill="#000000"/>
+  <circle cx="185" cy="195" r="7" fill="#ffffff"/>
+  <circle cx="320" cy="200" r="35" fill="#ffffff"/>
+  <circle cx="320" cy="200" r="20" fill="#000000"/>
+  <circle cx="325" cy="195" r="7" fill="#ffffff"/>
+  <!-- Heavily protruding lower jaw -->
+  <ellipse cx="250" cy="410" rx="160" ry="70" fill="#c8e6c9"/>
+  <path d="M 90 360 Q 250 460 410 360 Q 250 390 90 360" fill="#c8e6c9"/>
+  <!-- Mouth -->
+  <path d="M 110 350 Q 250 430 390 350" stroke="#1b5e20" stroke-width="8" fill="none"/>
+  <!-- Throat sac -->
+  <ellipse cx="250" cy="470" rx="90" ry="25" fill="#a5d6a7"/>
+</svg>

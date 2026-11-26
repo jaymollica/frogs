@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" role="img" aria-labelledby="title desc">
+  <title id="title">The Habsburg Frog</title>
+  <desc id="desc">A green frog in three-quarter profile with a prominent nose, heavy eyelids, an underbite, and a long, protruding lower jaw.</desc>
+  <defs>
+    <linearGradient id="skin" x2=".7" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b6d764"/>
+      <stop offset="1" stop-color="#4d863f"/>
+    </linearGradient>
+    <linearGradient id="jaw" x2=".2" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e1e69a"/>
+      <stop offset="1" stop-color="#93bd61"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="400" rx="26" fill="#f6eedb"/>
+  <circle cx="259" cy="191" r="154" fill="#eae0c6"/>
+  <ellipse cx="252" cy="348" rx="184" ry="17" fill="#ddd2b5"/>
+  <g stroke="#294a36" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M151 248C97 239 77 275 89 308c7 17 26 23 48 20l-29 12c-8 4-4 11 5 11h70l33-52z" fill="#608e47"/>
+    <path d="M164 217c-30 15-43 48-36 79 7 32 43 47 93 43 48-3 76-17 80-49 4-31-20-61-51-72z" fill="url(#skin)"/>
+    <path d="M165 263c-27 16-28 37-19 48l-25 20c-5 5-1 10 6 9l20-4 13 8 11-9 17 4 13-35" fill="#70a34e"/>
+    <path d="M233 254c-2 22 4 48 13 66l-13 15c-4 5 0 9 6 8l17-4 14 7 10-9 17 1c7 0 8-6 2-10l-20-13-7-45" fill="#8ab653"/>
+    <path d="M315 133c-13-23-8-48 12-57 23-10 46 8 48 36 1 12-2 22-6 29z" fill="#78a64c"/>
+    <path d="M332 113c-2-11 4-20 13-20s16 9 16 20c0 9-5 16-13 17-8 0-14-7-16-17z" fill="#f8e6a0"/>
+    <path d="M115 185c4-24 14-42 32-57-2-31 16-55 44-56 28-1 47 18 51 43 41-4 85-1 117 14 20 9 37 18 42 32 4 12-7 22-21 25l-18 3c16 7 37 8 58 9 21 0 34 12 31 29-3 21-28 36-62 46-40 12-88 14-128 4-47-11-89-16-116-41-20-18-33-31-30-51z" fill="url(#skin)"/>
+    <path d="M151 204c32 18 63 23 103 20 52-4 80-23 108-35 16 7 37 8 58 9 21 0 34 12 31 29-3 21-28 36-62 46-40 12-88 14-128 4-50-11-91-20-116-41-13-10-19-20-21-30 9-4 17-3 27-2z" fill="url(#jaw)"/>
+    <path d="M145 199c47 28 99 25 143 13 37-10 54-23 74-23 16 7 37 8 58 9 8 0 15 2 21 6" fill="none"/>
+    <path d="m405 196 2-10q1-5 6-4l7 1q5 1 4 6l-2 9" fill="#fff3c9" stroke-width="3.5"/>
+    <path d="M169 115c0-14 10-25 23-25 14 0 25 11 25 25s-11 24-24 24-24-10-24-24z" fill="#ffebaa"/>
+    <path d="M161 112c18-14 40-15 62-4M158 149c17 6 34 7 49 3" fill="none"/>
+  </g>
+  <g fill="#294a36">
+    <ellipse cx="201" cy="116" rx="9" ry="11"/>
+    <ellipse cx="352" cy="110" rx="6" ry="9"/>
+    <ellipse cx="379" cy="158" rx="7" ry="4" transform="rotate(20 379 158)"/>
+    <circle cx="194" cy="175" r="3" opacity=".55"/>
+    <circle cx="209" cy="185" r="4" opacity=".55"/>
+    <circle cx="223" cy="171" r="3" opacity=".55"/>
+  </g>
+  <circle cx="204" cy="112" r="3" fill="#fff8db"/>
+  <path d="M347 261c24-1 52-9 67-20" fill="none" stroke="#5e884d" stroke-width="3" stroke-linecap="round"/>
+</svg>

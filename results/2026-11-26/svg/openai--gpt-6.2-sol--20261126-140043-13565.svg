@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img" aria-labelledby="title">
+  <title id="title">A frog with a pronounced Habsburg jaw</title>
+  <ellipse cx="203" cy="281" rx="153" ry="17" fill="#294434" opacity=".14"/>
+  <g stroke="#263e2e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M130 198C87 183 56 207 65 240c3 12 14 20 28 24l-29 5c-13 3-11 15 2 16h77l23-67Z" fill="#649b4c"/>
+    <path d="M229 209c36-24 77-13 83 17 4 17-6 28-21 37l26 6c13 3 11 15-3 15h-75l-25-47Z" fill="#649b4c"/>
+    <path d="M117 215c-5-37 24-65 70-65 45 0 79 26 80 63 1 42-23 63-73 63-46 0-72-19-77-61Z" fill="#83b958"/>
+    <path d="M148 220c8-20 29-32 53-30 26 2 43 22 42 44-2 25-21 39-48 39-31 0-56-25-47-53Z" fill="#d9df9e" stroke="none"/>
+    <path d="M143 226c-8 18-13 35-11 47l-17 6c-7 3-6 10 2 10h43l8-32m59-30c10 15 14 31 12 46l17 6c7 3 6 10-2 10h-43l-7-29" fill="#83b958"/>
+    <path d="M98 141c-9-22 1-55 22-62-3-22 12-44 34-46 23-2 40 13 44 36 10-2 21-2 32 0 5-23 23-35 44-30 22 5 34 27 28 48 22 14 30 41 21 63-10 24-48 39-100 40-61 1-112-17-125-49Z" fill="#83b958"/>
+    <path d="M111 148c26 20 62 26 102 23 35-3 57-15 86-16 19-1 36 5 55 4 12-1 23 5 24 14 1 10-8 18-22 22-13 4-22 16-41 24-29 13-62 12-101 3-49-11-87-34-103-74Z" fill="#b9cc7a"/>
+    <path d="M114 147c30 23 69 27 106 25 30-2 53-12 80-15 16-2 31 3 47 4m-68 52c18 1 35-2 48-9" fill="none"/>
+    <ellipse cx="158" cy="73" rx="23" ry="25" fill="#fcf2bd"/>
+    <ellipse cx="266" cy="78" rx="22" ry="24" fill="#fcf2bd"/>
+  </g>
+  <g fill="#263e2e">
+    <ellipse cx="164" cy="75" rx="11" ry="15"/>
+    <ellipse cx="272" cy="80" rx="10" ry="14"/>
+    <ellipse cx="292" cy="125" rx="4" ry="3" transform="rotate(-18 292 125)"/>
+    <ellipse cx="310" cy="129" rx="4" ry="3" transform="rotate(18 310 129)"/>
+  </g>
+  <g fill="#fffdf1">
+    <circle cx="168" cy="69" r="3.5"/>
+    <circle cx="276" cy="75" r="3.5"/>
+  </g>
+  <g fill="#568e46" opacity=".65">
+    <circle cx="125" cy="123" r="5"/>
+    <circle cx="139" cy="131" r="3"/>
+    <circle cx="128" cy="139" r="2.5"/>
+    <circle cx="80" cy="228" r="4"/>
+    <circle cx="89" cy="237" r="3"/>
+    <circle cx="292" cy="236" r="4"/>
+  </g>
+</svg>

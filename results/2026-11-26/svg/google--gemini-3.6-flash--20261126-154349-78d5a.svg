@@ -1,0 +1,211 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4f9f4"/>
+      <stop offset="100%" stop-color="#e1ebe1"/>
+    </radialGradient>
+
+    <!-- Frog Skin Gradients -->
+    <linearGradient id="skinMain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#66bb6a"/>
+      <stop offset="50%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#2e7d32"/>
+    </linearGradient>
+
+    <linearGradient id="skinDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#388e3c"/>
+      <stop offset="100%" stop-color="#1b5e20"/>
+    </linearGradient>
+
+    <linearGradient id="jawGrad" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#81c784"/>
+      <stop offset="40%" stop-color="#4caf50"/>
+      <stop offset="100%" stop-color="#255d28"/>
+    </linearGradient>
+
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#edf7c4"/>
+      <stop offset="70%" stop-color="#d4e157"/>
+      <stop offset="100%" stop-color="#9e9d24"/>
+    </linearGradient>
+
+    <!-- Eye Gradient -->
+    <radialGradient id="eyeIris" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffee58"/>
+      <stop offset="70%" stop-color="#f57f17"/>
+      <stop offset="100%" stop-color="#5d4037"/>
+    </radialGradient>
+
+    <!-- Mouth Cavity Gradient -->
+    <linearGradient id="mouthInside" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a121a"/>
+      <stop offset="100%" stop-color="#9c27b0"/>
+    </linearGradient>
+    
+    <linearGradient id="tongueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e91e63"/>
+      <stop offset="100%" stop-color="#880e4f"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="dropShadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="8" stdDeviation="6" flood-color="#0d330e" flood-opacity="0.25"/>
+    </filter>
+    
+    <filter id="groundShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dx="0" dy="15"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.3"/></feComponentTransfer>
+      <feMerge>
+        <feMergeNode/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)" />
+
+  <g transform="translate(10, 20)">
+    <!-- Ground Shadow -->
+    <ellipse cx="270" cy="495" rx="210" ry="35" fill="#0a210b" filter="url(#groundShadow)" opacity="0.4"/>
+
+    <!-- Far Back Leg -->
+    <g class="far-leg">
+      <path d="M 130 360 C 90 370 60 430 90 470 C 110 495 150 490 170 460 C 180 440 170 390 130 360 Z" fill="url(#skinDark)"/>
+      <!-- Far Foot -->
+      <path d="M 85 465 L 40 480 M 80 472 L 45 495 M 90 478 L 60 510" stroke="#1b5e20" stroke-width="8" stroke-linecap="round"/>
+    </g>
+
+    <!-- Far Arm -->
+    <g class="far-arm">
+      <path d="M 210 340 C 180 360 160 420 180 460 C 185 470 200 470 205 455 C 215 430 220 380 230 350 Z" fill="url(#skinDark)"/>
+      <path d="M 180 455 L 145 470 M 183 460 L 160 480 M 188 463 L 180 488" stroke="#1b5e20" stroke-width="7" stroke-linecap="round"/>
+    </g>
+
+    <!-- Main Body Trunk -->
+    <path d="M 140 270 C 100 320 110 420 180 465 C 250 500 330 470 350 430 C 320 370 290 320 230 260 Z" fill="url(#skinMain)" filter="url(#dropShadow)"/>
+
+    <!-- Throat / Dewlap (Hanging under lower jaw) -->
+    <path d="M 210 310 C 200 380 250 445 325 440 C 370 435 390 400 365 350 C 300 360 230 340 210 310 Z" fill="url(#bellyGrad)"/>
+
+    <!-- Near Back Leg -->
+    <g class="near-leg" filter="url(#dropShadow)">
+      <path d="M 240 380 C 210 410 220 470 270 490 C 330 510 390 480 380 430 C 370 380 290 350 240 380 Z" fill="url(#skinMain)"/>
+      <!-- Thigh Highlight -->
+      <path d="M 260 390 C 290 375 350 400 360 430" stroke="#81c784" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.6"/>
+      <!-- Near Foot -->
+      <path d="M 345 470 L 410 505 M 355 478 L 390 520 M 365 482 L 365 528 M 335 475 L 335 515" stroke="#2e7d32" stroke-width="9" stroke-linecap="round"/>
+      <path d="M 345 470 L 410 505 M 355 478 L 390 520 M 365 482 L 365 528 M 335 475 L 335 515" stroke="#4caf50" stroke-width="5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Inside Mouth Cavity (Visible due to massive underbite) -->
+    <g class="mouth-cavity">
+      <!-- Dark Interior -->
+      <path d="M 225 250 C 300 255 370 240 450 230 C 420 280 340 305 240 275 Z" fill="url(#mouthInside)"/>
+      <!-- Tongue resting in the jutting jaw -->
+      <path d="M 310 260 C 360 250 410 245 435 255 C 400 285 340 290 300 275 Z" fill="url(#tongueGrad)"/>
+      <path d="M 340 257 C 380 252 410 252 425 258" stroke="#ff80ab" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.5"/>
+    </g>
+
+    <!-- MASSIVE PROTRUDING LOWER JAW -->
+    <g class="huge-lower-jaw" filter="url(#dropShadow)">
+      <!-- Main Jaw Structure jutting WAY out to the right -->
+      <path d="M 190 265 C 200 330 270 370 360 365 C 440 360 510 320 525 270 C 535 235 490 235 450 245 C 360 265 270 275 190 265 Z" fill="url(#jawGrad)"/>
+      
+      <!-- Lower Lip / Edge (Extends far past upper lip) -->
+      <path d="M 215 266 C 290 276 380 265 462 245 C 485 240 520 242 515 262 C 500 295 440 335 370 342 C 285 350 220 315 200 275 Z" fill="#43a047"/>
+
+      <!-- Jaw Lip Highlight (Emphasizes the rim) -->
+      <path d="M 225 268 C 300 277 385 267 460 247 C 485 241 510 245 508 257 C 495 280 450 310 380 322 C 300 336 235 310 215 275" fill="none" stroke="#a5d6a7" stroke-width="3.5" stroke-linecap="round"/>
+
+      <!-- Fleshy mentolabial crease/wrinkle under chin showing power/size -->
+      <path d="M 430 305 C 460 295 485 275 495 260" fill="none" stroke="#1b5e20" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+      <path d="M 360 335 C 410 330 450 310 475 285" fill="none" stroke="#1b5e20" stroke-width="2.5" stroke-linecap="round" opacity="0.4"/>
+
+      <!-- Under-jaw texture bumps / spots -->
+      <circle cx="460" cy="275" r="4" fill="#2e7d32" opacity="0.5"/>
+      <circle cx="435" cy="295" r="6" fill="#2e7d32" opacity="0.5"/>
+      <circle cx="480" cy="265" r="3" fill="#2e7d32" opacity="0.5"/>
+      <circle cx="390" cy="315" r="5" fill="#2e7d32" opacity="0.4"/>
+    </g>
+
+    <!-- UPPER HEAD & SHORT UPPER JAW (Receded relative to lower jaw) -->
+    <g class="upper-head" filter="url(#dropShadow)">
+      <!-- Snout Base (Stops short at X=360 while lower jaw goes to X=525!) -->
+      <path d="M 165 210 C 155 170 185 130 225 130 C 255 130 275 145 295 155 C 330 170 370 195 360 235 C 330 245 265 250 200 245 C 175 240 168 225 165 210 Z" fill="url(#skinMain)"/>
+      
+      <!-- Upper Lip Line (Short overhang) -->
+      <path d="M 200 245 C 260 250 325 245 360 235 C 365 233 365 238 355 243 C 320 255 255 257 195 248 Z" fill="#2e7d32"/>
+
+      <!-- Nostril -->
+      <ellipse cx="330" cy="195" rx="3" ry="5" transform="rotate(-20 330 195)" fill="#1b5e20"/>
+      <path d="M 326 190 C 332 188 336 192 334 197" fill="none" stroke="#81c784" stroke-width="1.5"/>
+    </g>
+
+    <!-- EYES (Expressive, perched on top of short head) -->
+    <!-- Far Eye -->
+    <g class="far-eye">
+      <circle cx="210" cy="130" r="22" fill="url(#skinDark)"/>
+      <circle cx="212" cy="128" r="15" fill="url(#eyeIris)"/>
+      <ellipse cx="212" cy="128" rx="10" ry="4" transform="rotate(-15 212 128)" fill="#111"/>
+      <circle cx="206" cy="122" r="3" fill="#fff" opacity="0.8"/>
+    </g>
+
+    <!-- Near Eye (Prominent) -->
+    <g class="near-eye" filter="url(#dropShadow)">
+      <!-- Eye Socket Dome -->
+      <path d="M 235 145 C 225 100 285 90 310 130 C 320 150 305 165 280 160 Z" fill="url(#skinMain)"/>
+      <!-- Eyeball -->
+      <circle cx="270" cy="130" r="24" fill="url(#eyeIris)"/>
+      <!-- Pupil (Horizontal slit, slightly angled) -->
+      <ellipse cx="270" cy="130" rx="16" ry="5" transform="rotate(-10 270 130)" fill="#150d0a"/>
+      <!-- Pupil Highlights -->
+      <ellipse cx="270" cy="130" rx="14" ry="2" transform="rotate(-10 270 130)" fill="#5d4037" opacity="0.4"/>
+      <!-- Specular Highlights -->
+      <circle cx="260" cy="118" r="5" fill="#ffffff" opacity="0.9"/>
+      <circle cx="252" cy="126" r="2.5" fill="#ffffff" opacity="0.6"/>
+      <!-- Eyelid fold / Brow -->
+      <path d="M 238 128 C 250 102 290 105 308 126 C 295 110 255 108 238 128 Z" fill="#2e7d32"/>
+      <path d="M 242 122 C 255 108 285 110 300 124" fill="none" stroke="#a5d6a7" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+    </g>
+
+    <!-- NEAR FRONT ARM (Positioned forward, supporting the heavy posture) -->
+    <g class="near-arm" filter="url(#dropShadow)">
+      <!-- Shoulder / Bicep -->
+      <path d="M 245 325 C 235 365 250 430 285 475 C 298 480 310 470 305 450 C 285 410 275 365 270 325 Z" fill="url(#skinMain)"/>
+      <!-- Arm Highlight -->
+      <path d="M 258 340 C 250 380 265 430 292 465" fill="none" stroke="#81c784" stroke-width="3.5" stroke-linecap="round" opacity="0.6"/>
+      <!-- Hand / Fingers resting on ground -->
+      <path d="M 285 470 L 250 495 M 290 475 L 275 510 M 298 475 L 305 512 M 305 470 L 330 500" stroke="#2e7d32" stroke-width="8" stroke-linecap="round"/>
+      <path d="M 285 470 L 250 495 M 290 475 L 275 510 M 298 475 L 305 512 M 305 470 L 330 500" stroke="#4caf50" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Skin Details & Warts on Back/Head -->
+    <g class="details" opacity="0.4">
+      <!-- Back Spots -->
+      <ellipse cx="165" cy="250" rx="6" ry="10" transform="rotate(20 165 250)" fill="#1b5e20"/>
+      <ellipse cx="145" cy="290" rx="8" ry="14" transform="rotate(15 145 290)" fill="#1b5e20"/>
+      <ellipse cx="185" cy="295" rx="5" ry="7" transform="rotate(-10 185 295)" fill="#1b5e20"/>
+      <ellipse cx="140" cy="340" rx="7" ry="11" transform="rotate(30 140 340)" fill="#1b5e20"/>
+      
+      <!-- Head Spots -->
+      <circle cx="215" cy="180" r="4" fill="#1b5e20"/>
+      <circle cx="235" cy="195" r="3" fill="#1b5e20"/>
+      <circle cx="280" cy="180" r="5" fill="#1b5e20"/>
+
+      <!-- Highlight reflections on spots -->
+      <circle cx="143" cy="286" r="2" fill="#ffffff" opacity="0.5"/>
+      <circle cx="138" cy="336" r="2" fill="#ffffff" opacity="0.5"/>
+    </g>
+
+    <!-- Drool / Saliva Specular Detail on Protruding Jaw (Adds character and emphasis) -->
+    <g class="drool" opacity="0.75">
+      <path d="M 485 268 Q 488 285 483 292 Q 479 285 482 268 Z" fill="#b2ebf2"/>
+      <circle cx="483" cy="295" r="2" fill="#e0f7fa"/>
+      <!-- Lip Shine -->
+      <path d="M 495 255 C 505 260 512 268 505 273" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    </g>
+  </g>
+</svg>

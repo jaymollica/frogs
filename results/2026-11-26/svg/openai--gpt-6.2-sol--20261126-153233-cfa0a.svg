@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" role="img" aria-labelledby="title">
+  <title id="title">A green frog with an enormous protruding lower jaw</title>
+  <ellipse cx="205" cy="284" rx="159" ry="17" fill="#e0ead9"/>
+  <g stroke="#244d35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M108 187C68 181 45 220 65 249c-16 4-28 13-22 21 5 7 21 3 34-3-5 9 9 14 24 6l33-18z" fill="#519848"/>
+    <path d="M230 192c48-11 80 20 67 53 20 4 36 14 30 23-5 8-23 3-37-2 6 10-8 15-24 7l-38-20z" fill="#519848"/>
+    <path d="M96 220c-4-43 28-75 73-77 54-2 87 26 87 69 0 41-36 66-86 66-44 0-71-20-74-58z" fill="#72b653"/>
+    <path d="M121 244c14 27 63 31 91 12 12-8 16-18 16-31-44-9-84-1-107 19z" fill="#d9eaa0" stroke="none"/>
+    <path d="M132 218c-5 17-12 30-24 42-12 0-26 5-26 11 0 6 12 8 24 4 3 10 19 7 28-1l19-37" fill="#72b653"/>
+    <path d="M75 142c0-22 12-41 30-53-2-29 14-52 38-54 21-2 37 12 43 32 11-2 23-3 34-1 6-22 26-36 48-31 24 5 36 28 31 52 23 17 37 39 34 61-3 27-34 43-77 45l-130 1c-31-3-51-22-51-52z" fill="#82c45c"/>
+    <ellipse cx="145" cy="79" rx="24" ry="28" fill="#fff5c9"/>
+    <ellipse cx="265" cy="77" rx="24" ry="28" fill="#fff5c9"/>
+    <ellipse cx="154" cy="81" rx="10" ry="15" fill="#244d35" stroke="none"/>
+    <ellipse cx="274" cy="79" rx="10" ry="15" fill="#244d35" stroke="none"/>
+    <circle cx="157" cy="75" r="4" fill="#fff" stroke="none"/>
+    <circle cx="277" cy="73" r="4" fill="#fff" stroke="none"/>
+    <path d="m290 122 3 1m17 3 3 2" fill="none"/>
+    <path d="M96 153c50 20 115 26 187 13 21-4 41-11 52-18-2 26-16 44-50 55-65 20-146 8-189-50z" fill="#244d35"/>
+    <path d="M96 153c40 30 111 38 175 25 37-8 79-30 111-20 18 6 21 26 10 43-18 27-73 47-139 50-76 4-138-23-157-68-4-10-4-22 0-30z" fill="#a8d76b"/>
+    <path d="M115 193c37 22 81 30 133 27 60-4 104-19 139-43-1 14-15 31-41 42-25 12-58 19-98 21-61 3-108-15-133-47z" fill="#d9eaa0" stroke="none"/>
+    <path d="M96 153c40 30 111 38 175 25 37-8 79-30 111-20" fill="none"/>
+  </g>
+  <g fill="#5c9f49">
+    <circle cx="108" cy="125" r="6"/>
+    <circle cx="122" cy="134" r="4"/>
+    <circle cx="96" cy="137" r="3"/>
+  </g>
+</svg>

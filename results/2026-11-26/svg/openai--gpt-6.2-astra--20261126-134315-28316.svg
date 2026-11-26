@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-labelledby="title">
+  <title id="title">Portrait of a frog with a pronounced Habsburg underbite</title>
+  <defs>
+    <radialGradient id="paper">
+      <stop stop-color="#fff4d5"/>
+      <stop offset="1" stop-color="#dfc99b"/>
+    </radialGradient>
+    <linearGradient id="skin" x2=".65" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b2ca6f"/>
+      <stop offset="1" stop-color="#668b47"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="400" rx="16" fill="#304b43"/>
+  <ellipse cx="240" cy="200" rx="214" ry="182" fill="url(#paper)" stroke="#c1a467" stroke-width="5"/>
+  <ellipse cx="240" cy="200" rx="207" ry="175" fill="none" stroke="#ab915d"/>
+  <g stroke="#344b38" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Folded hind leg and seated body -->
+    <path fill="url(#skin)" d="M183 177c-43 13-67 45-69 82-28-8-54 9-53 32 1 24 26 35 63 32l67-6c35-2 63-14 78-41l18-63z"/>
+    <path fill="#82a55b" d="M99 280c20-25 66-26 73-2 4 16-17 29-49 34l47 1c10 0 14 8 5 11-29 8-66 11-90 1"/>
+    <!-- Far eye -->
+    <path fill="#89aa59" d="M243 127c-6-35 8-61 29-61 23 0 33 25 28 53z"/>
+    <ellipse cx="276" cy="92" rx="15" ry="17" fill="#eac46a"/>
+    <path d="M273 92h14" stroke-width="6"/>
+    <!-- The pale lower jaw projects well beyond the upper snout -->
+    <path fill="#c7d69a" d="M172 155c35-19 106-18 149 2 18 9 44 20 71 11 12-4 18-11 23-7 9 8-3 32-19 44-20 15-46 21-76 20-27 0-42 13-62 32-24 23-53 22-72 0-20-24-26-72-14-102z"/>
+    <path fill="url(#skin)" d="M137 194c-5-35 9-65 35-82 2-30 18-52 44-53 24-1 41 16 45 44 27 0 56 10 78 25 14 9 23 20 20 28-3 9-20 12-39 14-35 3-67 4-95 16-34 15-61 27-88 8z"/>
+    <ellipse cx="218" cy="96" rx="26" ry="29" fill="#e9bd5b"/>
+    <ellipse cx="222" cy="98" rx="19" ry="6" fill="#28382c" stroke="none"/>
+    <circle cx="211" cy="84" r="5" fill="#fff8d9" stroke="none"/>
+    <path d="M188 79q25-30 54-3" fill="none"/>
+    <ellipse cx="338" cy="142" rx="5" ry="3" fill="#344b38" stroke="none"/>
+    <path d="M205 196c32-23 78-27 113-26 39 0 69 13 94-8" fill="none"/>
+    <path d="M275 212c30-15 69-4 98-15" fill="none" stroke="#98ab72" stroke-width="3"/>
+    <ellipse cx="174" cy="156" rx="14" ry="16" fill="#8ba35f" stroke="#607e48" stroke-width="3"/>
+    <!-- Planted foreleg and splayed toes -->
+    <path fill="#91ae63" d="M177 220c-7 22 5 43 26 59l24 26-4 20c-2 9 6 12 11 4l9-15 4 19c2 9 10 7 10-1l-1-19 17 12c8 5 13-2 6-8l-25-22-24-40c-9-16-10-28-8-40"/>
+  </g>
+  <g fill="#607f48" opacity=".8">
+    <ellipse cx="129" cy="244" rx="5" ry="3" transform="rotate(-32 129 244)"/>
+    <ellipse cx="140" cy="232" rx="7" ry="4" transform="rotate(-32 140 232)"/>
+    <circle cx="151" cy="242" r="3"/>
+    <ellipse cx="270" cy="123" rx="6" ry="3"/>
+    <ellipse cx="285" cy="128" rx="4" ry="2.5"/>
+    <circle cx="262" cy="131" r="2"/>
+  </g>
+</svg>

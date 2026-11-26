@@ -1,0 +1,301 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#2a3f2d"/>
+      <stop offset="70%" stop-color="#142116"/>
+      <stop offset="100%" stop-color="#0a100b"/>
+    </radialGradient>
+
+    <!-- Portrait Oval Gradient -->
+    <radialGradient id="portraitBg" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#6b2639"/>
+      <stop offset="60%" stop-color="#3b111b"/>
+      <stop offset="100%" stop-color="#1d050c"/>
+    </radialGradient>
+
+    <!-- Gold Frame Gradient -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bf953f"/>
+      <stop offset="25%" stop-color="#fcf6ba"/>
+      <stop offset="50%" stop-color="#b38728"/>
+      <stop offset="75%" stop-color="#fbf5b7"/>
+      <stop offset="100%" stop-color="#aa771c"/>
+    </linearGradient>
+
+    <!-- Gold Shadow Gradient -->
+    <linearGradient id="goldDarkGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5a4212"/>
+      <stop offset="50%" stop-color="#8a641c"/>
+      <stop offset="100%" stop-color="#3a2807"/>
+    </linearGradient>
+
+    <!-- Frog Skin Base Gradient -->
+    <radialGradient id="frogSkin" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8ee051"/>
+      <stop offset="50%" stop-color="#57a025"/>
+      <stop offset="85%" stop-color="#326611"/>
+      <stop offset="100%" stop-color="#1d4008"/>
+    </radialGradient>
+
+    <!-- Frog Jaw/Belly Light Skin -->
+    <radialGradient id="frogJawSkin" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#e2f7a1"/>
+      <stop offset="60%" stop-color="#a2d459"/>
+      <stop offset="100%" stop-color="#629e2e"/>
+    </radialGradient>
+
+    <!-- Lip/Mouth Shadow -->
+    <linearGradient id="mouthShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1a3309" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#1a3309" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Eye Gradient -->
+    <radialGradient id="eyeGrad" cx="40%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#ffea75"/>
+      <stop offset="40%" stop-color="#ea9f1d"/>
+      <stop offset="85%" stop-color="#a34200"/>
+      <stop offset="100%" stop-color="#421000"/>
+    </radialGradient>
+
+    <!-- Velvet Sash Gradient -->
+    <linearGradient id="sashGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ba1313"/>
+      <stop offset="50%" stop-color="#730505"/>
+      <stop offset="100%" stop-color="#3b0000"/>
+    </linearGradient>
+
+    <!-- Drool Gradient -->
+    <linearGradient id="droolGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#bce3c5" stop-opacity="0.4"/>
+    </linearGradient>
+
+    <!-- Soft Shadow Filter -->
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+    
+    <filter id="innerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feComponentTransfer in="SourceAlpha">
+        <feFuncA type="linear" slope="0.7"/>
+      </feComponentTransfer>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feOffset dx="0" dy="4"/>
+      <feComposite operator="out" in2="SourceAlpha" result="inverse"/>
+      <feFlood flood-color="black" result="color"/>
+      <feComposite operator="in" in2="inverse" result="shadow"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="100%" height="100%" fill="url(#bgGrad)"/>
+
+  <!-- PORTRAIT FRAME (Outer Canvas) -->
+  <g filter="url(#dropShadow)">
+    <!-- Outer Frame Shadow/Edge -->
+    <ellipse cx="300" cy="300" rx="245" ry="275" fill="url(#goldDarkGrad)"/>
+    <!-- Outer Gold Ring -->
+    <ellipse cx="300" cy="300" rx="240" ry="270" fill="url(#goldGrad)"/>
+    <!-- Inner Dark Ring -->
+    <ellipse cx="300" cy="300" rx="212" ry="242" fill="#120a02"/>
+    <!-- Inner Gold Filigree Trim -->
+    <ellipse cx="300" cy="300" rx="205" ry="235" fill="url(#goldGrad)"/>
+    <!-- Portrait Background Canvas -->
+    <ellipse cx="300" cy="300" rx="195" ry="225" fill="url(#portraitBg)"/>
+  </g>
+
+  <!-- PORTRAIT CONTENT (FROG KING) -->
+  <g id="frogKing">
+    
+    <!-- Body / Torso / Coat -->
+    <g id="torso">
+      <!-- Back Body/Shoulders -->
+      <path d="M 160 420 C 160 350, 220 330, 300 330 C 380 330, 440 350, 440 420 C 450 490, 470 520, 470 520 L 130 520 C 130 520, 150 490, 160 420 Z" fill="#182b15"/>
+      
+      <!-- Royal Velvet Coat Overlay -->
+      <path d="M 145 450 C 160 380, 210 350, 260 345 C 240 400, 230 470, 220 520 L 130 520 C 130 520, 138 480, 145 450 Z" fill="#4a0d17"/>
+      <path d="M 455 450 C 440 380, 390 350, 340 345 C 360 400, 370 470, 380 520 L 470 520 C 470 520, 462 480, 455 450 Z" fill="#4a0d17"/>
+
+      <!-- Coat Gold Embroidery Trim -->
+      <path d="M 260 345 C 240 400, 230 470, 220 520" fill="none" stroke="url(#goldGrad)" stroke-width="8"/>
+      <path d="M 340 345 C 360 400, 370 470, 380 520" fill="none" stroke="url(#goldGrad)" stroke-width="8"/>
+
+      <!-- Order of the Golden Fleece Sash -->
+      <path d="M 180 370 Q 270 420 375 510 L 415 485 Q 300 380 205 348 Z" fill="url(#sashGrad)" filter="url(#dropShadow)"/>
+
+      <!-- Golden Fleece Medal / Order hanging -->
+      <g transform="translate(340, 470)" filter="url(#dropShadow)">
+        <path d="M -5 -15 L 15 -15 L 5 0 L 15 15 L -5 15 L 0 0 Z" fill="url(#sashGrad)"/>
+        <circle cx="5" cy="12" r="12" fill="url(#goldGrad)"/>
+        <!-- Golden Ram Symbol (simplified) -->
+        <path d="M 0 12 C 3 6, 10 6, 10 12 C 10 16, 4 16, 2 12" fill="none" stroke="#5a4212" stroke-width="2"/>
+      </g>
+    </g>
+
+    <!-- Habsburg Neck / Gular Sac (Bulging under jaw) -->
+    <path d="M 210 290 C 210 360, 390 360, 390 290 C 390 340, 350 380, 300 380 C 250 380, 210 340, 210 290 Z" fill="#467822"/>
+
+    <!-- Imperial Lace Ruff Collar (Back Layers) -->
+    <g id="ruffBack" fill="#d9e3e8" stroke="#b0c0c7" stroke-width="1.5">
+      <!-- Outer pleated ring -->
+      <path d="M 160 310 C 140 270, 200 250, 230 280 C 210 240, 270 230, 290 270 C 290 220, 350 230, 360 270 C 390 230, 440 250, 420 290 C 450 280, 470 330, 430 340 C 460 360, 430 410, 390 390 C 410 420, 360 440, 340 400 C 330 430, 270 430, 260 400 C 240 430, 190 410, 210 380 C 170 390, 150 350, 180 330 C 140 330, 140 290, 160 310 Z"/>
+    </g>
+
+    <!-- Head & Upper Facial Structure -->
+    <g id="headUpper">
+      <!-- Eyebrow Ridge / Outer Head Shell -->
+      <path d="M 180 190 C 160 120, 240 80, 290 140 C 320 140, 360 80, 440 120 C 460 190, 420 220, 420 220 C 420 220, 440 270, 390 280 C 340 290, 280 280, 230 270 C 180 250, 180 190, 180 190 Z" fill="url(#frogSkin)"/>
+
+      <!-- Left Eye Socket & Eyeball -->
+      <g id="leftEye">
+        <circle cx="245" cy="135" r="42" fill="#2a4c12"/>
+        <circle cx="248" cy="132" r="36" fill="url(#eyeGrad)"/>
+        <!-- Pupil (Horizontal frog slit, slightly droopy/regal) -->
+        <ellipse cx="248" cy="132" rx="22" ry="7" fill="#0d0500" transform="rotate(-5, 248, 132)"/>
+        <!-- Eye Highlight -->
+        <circle cx="235" cy="120" r="5" fill="#ffffff" opacity="0.8"/>
+        <circle cx="228" cy="128" r="2.5" fill="#ffffff" opacity="0.6"/>
+        <!-- Heavy Noble Eyelid (Drooping/Inbred look) -->
+        <path d="M 210 125 C 220 100, 275 105, 285 130 C 260 115, 230 115, 210 125 Z" fill="#4d8523"/>
+        <path d="M 210 125 C 230 115, 260 115, 285 130" fill="none" stroke="#22420a" stroke-width="2"/>
+      </g>
+
+      <!-- Right Eye Socket & Eyeball -->
+      <g id="rightEye">
+        <circle cx="375" cy="135" r="42" fill="#2a4c12"/>
+        <circle cx="372" cy="132" r="36" fill="url(#eyeGrad)"/>
+        <!-- Pupil -->
+        <ellipse cx="372" cy="132" rx="22" ry="7" fill="#0d0500" transform="rotate(5, 372, 132)"/>
+        <!-- Eye Highlight -->
+        <circle cx="360" cy="120" r="5" fill="#ffffff" opacity="0.8"/>
+        <circle cx="353" cy="128" r="2.5" fill="#ffffff" opacity="0.6"/>
+        <!-- Heavy Noble Eyelid -->
+        <path d="M 335 130 C 345 105, 400 100, 410 125 C 390 115, 360 115, 335 130 Z" fill="#4d8523"/>
+        <path d="M 335 130 C 360 115, 390 115, 410 125" fill="none" stroke="#22420a" stroke-width="2"/>
+      </g>
+
+      <!-- Snout / Flat Upper Nose Bridge -->
+      <path d="M 275 140 Q 310 150 345 140 L 350 185 Q 310 195 270 185 Z" fill="url(#frogSkin)"/>
+      
+      <!-- Nostrils (Slightly snobby/elevated) -->
+      <ellipse cx="295" cy="175" rx="3" ry="5" fill="#152b07" transform="rotate(-10, 295, 175)"/>
+      <ellipse cx="325" cy="175" rx="3" ry="5" fill="#152b07" transform="rotate(10, 325, 175)"/>
+
+      <!-- Small, Retracted Upper Jaw / Lip line -->
+      <path d="M 220 205 C 270 215, 350 215, 400 205 C 415 204, 420 215, 400 220 C 340 235, 280 235, 220 220 C 200 215, 205 204, 220 205 Z" fill="#3d6e18" stroke="#1d3809" stroke-width="1.5"/>
+    </g>
+
+    <!-- THE HABSBURG JAW (EXTREME PROGNATHISM) -->
+    <!-- Massive, forward-projecting, heavy lower jaw extending far below and forward -->
+    <g id="habsburgJaw" filter="url(#innerShadow)">
+      <!-- Main Jaw Structure -->
+      <path d="M 200 215 
+               C 190 240, 195 280, 210 300 
+               C 225 320, 240 350, 270 375 
+               C 290 390, 330 390, 350 375 
+               C 380 350, 395 320, 410 300 
+               C 425 280, 430 240, 420 215
+               C 435 250, 445 310, 415 350
+               C 385 390, 355 425, 310 430
+               C 265 430, 235 390, 205 350
+               C 175 310, 185 250, 200 215 Z" 
+            fill="#3f701b"/>
+
+      <!-- Bulging Outer Jaw Mass (The iconic Habsburg Chin) -->
+      <path d="M 205 220 
+               C 240 230, 380 230, 415 220
+               C 435 270, 425 330, 395 370
+               C 365 410, 340 435, 310 435
+               C 280 435, 255 410, 225 370
+               C 195 330, 185 270, 205 220 Z" 
+            fill="url(#frogJawSkin)"/>
+
+      <!-- Massive Underbite Lip (Everted Lower Lip) -->
+      <path d="M 200 220 
+               C 250 240, 370 240, 420 220 
+               C 430 235, 410 260, 380 268 
+               C 330 280, 290 280, 240 268 
+               C 210 260, 190 235, 200 220 Z" 
+            fill="#80be37" stroke="#294a0e" stroke-width="2"/>
+
+      <!-- Deep Mouth Cavity Visible Due to Extreme Underbite -->
+      <path d="M 215 222 C 270 232, 350 232, 405 222 C 390 242, 340 252, 310 252 C 280 252, 230 242, 215 222 Z" fill="#2d0a0e"/>
+      
+      <!-- Dopey/Regal Tongue Tip showing slightly -->
+      <path d="M 285 242 C 300 238, 320 238, 335 242 C 325 250, 295 250, 285 242 Z" fill="#9e3b4d"/>
+
+      <!-- Chin Fold / Deep Mental Crease (Emphasizing the jutting chin) -->
+      <path d="M 250 330 C 280 350, 340 350, 370 330 C 350 375, 330 385, 310 385 C 290 385, 270 375, 250 330 Z" fill="#6ba829" opacity="0.7"/>
+      <path d="M 255 335 C 285 352, 335 352, 365 335" fill="none" stroke="#325912" stroke-width="3" stroke-linecap="round"/>
+
+      <!-- Heavy Asymmetric Chin Point Highlights -->
+      <ellipse cx="285" cy="395" rx="18" ry="12" fill="#eeffb8" opacity="0.4" transform="rotate(-15, 285, 395)"/>
+      <ellipse cx="330" cy="398" rx="14" ry="9" fill="#eeffb8" opacity="0.3" transform="rotate(10, 330, 398)"/>
+
+      <!-- Subtle Skin Warts / Imperial Flaws -->
+      <circle cx="240" cy="290" r="4" fill="#4f8220" opacity="0.5"/>
+      <circle cx="250" cy="300" r="2.5" fill="#4f8220" opacity="0.5"/>
+      <circle cx="375" cy="310" r="5" fill="#4f8220" opacity="0.5"/>
+      <circle cx="310" cy="350" r="3" fill="#4f8220" opacity="0.4"/>
+    </g>
+
+    <!-- Royal Drool String (Habsburg characteristic consequence) -->
+    <g id="drool">
+      <path d="M 245 260 C 242 290, 248 310, 246 340 C 245 348, 251 348, 250 340 C 252 310, 246 290, 249 260 Z" fill="url(#droolGrad)"/>
+      <circle cx="248" cy="343" r="3.5" fill="#ffffff" opacity="0.7"/>
+    </g>
+
+    <!-- Imperial Front Ruff Collar (Overlapping the huge jaw) -->
+    <g id="ruffFront" fill="#f0f5f8" stroke="#c2d1d9" stroke-width="1.5" filter="url(#dropShadow)">
+      <!-- Intricate Elizabethan Collar Pleats radiating around neck -->
+      <path d="M 180 350 C 160 380, 210 420, 230 380 C 210 420, 260 440, 275 395 C 270 440, 320 450, 325 395 C 340 440, 390 420, 370 380 C 400 420, 440 370, 420 340 C 450 350, 460 300, 425 295 C 410 330, 380 340, 380 340 C 380 340, 350 370, 310 370 C 270 370, 240 340, 240 340 C 240 340, 200 330, 180 350 Z"/>
+      <!-- Inner Lace Details / Shadow Lines -->
+      <path d="M 230 380 C 240 360, 260 350, 275 395" fill="none" stroke="#a1b4be" stroke-width="1.5"/>
+      <path d="M 275 395 C 290 365, 310 365, 325 395" fill="none" stroke="#a1b4be" stroke-width="1.5"/>
+      <path d="M 325 395 C 340 350, 360 360, 370 380" fill="none" stroke="#a1b4be" stroke-width="1.5"/>
+    </g>
+
+    <!-- IMPERIAL CROWN (Perched precarious & tilted between large eyes) -->
+    <g id="crown" transform="translate(310, 75) rotate(6)" filter="url(#dropShadow)">
+      <!-- Crown Base Rim -->
+      <path d="M -50 20 L 50 20 L 45 35 L -45 35 Z" fill="url(#goldGrad)"/>
+      <rect x="-45" y="28" width="90" height="4" fill="#7a0c1b"/>
+      
+      <!-- Jewels on Rim -->
+      <circle cx="-35" cy="27" r="3" fill="#00b359"/>
+      <circle cx="-20" cy="27" r="3.5" fill="#da1212"/>
+      <circle cx="0" cy="27" r="4" fill="#00b359"/>
+      <circle cx="20" cy="27" r="3.5" fill="#da1212"/>
+      <circle cx="35" cy="27" r="3" fill="#00b359"/>
+
+      <!-- Crown Spikes / Spire Arches -->
+      <path d="M -45 20 C -45 0, -30 -10, -25 -5 C -20 -20, -10 -25, 0 -30 C 10 -25, 20 -20, 25 -5 C 30 -10, 45 0, 45 20 Z" fill="url(#goldGrad)" stroke="#8a641c" stroke-width="1"/>
+      
+      <!-- Inner Velvet Cap -->
+      <path d="M -40 20 C -40 0, -20 -15, 0 -15 C 20 -15, 40 0, 40 20 Z" fill="#7a0c1b"/>
+
+      <!-- Crown Golden Arches (Front) -->
+      <path d="M -45 20 C -40 -15, 0 -35, 0 -35 C 0 -35, 40 -15, 45 20" fill="none" stroke="url(#goldGrad)" stroke-width="5"/>
+      <path d="M -25 20 C -20 -20, 0 -35, 0 -35 C 0 -35, 20 -20, 25 20" fill="none" stroke="url(#goldGrad)" stroke-width="4"/>
+
+      <!-- Globus Cruciger (Orb and Cross on top) -->
+      <circle cx="0" cy="-38" r="7" fill="url(#goldGrad)"/>
+      <path d="M 0 -50 L 0 -41 M -4 -46 L 4 -46" stroke="#fff199" stroke-width="2.5"/>
+
+      <!-- Pearls on Spikes -->
+      <circle cx="-45" cy="0" r="2.5" fill="#ffffff"/>
+      <circle cx="-25" cy="-18" r="2.5" fill="#ffffff"/>
+      <circle cx="25" cy="-18" r="2.5" fill="#ffffff"/>
+      <circle cx="45" cy="0" r="2.5" fill="#ffffff"/>
+    </g>
+
+  </g>
+
+  <!-- PORTRAIT OVERLAY GLOW & SHADOW (Adds museum quality depth) -->
+  <ellipse cx="300" cy="300" rx="195" ry="225" fill="none" stroke="url(#goldDarkGrad)" stroke-width="6"/>
+  <!-- Top Inner Shadow for Frame Depth -->
+  <path d="M 105 300 A 195 225 0 0 1 495 300 C 450 150, 150 150, 105 300 Z" fill="#000000" opacity="0.35"/>
+</svg>

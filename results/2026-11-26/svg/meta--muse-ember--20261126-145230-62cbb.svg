@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-labelledby="frogTitle frogDesc">
+<title id="frogTitle">Frog with mandibular prognathism</title>
+<desc id="frogDesc">Side profile of a green frog whose protruding lower jaw extends well beyond its upper jaw.</desc>
+<defs>
+<linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#7CC95E"/>
+<stop offset="1" stop-color="#3E9A4D"/>
+</linearGradient>
+</defs>
+<rect width="640" height="520" fill="#EEF6E8"/>
+<ellipse cx="320" cy="438" rx="256" ry="28" fill="#2E5D31" opacity="0.12"/>
+<path d="M118 382 C88 308 98 212 164 152 C218 102 298 88 356 102 C404 113 438 140 452 172 C458 186 456 202 442 210 C428 218 412 220 398 217 C430 230 470 232 498 242 C520 250 522 268 506 280 C484 296 448 306 408 304 C330 300 236 328 176 366 C152 381 130 392 118 382 Z" fill="url(#bodyGrad)" stroke="#2F6B36" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M398 217 C430 231 470 233 498 242 C520 250 522 269 506 281 C484 297 447 306 410 305 C403 278 400 248 398 217 Z" fill="#BFE08A" stroke="#2F6B36" stroke-width="3" stroke-linejoin="round"/>
+<ellipse cx="235" cy="140" rx="46" ry="18" fill="#FFFFFF" opacity="0.16" transform="rotate(-14 235 140)"/>
+<circle cx="185" cy="175" r="11" fill="#2E7D3A" opacity="0.45"/>
+<circle cx="245" cy="145" r="8" fill="#2E7D3A" opacity="0.45"/>
+<circle cx="295" cy="138" r="12" fill="#2E7D3A" opacity="0.4"/>
+<circle cx="205" cy="215" r="7" fill="#2E7D3A" opacity="0.4"/>
+<circle cx="155" cy="225" r="6" fill="#2E7D3A" opacity="0.4"/>
+<path d="M128 302 C168 256 244 260 270 298 C294 333 260 376 204 385 C160 392 122 366 118 334 C116 319 120 310 128 302 Z" fill="#439E4E" stroke="#2F6B36" stroke-width="3" stroke-linejoin="round"/>
+<path d="M158 288 C192 268 232 278 248 300 C232 318 196 322 168 312" fill="none" stroke="#2F6B36" stroke-width="2.5" opacity="0.55" stroke-linecap="round"/>
+<path d="M168 386 C225 380 296 390 331 402 C344 407 341 420 326 423 C276 430 206 428 176 418 C159 412 155 391 168 386 Z" fill="#4FAE58" stroke="#2F6B36" stroke-width="3" stroke-linejoin="round"/>
+<path d="M280 402 L332 408 M282 412 L335 417" fill="none" stroke="#2F6B36" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="332" cy="188" r="17" fill="#3E8B47" stroke="#2F6B36" stroke-width="2.5"/>
+<circle cx="332" cy="188" r="10" fill="#357F41"/>
+<circle cx="374" cy="106" r="28" fill="#55B05E" stroke="#2F6B36" stroke-width="3"/>
+<circle cx="380" cy="106" r="19" fill="#FFFFFF" stroke="#2F6B36" stroke-width="2"/>
+<circle cx="387" cy="106" r="10" fill="#1A1A1A"/>
+<circle cx="391" cy="101" r="3.5" fill="#FFFFFF"/>
+<ellipse cx="432" cy="166" rx="5" ry="3.5" fill="#244D29" transform="rotate(-20 432 166)"/>
+<path d="M338 230 C375 236 415 228 445 211" fill="none" stroke="#244D29" stroke-width="4" stroke-linecap="round"/>
+<path d="M408 224 L416 240 L424 225 Z" fill="#FFFFFF" stroke="#2F6B36" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M428 219 L436 235 L444 217 Z" fill="#FFFFFF" stroke="#2F6B36" stroke-width="1.8" stroke-linejoin="round"/>
+<path d="M345 288 C340 328 348 364 358 392 L381 392 C375 360 377 324 388 294 C375 280 353 278 345 288 Z" fill="#57B25D" stroke="#2F6B36" stroke-width="3" stroke-linejoin="round"/>
+<path d="M355 392 C355 408 365 418 382 419 C400 420 412 415 410 406 C408 397 395 392 381 392 Z" fill="#57B25D" stroke="#2F6B36" stroke-width="3" stroke-linejoin="round"/>
+<path d="M385 408 L405 412 M385 414 L406 417" fill="none" stroke="#2F6B36" stroke-width="2.5" stroke-linecap="round"/>
+</svg>

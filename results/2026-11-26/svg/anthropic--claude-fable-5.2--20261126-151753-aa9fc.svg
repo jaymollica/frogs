@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- Background -->
+  <rect width="800" height="600" fill="#bfe6f2"/>
+  <rect y="470" width="800" height="130" fill="#6fb7d1"/>
+  <path d="M0 500 Q100 490 200 500 T400 500 T600 500 T800 500" stroke="#9fd3e6" stroke-width="3" fill="none"/>
+
+  <!-- Lily pad -->
+  <ellipse cx="400" cy="540" rx="340" ry="42" fill="#2f7d3a"/>
+  <ellipse cx="400" cy="535" rx="340" ry="40" fill="#43a04f"/>
+  <path d="M400 535 L720 520 M400 535 L120 515 M400 535 L560 572 M400 535 L250 570" stroke="#2f7d3a" stroke-width="3" fill="none"/>
+
+  <!-- Body and upper head -->
+  <path d="M140 440 C110 320 250 225 400 235 C430 190 510 175 550 215 C600 240 630 270 628 300 C626 315 600 322 560 326 L470 335 C470 400 470 450 430 490 C330 520 180 510 140 440 Z" fill="#4caf50" stroke="#1f5e2a" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Spots -->
+  <ellipse cx="250" cy="310" rx="26" ry="16" fill="#388e3c" transform="rotate(-25 250 310)"/>
+  <ellipse cx="330" cy="275" rx="20" ry="12" fill="#388e3c" transform="rotate(-15 330 275)"/>
+  <ellipse cx="200" cy="370" rx="16" ry="11" fill="#388e3c"/>
+  <ellipse cx="390" cy="300" rx="14" ry="9" fill="#388e3c"/>
+
+  <!-- Protruding lower jaw and throat -->
+  <path d="M455 332 C540 345 640 335 690 300 C715 282 750 295 752 335 C754 390 690 430 600 440 C540 448 500 460 470 490 C440 510 380 500 380 460 C380 400 420 350 455 332 Z" fill="#cfe59a" stroke="#1f5e2a" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Jaw top shading (green lip) -->
+  <path d="M455 332 C540 345 640 335 690 300 C715 282 750 295 752 335 C740 350 700 362 640 366 C560 372 490 362 455 332 Z" fill="#6cc24a" stroke="#1f5e2a" stroke-width="5" stroke-linejoin="round"/>
+  <!-- Chin crease -->
+  <path d="M700 385 C670 405 630 415 590 420" stroke="#9db86a" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Underbite teeth -->
+  <polygon points="662,316 672,284 684,308" fill="#fffdf0" stroke="#1f5e2a" stroke-width="3" stroke-linejoin="round"/>
+  <polygon points="696,298 708,266 720,292" fill="#fffdf0" stroke="#1f5e2a" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Eye -->
+  <circle cx="490" cy="218" r="44" fill="#4caf50" stroke="#1f5e2a" stroke-width="5"/>
+  <circle cx="496" cy="218" r="30" fill="#fff8d6" stroke="#1f5e2a" stroke-width="3"/>
+  <ellipse cx="504" cy="220" rx="15" ry="9" fill="#1a1a1a"/>
+  <circle cx="510" cy="215" r="3.5" fill="#fff"/>
+  <path d="M455 190 L535 200" stroke="#1f5e2a" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Nostril -->
+  <ellipse cx="598" cy="268" rx="6" ry="3.5" fill="#1f5e2a" transform="rotate(30 598 268)"/>
+
+  <!-- Back leg -->
+  <ellipse cx="240" cy="440" rx="120" ry="68" fill="#43a047" stroke="#1f5e2a" stroke-width="5" transform="rotate(-20 240 440)"/>
+  <path d="M150 492 C200 482 300 500 370 510 C392 515 392 537 370 537 L170 532 C138 527 133 497 150 492 Z" fill="#4caf50" stroke="#1f5e2a" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="385" cy="512" rx="16" ry="8" fill="#4caf50" stroke="#1f5e2a" stroke-width="4"/>
+  <ellipse cx="392" cy="525" rx="16" ry="8" fill="#4caf50" stroke="#1f5e2a" stroke-width="4"/>
+  <ellipse cx="385" cy="538" rx="16" ry="8" fill="#4caf50" stroke="#1f5e2a" stroke-width="4"/>
+
+  <!-- Front leg -->
+  <path d="M445 415 C438 460 455 500 475 520 L525 524 C540 526 540 542 525 542 L452 542 C420 520 400 470 408 418 Z" fill="#4caf50" stroke="#1f5e2a" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="535" cy="522" rx="14" ry="7" fill="#4caf50" stroke="#1f5e2a" stroke-width="4"/>
+  <ellipse cx="542" cy="534" rx="14" ry="7" fill="#4caf50" stroke="#1f5e2a" stroke-width="4"/>
+  <ellipse cx="533" cy="545" rx="14" ry="7" fill="#4caf50" stroke="#1f5e2a" stroke-width="4"/>
+</svg>

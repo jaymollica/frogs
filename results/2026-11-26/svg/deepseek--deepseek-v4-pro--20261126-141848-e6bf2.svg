@@ -1,0 +1,180 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e0f2f1" />
+      <stop offset="100%" stop-color="#a5d6a7" />
+    </radialGradient>
+    <radialGradient id="eyeGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#e0e0e0" />
+    </radialGradient>
+    <radialGradient id="irisGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f4a261" />
+      <stop offset="100%" stop-color="#e76f51" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="800" fill="#f1f8e9" />
+  <circle cx="400" cy="400" r="350" fill="url(#bgGrad)" />
+
+  <!-- Back Leg (Behind Body) -->
+  <g id="back-leg">
+    <path d="M 230,350 C 150,380 120,480 180,550 C 220,600 280,630 320,650 C 280,600 250,550 260,480 C 270,420 270,380 230,350 Z" fill="#1e5631" />
+    <!-- Back Foot -->
+    <g fill="#1e5631">
+      <ellipse cx="260" cy="600" rx="20" ry="30" transform="rotate(-40 260 600)" />
+      <ellipse cx="300" cy="650" rx="10" ry="25" transform="rotate(-20 300 650)" />
+      <ellipse cx="280" cy="660" rx="10" ry="25" transform="rotate(-40 280 660)" />
+      <ellipse cx="250" cy="655" rx="10" ry="25" transform="rotate(-60 250 655)" />
+      <ellipse cx="230" cy="635" rx="10" ry="25" transform="rotate(-80 230 635)" />
+      <ellipse cx="220" cy="610" rx="10" ry="25" transform="rotate(-100 220 610)" />
+    </g>
+  </g>
+
+  <!-- Main Body & Head -->
+  <g id="main-body">
+    <path d="M 250,300
+             C 200,200 220,100 320,120
+             C 380,130 460,110 500,150
+             C 540,180 580,200 610,240
+             C 630,260 620,280 590,280
+             C 560,290 530,310 500,320
+             C 560,370 640,460 680,560
+             C 660,630 600,660 520,630
+             C 460,610 430,670 430,720
+             L 620,720
+             L 620,600
+             C 570,560 520,530 520,480
+             C 520,440 490,420 450,420
+             C 410,420 360,450 310,430
+             C 270,410 280,370 250,300 Z" fill="#2d6a4f" />
+
+    <!-- Underbelly -->
+    <path d="M 430,450 C 470,480 520,520 520,570 C 520,630 500,680 460,720 L 600,720 L 600,600 C 550,560 520,540 520,480 C 520,450 480,430 430,450 Z" fill="#b7e4c7" opacity="0.3" />
+  </g>
+
+  <!-- Tympanum (Ear) -->
+  <g id="tympanum">
+    <circle cx="350" cy="220" r="22" fill="#40916c" />
+    <circle cx="350" cy="220" r="18" fill="#2d6a4f" />
+    <circle cx="350" cy="220" r="10" fill="#1b4332" />
+  </g>
+
+  <!-- Body Spots & Warts -->
+  <g id="spots">
+    <g fill="#1b4332">
+      <circle cx="320" cy="200" r="12" />
+      <circle cx="340" cy="240" r="8" />
+      <circle cx="280" cy="280" r="15" />
+      <circle cx="450" cy="180" r="10" />
+      <circle cx="480" cy="200" r="14" />
+      <circle cx="520" cy="220" r="8" />
+      <circle cx="550" cy="250" r="12" />
+      <circle cx="200" cy="250" r="18" />
+      <circle cx="180" cy="300" r="12" />
+      <circle cx="220" cy="320" r="14" />
+      <circle cx="250" cy="380" r="10" />
+      <circle cx="200" cy="450" r="8" />
+      <circle cx="220" cy="480" r="12" />
+      <circle cx="480" cy="520" r="8" />
+      <circle cx="560" cy="580" r="10" />
+      <circle cx="350" cy="160" r="8" />
+      <circle cx="470" cy="130" r="12" />
+      <circle cx="510" cy="190" r="10" />
+      <circle cx="550" cy="230" r="6" />
+      <circle cx="240" cy="240" r="10" />
+      <circle cx="260" cy="260" r="14" />
+      <circle cx="290" cy="310" r="8" />
+      <circle cx="180" cy="350" r="12" />
+    </g>
+    <g fill="#52b788" opacity="0.6">
+      <circle cx="210" cy="270" r="6" />
+      <circle cx="230" cy="290" r="5" />
+      <circle cx="260" cy="310" r="7" />
+      <circle cx="190" cy="330" r="6" />
+      <circle cx="360" cy="250" r="5" />
+      <circle cx="380" cy="260" r="7" />
+      <circle cx="600" cy="560" r="8" />
+      <circle cx="620" cy="580" r="12" />
+      <circle cx="640" cy="610" r="10" />
+      <circle cx="580" cy="620" r="6" />
+    </g>
+  </g>
+
+  <!-- Mouth Interior (Massive Underbite opening) -->
+  <g id="mouth-interior">
+    <path d="M 450,420 C 500,400 540,360 590,280 C 630,350 660,430 670,500 C 630,530 570,520 510,460 Z" fill="#4a0e0e" />
+    <path d="M 500,320 C 550,360 620,440 650,520 C 600,490 550,460 500,420 Z" fill="#2b0000" opacity="0.6" />
+  </g>
+
+  <!-- Habsburg Lower Lip / Jaw Roll -->
+  <g id="habsburg-lip">
+    <!-- Base Lip Roll -->
+    <path d="M 500,320 C 560,350 630,410 670,500 C 680,540 650,570 600,560 C 560,550 520,510 490,450 C 470,400 470,370 500,320 Z" fill="#95d5b2" />
+    <!-- Lip Crease / Shadow for thickness -->
+    <path d="M 500,320 C 560,350 630,410 670,500 C 660,510 630,520 590,510 C 560,500 530,460 490,410 Z" fill="none" stroke="#40916c" stroke-width="8" stroke-linecap="round" />
+    <!-- Lip Highlight for everted wet look -->
+    <path d="M 520,340 C 580,380 640,450 670,540 C 660,560 640,570 610,560 C 570,550 540,510 510,460 Z" fill="#ffffff" opacity="0.2" />
+  </g>
+
+  <!-- Chin Texture and Depth -->
+  <g id="chin-details">
+    <!-- Mentalis crease -->
+    <path d="M 600,580 C 610,600 590,630 560,640" fill="none" stroke="#1b4332" stroke-width="6" stroke-linecap="round" />
+    <!-- Additional chin spots -->
+    <circle cx="580" cy="600" r="4" fill="#2d6a4f" />
+    <circle cx="610" cy="620" r="6" fill="#2d6a4f" />
+  </g>
+
+  <!-- Eye Socket & Eye -->
+  <g id="eye">
+    <!-- Eye Socket Base -->
+    <circle cx="420" cy="150" r="55" fill="#1e5631" />
+    <circle cx="420" cy="150" r="50" fill="#2d6a4f" />
+    <!-- Eyeball -->
+    <circle cx="430" cy="150" r="40" fill="url(#eyeGrad)" />
+    <!-- Iris -->
+    <circle cx="445" cy="150" r="22" fill="url(#irisGrad)" />
+    <!-- Pupil (Horizontal slit) -->
+    <ellipse cx="455" cy="150" rx="4" ry="18" fill="#111111" />
+    <!-- Specular Highlight -->
+    <circle cx="440" cy="135" r="8" fill="#ffffff" />
+    <circle cx="465" cy="160" r="3" fill="#ffffff" />
+    <!-- Eyelid fold -->
+    <path d="M 360,160 C 380,120 460,120 480,160 C 450,130 400,130 360,160 Z" fill="#1e5631" />
+  </g>
+
+  <!-- Front Leg (In front of Body) -->
+  <g id="front-leg">
+    <path d="M 460,480 C 480,520 520,560 540,570 C 560,580 570,590 580,620 C 590,630 600,620 590,610 C 560,580 520,530 500,460 Z" fill="#2d6a4f" />
+    <!-- Front Foot / Hand -->
+    <g fill="#2d6a4f">
+      <circle cx="570" cy="605" r="15" />
+      <ellipse cx="590" cy="615" rx="8" ry="15" transform="rotate(30 590 615)" />
+      <ellipse cx="585" cy="595" rx="8" ry="15" transform="rotate(10 585 595)" />
+      <ellipse cx="565" cy="580" rx="8" ry="15" transform="rotate(-15 565 580)" />
+      <ellipse cx="550" cy="585" rx="8" ry="15" transform="rotate(-40 550 585)" />
+    </g>
+    <!-- Toe Pads / Highlights -->
+    <g fill="#95d5b2" opacity="0.6">
+      <circle cx="590" cy="615" r="4" />
+      <circle cx="585" cy="595" r="4" />
+      <circle cx="565" cy="580" r="4" />
+      <circle cx="550" cy="585" r="4" />
+    </g>
+  </g>
+
+  <!-- Nostril -->
+  <g id="nostril">
+    <ellipse cx="570" cy="220" rx="10" ry="6" fill="#1b4332" transform="rotate(-20 570 220)" />
+    <path d="M 565,218 C 570,215 575,215 578,220" fill="none" stroke="#1b4332" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <!-- Body Contour Lines (Skin folds) -->
+  <g id="body-lines">
+    <path d="M 280,300 C 300,320 320,330 350,320" fill="none" stroke="#1b4332" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+    <path d="M 250,350 C 280,370 310,380 350,370" fill="none" stroke="#1b4332" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+    <path d="M 460,600 C 480,620 510,630 540,610" fill="none" stroke="#1b4332" stroke-width="4" stroke-linecap="round" opacity="0.6" />
+  </g>
+</svg>

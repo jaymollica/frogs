@@ -1,0 +1,228 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#283593" />
+      <stop offset="100%" stop-color="#1A237E" />
+    </radialGradient>
+    
+    <!-- Frog Body Gradient -->
+    <radialGradient id="bodyGrad" cx="40%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#81C784" />
+      <stop offset="100%" stop-color="#388E3C" />
+    </radialGradient>
+
+    <!-- Frog Belly Gradient -->
+    <radialGradient id="bellyGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E8F5E9" />
+      <stop offset="100%" stop-color="#A5D6A7" />
+    </radialGradient>
+
+    <!-- Jaw Gradient -->
+    <radialGradient id="jawGrad" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#C8E6C9" />
+      <stop offset="100%" stop-color="#66BB6A" />
+    </radialGradient>
+
+    <!-- Eye Gradient -->
+    <radialGradient id="eyeGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="60%" stop-color="#FFF59D" />
+      <stop offset="100%" stop-color="#FBC02D" />
+    </radialGradient>
+
+    <!-- Lip Gradient -->
+    <linearGradient id="lipGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#EF9A9A" />
+      <stop offset="50%" stop-color="#E57373" />
+      <stop offset="100%" stop-color="#C62828" />
+    </linearGradient>
+
+    <!-- Drop Shadow for Characters -->
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="3" dy="5" stdDeviation="4" flood-color="#000" flood-opacity="0.4" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" fill="url(#bgGrad)" />
+
+  <!-- Royal Ermine Robe (Cape) -->
+  <path d="M 60 480 L 60 380 Q 80 340 120 320 L 380 320 Q 420 340 440 380 L 440 480 Z" fill="#B71C1C" />
+  <!-- Ermine Spots -->
+  <g fill="#FFFFFF">
+    <circle cx="90" cy="420" r="12" />
+    <circle cx="140" cy="460" r="15" />
+    <circle cx="190" cy="430" r="10" />
+    <circle cx="240" cy="470" r="18" />
+    <circle cx="290" cy="440" r="14" />
+    <circle cx="340" cy="470" r="16" />
+    <circle cx="390" cy="430" r="11" />
+    <circle cx="430" cy="450" r="13" />
+  </g>
+
+  <!-- Royal Ruff Collar -->
+  <g fill="#FFFFFF" stroke="#B0BEC5" stroke-width="2">
+    <circle cx="70" cy="350" r="30" />
+    <circle cx="100" cy="360" r="32" />
+    <circle cx="130" cy="370" r="34" />
+    <circle cx="160" cy="375" r="36" />
+    <circle cx="190" cy="380" r="38" />
+    <circle cx="220" cy="385" r="40" />
+    <circle cx="250" cy="385" r="40" />
+    <circle cx="280" cy="385" r="40" />
+    <circle cx="310" cy="380" r="38" />
+    <circle cx="340" cy="375" r="36" />
+    <circle cx="370" cy="370" r="34" />
+    <circle cx="400" cy="360" r="32" />
+    <circle cx="430" cy="350" r="30" />
+  </g>
+
+  <!-- Back Legs -->
+  <g fill="url(#bodyGrad)">
+    <!-- Left Leg -->
+    <path d="M 160 420 Q 90 440 80 490 L 140 490 Q 140 450 170 440 Z" />
+    <!-- Left Foot (Webbed) -->
+    <path d="M 80 490 Q 50 510 80 520 L 130 520 Q 100 510 120 490 Z" />
+    <circle cx="80" cy="520" r="8" fill="#2E7D32" />
+    <circle cx="100" cy="525" r="8" fill="#2E7D32" />
+    <circle cx="120" cy="520" r="8" fill="#2E7D32" />
+
+    <!-- Right Leg -->
+    <path d="M 340 420 Q 410 440 420 490 L 360 490 Q 360 450 330 440 Z" />
+    <!-- Right Foot (Webbed) -->
+    <path d="M 420 490 Q 450 510 420 520 L 370 520 Q 400 510 380 490 Z" />
+    <circle cx="420" cy="520" r="8" fill="#2E7D32" />
+    <circle cx="400" cy="525" r="8" fill="#2E7D32" />
+    <circle cx="380" cy="520" r="8" fill="#2E7D32" />
+  </g>
+
+  <!-- Main Body -->
+  <ellipse cx="250" cy="380" rx="160" ry="130" fill="url(#bodyGrad)" filter="url(#shadow)" />
+  <ellipse cx="250" cy="400" rx="120" ry="95" fill="url(#bellyGrad)" />
+
+  <!-- Skin Spots -->
+  <g fill="#2E7D32" opacity="0.5">
+    <circle cx="140" cy="320" r="12" />
+    <circle cx="170" cy="360" r="18" />
+    <circle cx="120" cy="400" r="10" />
+    <circle cx="360" cy="320" r="14" />
+    <circle cx="340" cy="360" r="20" />
+    <circle cx="380" cy="400" r="9" />
+    <circle cx="220" cy="450" r="15" />
+    <circle cx="280" cy="460" r="12" />
+  </g>
+
+  <!-- Front Arms -->
+  <g fill="url(#bodyGrad)" filter="url(#shadow)">
+    <!-- Left Arm -->
+    <path d="M 120 360 Q 80 400 100 440 Q 110 450 130 440 Q 140 410 150 390 Z" />
+    <circle cx="100" cy="440" r="15" />
+    <!-- Left Fingers -->
+    <circle cx="80" cy="450" r="8" fill="#2E7D32" />
+    <circle cx="90" cy="460" r="8" fill="#2E7D32" />
+    <circle cx="105" cy="460" r="8" fill="#2E7D32" />
+
+    <!-- Right Arm -->
+    <path d="M 380 360 Q 420 400 400 440 Q 390 450 370 440 Q 360 410 350 390 Z" />
+    <circle cx="400" cy="440" r="15" />
+    <!-- Right Fingers -->
+    <circle cx="420" cy="450" r="8" fill="#2E7D32" />
+    <circle cx="410" cy="460" r="8" fill="#2E7D32" />
+    <circle cx="395" cy="460" r="8" fill="#2E7D32" />
+  </g>
+
+  <!-- Head Base -->
+  <ellipse cx="250" cy="260" rx="150" ry="90" fill="url(#bodyGrad)" filter="url(#shadow)" />
+
+  <!-- Eye Stalks -->
+  <line x1="160" y1="230" x2="160" y2="140" stroke="#558B2F" stroke-width="35" stroke-linecap="round" />
+  <line x1="340" y1="230" x2="340" y2="140" stroke="#558B2F" stroke-width="35" stroke-linecap="round" />
+
+  <!-- Eyes (Spheres) -->
+  <g filter="url(#shadow)">
+    <!-- Left Eye -->
+    <circle cx="160" cy="140" r="55" fill="url(#eyeGrad)" />
+    <!-- Right Eye -->
+    <circle cx="340" cy="140" r="55" fill="url(#eyeGrad)" />
+
+    <!-- Bloodshot Veins Left -->
+    <g fill="none" stroke="#E53935" stroke-width="3">
+      <path d="M 125 110 Q 115 130 130 150" />
+      <path d="M 145 100 Q 135 120 150 140" />
+      <path d="M 180 95 Q 180 120 185 140" />
+      <path d="M 195 110 Q 205 130 190 150" />
+    </g>
+    <!-- Bloodshot Veins Right -->
+    <g fill="none" stroke="#E53935" stroke-width="3">
+      <path d="M 375 110 Q 385 130 370 150" />
+      <path d="M 355 100 Q 365 120 350 140" />
+      <path d="M 320 95 Q 320 120 315 140" />
+      <path d="M 305 110 Q 295 130 310 150" />
+    </g>
+
+    <!-- Pupils -->
+    <circle cx="170" cy="145" r="20" fill="#1A237E" />
+    <circle cx="330" cy="145" r="20" fill="#1A237E" />
+
+    <!-- Eye Highlights -->
+    <circle cx="175" cy="140" r="6" fill="#FFFFFF" />
+    <circle cx="335" cy="140" r="6" fill="#FFFFFF" />
+
+    <!-- Heavy Eyelids (Habsburg Trait) -->
+    <path d="M 105 140 Q 160 100 215 140 L 215 160 Q 160 140 105 160 Z" fill="#2E7D32" />
+    <path d="M 285 140 Q 340 100 395 140 L 395 160 Q 340 140 285 160 Z" fill="#2E7D32" />
+  </g>
+
+  <!-- Jowls (Mandibular Expansion) -->
+  <g fill="#2E7D32" opacity="0.9">
+    <path d="M 100 260 C 70 320, 80 380, 130 390 C 140 340, 150 300, 160 280 Z" />
+    <path d="M 400 260 C 430 320, 420 380, 370 390 C 360 340, 350 300, 340 280 Z" />
+  </g>
+
+  <!-- The Habsburg Jaw (Protruding Lower Face) -->
+  <path d="M 110 290 C 80 410, 170 480, 250 490 C 330 480, 420 410, 390 290 C 350 340, 310 370, 250 370 C 190 370, 150 340, 110 290 Z" fill="url(#jawGrad)" filter="url(#shadow)" />
+  
+  <!-- Neck Shadow (Underbite Depth) -->
+  <path d="M 110 290 C 80 410, 170 480, 250 490 C 330 480, 420 410, 390 290 C 400 430, 330 500, 250 510 C 170 500, 100 430, 110 290 Z" fill="#1B5E20" opacity="0.6" />
+
+  <!-- Nose -->
+  <ellipse cx="250" cy="280" rx="45" ry="30" fill="#558B2F" />
+  <ellipse cx="230" cy="270" rx="8" ry="12" fill="#1B5E20" />
+  <ellipse cx="270" cy="270" rx="8" ry="12" fill="#1B5E20" />
+
+  <!-- Mouth Line (Frown) -->
+  <path d="M 100 290 Q 180 320 250 290 Q 320 320 400 290" fill="none" stroke="#1B5E20" stroke-width="8" stroke-linecap="round" />
+
+  <!-- Lower Lip (Thick, Everted, Habsburg Lip) -->
+  <path d="M 100 290 Q 180 320 250 290 Q 320 320 400 290 C 380 370, 320 430, 250 430 C 180 430, 120 370, 100 290 Z" fill="url(#lipGrad)" />
+  
+  <!-- Lip Highlight -->>
+  <path d="M 130 320 Q 250 360 370 320 Q 250 335 130 320 Z" fill="#FFCDD2" opacity="0.6" />
+
+  <!-- Lip Wrinkles (Fleshy Texture) -->
+  <g fill="none" stroke="#B71C1C" stroke-width="4" opacity="0.5">
+    <path d="M 140 370 Q 250 400 360 370" />
+    <path d="M 160 350 Q 250 375 340 350" />
+  </g>
+
+  <!-- Protruding Teeth (Mandibular Prognathism) -->
+  <g fill="#FFF59D" stroke="#F57F17" stroke-width="3" stroke-linejoin="round">
+    <path d="M 150 320 L 160 260 L 170 320 Z" />
+    <path d="M 190 310 L 200 250 L 210 310 Z" />
+    <path d="M 230 295 L 240 240 L 250 295 Z" />
+    <path d="M 270 295 L 280 240 L 290 295 Z" />
+    <path d="M 310 310 L 320 250 L 330 310 Z" />
+    <path d="M 340 320 L 350 260 L 360 320 Z" />
+  </g>
+
+  <!-- Royal Order of the Golden Fleece (Medallion) -->
+  <g filter="url(#shadow)">
+    <path d="M 130 410 Q 250 490 370 410" fill="none" stroke="#FFD700" stroke-width="12" />
+    <circle cx="250" cy="460" r="30" fill="#FFD700" />
+    <circle cx="250" cy="460" r="22" fill="#FFF59D" />
+    <path d="M 240 460 L 260 460 M 250 450 L 250 470" stroke="#F57F17" stroke-width="5" />
+    <!-- Golden Fleece Ram -->
+    <path d="M 240 460 Q 245 450 250 450 Q 255 450 260 460 Z" fill="#F57F17" />
+  </g>
+</svg>

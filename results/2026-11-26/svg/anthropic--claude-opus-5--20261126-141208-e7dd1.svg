@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="skin" cx="38%" cy="28%" r="80%">
+      <stop offset="0%" stop-color="#a8da72"/>
+      <stop offset="60%" stop-color="#72b448"/>
+      <stop offset="100%" stop-color="#4c8430"/>
+    </radialGradient>
+    <radialGradient id="jawg" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#9ed066"/>
+      <stop offset="100%" stop-color="#5f9c38"/>
+    </radialGradient>
+    <radialGradient id="eyeg" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#e2e8d0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="200" cy="372" rx="130" ry="16" fill="#000" opacity="0.15"/>
+
+  <!-- back legs -->
+  <ellipse cx="88" cy="330" rx="46" ry="30" fill="#5d9b37"/>
+  <ellipse cx="312" cy="330" rx="46" ry="30" fill="#5d9b37"/>
+  <path d="M50 345 q-22 6 -30 14 q12 8 28 4" fill="#6fae44" stroke="#3f6f24" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M350 345 q22 6 30 14 q-12 8 -28 4" fill="#6fae44" stroke="#3f6f24" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- body -->
+  <ellipse cx="200" cy="300" rx="118" ry="72" fill="url(#skin)" stroke="#3f6f24" stroke-width="4"/>
+  <ellipse cx="200" cy="318" rx="78" ry="48" fill="#d7e8a8" opacity="0.75"/>
+
+  <!-- front feet -->
+  <path d="M138 352 q-30 10 -40 22 q18 10 44 2" fill="#79b94b" stroke="#3f6f24" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M262 352 q30 10 40 22 q-18 10 -44 2" fill="#79b94b" stroke="#3f6f24" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- HABSBURG JAW: massively protruding, elongated lower jaw -->
+  <path d="M104 182
+           C 66 212, 70 262, 96 296
+           C 124 334, 180 346, 200 346
+           C 220 346, 276 334, 304 296
+           C 330 262, 334 212, 296 182 Z"
+        fill="url(#jawg)" stroke="#3f6f24" stroke-width="5" stroke-linejoin="round"/>
+  <!-- chin crease / heavy mandible shading -->
+  <path d="M132 300 q68 36 136 0" fill="none" stroke="#49802b" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  <path d="M150 322 q50 18 100 0" fill="none" stroke="#49802b" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- head (upper jaw sits back, shorter than lower jaw) -->
+  <path d="M200 70
+           C 110 70, 76 128, 82 178
+           C 86 212, 140 228, 200 228
+           C 260 228, 314 212, 318 178
+           C 324 128, 290 70, 200 70 Z"
+        fill="url(#skin)" stroke="#3f6f24" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- protruding lower lip overlapping the upper jaw -->
+  <path d="M86 204 C 120 248, 280 248, 314 204 C 300 236, 252 254, 200 254 C 148 254, 100 236, 86 204 Z"
+        fill="#8cc457" stroke="#3f6f24" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- mouth line (underbite: upper lip tucked behind) -->
+  <path d="M92 196 Q 200 222, 308 196" fill="none" stroke="#2f5a1c" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- lower teeth sticking up over the upper lip -->
+  <path d="M168 206 l-2 -24 q12 -5 24 0 l-2 25 z" fill="#fffdf2" stroke="#2f5a1c" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M212 207 l-2 -25 q12 -5 24 0 l-2 24 z" fill="#fffdf2" stroke="#2f5a1c" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- nostrils -->
+  <ellipse cx="176" cy="160" rx="6" ry="4.5" fill="#2f5a1c"/>
+  <ellipse cx="224" cy="160" rx="6" ry="4.5" fill="#2f5a1c"/>
+
+  <!-- bulging eyes -->
+  <g>
+    <circle cx="140" cy="76" r="46" fill="url(#skin)" stroke="#3f6f24" stroke-width="5"/>
+    <circle cx="260" cy="76" r="46" fill="url(#skin)" stroke="#3f6f24" stroke-width="5"/>
+    <circle cx="140" cy="80" r="31" fill="url(#eyeg)" stroke="#3f6f24" stroke-width="3"/>
+    <circle cx="260" cy="80" r="31" fill="url(#eyeg)" stroke="#3f6f24" stroke-width="3"/>
+    <ellipse cx="142" cy="82" rx="12" ry="17" fill="#111"/>
+    <ellipse cx="258" cy="82" rx="12" ry="17" fill="#111"/>
+    <circle cx="136" cy="74" r="5" fill="#fff"/>
+    <circle cx="252" cy="74" r="5" fill="#fff"/>
+    <!-- droopy noble eyelids -->
+    <path d="M110 64 q30 -22 62 -2" fill="none" stroke="#3f6f24" stroke-width="5" stroke-linecap="round"/>
+    <path d="M230 62 q30 -20 62 2" fill="none" stroke="#3f6f24" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- cheek spots -->
+  <circle cx="106" cy="150" r="7" fill="#4c8430" opacity="0.5"/>
+  <circle cx="294" cy="150" r="7" fill="#4c8430" opacity="0.5"/>
+</svg>

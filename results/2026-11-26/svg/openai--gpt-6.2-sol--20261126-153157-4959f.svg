@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 320" role="img" aria-labelledby="title">
+  <title id="title">A green frog with a dramatically protruding lower jaw</title>
+  <ellipse cx="222" cy="279" rx="176" ry="13" fill="#dcebd8"/>
+  <g stroke="#234b3a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M107 179c-30-9-58 13-56 40 1 17 13 28 31 35l-26 8c-9 3-9 12 1 13l89-1 19-50Z" fill="#61a957"/>
+    <path d="M94 219c-4-11 4-22 16-24" fill="none"/>
+    <path d="M104 170c11-49 46-68 94-59 47 9 70 54 65 104-5 46-32 62-82 60-54-3-90-31-77-105Z" fill="#7dc363"/>
+    <path d="M151 233c11 15 24 20 42 20" fill="none" stroke="#54994e"/>
+    <path d="M206 207c-12 20-14 38-6 56l-16 4c-8 2-7 10 1 11h60c11-1 10-9 2-12l-16-5 12-44" fill="#8ece6c"/>
+    <path d="M225 277l-6-8m22 8-6-8M72 274l9-7m9 7 9-7" fill="none"/>
+    <path d="M159 160c-11-17-15-44-6-64 6-15 17-28 32-35 1-25 18-44 42-44 21 0 37 12 43 31 8-1 16 0 23 2 9-17 26-25 44-20 20 5 31 25 27 46-2 9-6 15-11 20 16 12 25 27 24 42-2 16-16 30-43 38l-111 19c-26 4-51-13-64-35Z" fill="#80c663"/>
+    <path d="M168 160c26 20 79 13 124-1 45-14 91-20 128-10 17 5 23 16 16 28-13 23-69 54-130 61-70 8-127-20-142-51-5-10-4-20 4-27Z" fill="#b7dc7c"/>
+    <path d="M171 164c31 22 81 15 124 4 50-13 92-20 131-15" fill="none"/>
+    <path d="M281 212c47 2 92-10 125-28" fill="none" stroke="#8ab95d"/>
+    <path d="M197 67c-1-19 11-34 29-34 18 0 31 14 32 32 0 18-12 31-29 31-18 0-31-12-32-29Zm103 4c1-15 12-26 26-24 15 2 24 14 22 29-2 14-13 24-27 22-14-2-23-13-21-27Z" fill="#fff3b8"/>
+    <ellipse cx="238" cy="65" rx="10" ry="15" fill="#234b3a" stroke="none"/>
+    <ellipse cx="334" cy="72" rx="8" ry="12" fill="#234b3a" stroke="none"/>
+    <circle cx="241" cy="59" r="3" fill="#fff" stroke="none"/>
+    <circle cx="336" cy="68" r="2.5" fill="#fff" stroke="none"/>
+    <path d="m339 120 3-2m15 3 3-2" fill="none"/>
+  </g>
+  <g fill="#539d50">
+    <circle cx="180" cy="120" r="5"/>
+    <circle cx="194" cy="132" r="3"/>
+    <circle cx="177" cy="138" r="3"/>
+    <circle cx="123" cy="192" r="5"/>
+    <circle cx="137" cy="204" r="3"/>
+    <circle cx="122" cy="212" r="3"/>
+  </g>
+</svg>

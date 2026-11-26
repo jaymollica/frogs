@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-labelledby="title desc">
+  <title id="title">Pondside pout</title>
+  <desc id="desc">A green frog in profile, with a golden eye and a broad lower jaw jutting far beyond its short snout.</desc>
+  <defs>
+    <linearGradient id="skin" x2=".35" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b6dd72"/>
+      <stop offset="1" stop-color="#57995c"/>
+    </linearGradient>
+    <linearGradient id="chin" x2="0" y2="1">
+      <stop stop-color="#eaf2ae"/>
+      <stop offset="1" stop-color="#b5d483"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="32" fill="#edf5e9"/>
+  <circle cx="340" cy="222" r="180" fill="#daeccc"/>
+  <ellipse cx="311" cy="394" rx="228" ry="14" fill="#c3dcca"/>
+  <g stroke="#254d40" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- The pale throat sweeps forward into a long, upturned chin. -->
+    <path d="M298 235 Q364 214 437 235 Q474 247 514 234 Q549 222 565 209 Q578 198 582 210 Q591 238 560 265 Q529 292 457 295 Q397 295 362 333 Q332 358 291 336 Z" fill="url(#chin)"/>
+    <path d="M106 325 Q112 273 172 245 Q215 227 250 179 Q265 158 299 149 Q304 102 347 98 Q390 93 406 140 Q415 164 441 178 Q476 195 478 214 Q480 227 462 235 Q438 245 398 238 Q365 232 346 251 Q324 274 313 312 Q299 355 245 367 Q177 385 131 365 Q101 352 106 325 Z" fill="url(#skin)"/>
+    <!-- Folded haunch and long webbed hind foot. -->
+    <path d="M230 299 Q213 274 179 282 Q132 291 117 330 Q106 356 131 369 Q153 381 197 369 L143 385 Q125 389 110 383 Q93 376 84 384 Q81 392 103 397 Q140 408 203 395 L258 382 Q272 377 265 365 Q260 357 232 359 L200 361 Q247 335 230 299 Z" fill="#79b66b"/>
+    <path d="M305 278 Q322 264 335 278 Q341 287 334 308 L313 359 Q309 370 322 374 L349 378 Q365 370 375 376 Q380 381 367 388 Q386 384 392 391 Q392 399 366 400 L317 396 Q279 392 282 368 L291 313" fill="#88bf72"/>
+    <circle cx="354" cy="146" r="34" fill="#d1e69a"/>
+    <circle cx="358" cy="143" r="25" fill="#efbc55"/>
+    <path d="M338 144 Q355 132 378 141 Q361 154 338 144 Z" fill="#233f34" stroke="none"/>
+    <circle cx="365" cy="134" r="5" fill="#fff6d8" stroke="none"/>
+    <path d="M441 236 Q474 249 515 235 Q548 225 567 210" fill="none"/>
+    <path d="M454 201 q5 -4 10 1" fill="none"/>
+  </g>
+  <g fill="#518a56">
+    <ellipse cx="256" cy="211" rx="12" ry="7" transform="rotate(-34 256 211)"/>
+    <ellipse cx="278" cy="197" rx="7" ry="5"/>
+    <ellipse cx="235" cy="229" rx="7" ry="4"/>
+    <ellipse cx="165" cy="306" rx="10" ry="6" transform="rotate(-24 165 306)"/>
+    <circle cx="184" cy="298" r="4"/>
+  </g>
+  <g fill="#bbd385">
+    <circle cx="418" cy="259" r="4"/>
+    <circle cx="432" cy="263" r="3"/>
+    <circle cx="445" cy="256" r="3"/>
+  </g>
+  <path d="M486 275 Q532 272 554 250" fill="none" stroke="#f7f6cc" stroke-width="6" stroke-linecap="round"/>
+</svg>

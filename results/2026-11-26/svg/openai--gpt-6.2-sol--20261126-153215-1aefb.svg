@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">A green frog with a dramatically protruding lower jaw</title>
+  <defs>
+    <linearGradient id="skin" x2="0" y2="1">
+      <stop stop-color="#a0d65c"/>
+      <stop offset="1" stop-color="#4b9e48"/>
+    </linearGradient>
+    <linearGradient id="chin" x2="0" y2="1">
+      <stop stop-color="#e2ed91"/>
+      <stop offset="1" stop-color="#9bc957"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="235" cy="317" rx="166" ry="16" fill="#20452d" opacity=".13"/>
+  <g stroke="#234a32" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M171 219C100 200 68 244 109 281c6 5 13 9 21 12-26-3-45 3-44 13 1 10 48 12 79 3l43-43z" fill="#549e46"/>
+    <path d="M159 173c-33 30-42 93-9 122 32 28 107 26 143-4 33-28 26-91-13-113z" fill="url(#skin)"/>
+    <path d="M206 225c-23 19-28 59-3 78 20 14 57 8 76-12 17-18 9-53-9-69z" fill="#c4df78" stroke="none"/>
+    <path d="M175 246c-8 19-9 35-3 49-14 1-30 6-27 14 3 9 36 7 47 1 13-8 16-25 21-47" fill="#75b950"/>
+    <path d="M261 255c4 20 9 30 18 38-11 4-15 12-8 17 8 6 36 2 43-5 8-8-10-31-13-59" fill="#75b950"/>
+    <path d="M122 148c-4-39 17-73 48-74 28-1 43 19 45 40 13-4 27-5 39-4 1-31 22-52 49-50 29 2 47 29 43 62 24 9 40 24 38 43-2 22-33 30-74 30l-147 10c-27-7-40-26-41-57z" fill="url(#skin)"/>
+    <path d="M137 177c28-14 57-4 85 1 42 8 81 4 120-5 41-10 81-9 89 8 11 23-31 50-87 63-81 19-152 16-189-12-20-15-29-42-18-55z" fill="url(#chin)"/>
+    <path d="M147 183c41 17 93 25 147 22 55-3 96-20 128-21" fill="none"/>
+    <path d="M273 226c43 0 82-8 111-19" fill="none" stroke="#f3f7bb" stroke-width="5" opacity=".8"/>
+    <ellipse cx="174" cy="119" rx="23" ry="26" fill="#fff4bd" stroke-width="5"/>
+    <ellipse cx="303" cy="106" rx="25" ry="28" fill="#fff4bd" stroke-width="5"/>
+  </g>
+  <g fill="#20392a">
+    <ellipse cx="184" cy="121" rx="9" ry="15"/>
+    <ellipse cx="314" cy="108" rx="10" ry="16"/>
+    <ellipse cx="352" cy="151" rx="4" ry="3" transform="rotate(-18 352 151)"/>
+    <ellipse cx="368" cy="154" rx="4" ry="3" transform="rotate(18 368 154)"/>
+  </g>
+  <g fill="#fffbe1">
+    <circle cx="187" cy="116" r="3"/>
+    <circle cx="317" cy="103" r="3.5"/>
+  </g>
+  <g fill="#397d43" opacity=".55">
+    <circle cx="152" cy="158" r="4"/>
+    <circle cx="166" cy="164" r="3"/>
+    <circle cx="178" cy="157" r="2.5"/>
+    <circle cx="112" cy="251" r="4"/>
+    <circle cx="123" cy="238" r="3"/>
+  </g>
+</svg>

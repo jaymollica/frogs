@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 350" width="400" height="350">
+  <defs>
+    <radialGradient id="lilyGrad" cx="48%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#5da142"/>
+      <stop offset="75%" stop-color="#3f7a29"/>
+      <stop offset="100%" stop-color="#2c581c"/>
+    </radialGradient>
+    <linearGradient id="skinTop" x1="0%" y1="0%" x2="20%" y2="100%">
+      <stop offset="0%" stop-color="#7ec850"/>
+      <stop offset="55%" stop-color="#599e32"/>
+      <stop offset="100%" stop-color="#3e7621"/>
+    </linearGradient>
+    <linearGradient id="skinDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4e8c2c"/>
+      <stop offset="100%" stop-color="#2e5918"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2eab7"/>
+      <stop offset="65%" stop-color="#dfd291"/>
+      <stop offset="100%" stop-color="#c3b470"/>
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="15%" y1="0%" x2="85%" y2="100%">
+      <stop offset="0%" stop-color="#69b03d"/>
+      <stop offset="50%" stop-color="#589b31"/>
+      <stop offset="100%" stop-color="#3b6e1f"/>
+    </linearGradient>
+    <radialGradient id="eyeIris" cx="40%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#ffd94a"/>
+      <stop offset="70%" stop-color="#e39417"/>
+      <stop offset="100%" stop-color="#9c5607"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Lily pad -->
+  <path d="M 195 274 C 295 274 365 292 365 314 C 365 336 288 346 195 346 C 102 346 30 332 30 310 C 30 295 75 280 140 276 L 178 302 L 160 275 C 171 274 183 274 195 274 Z" fill="url(#lilyGrad)" stroke="#234715" stroke-width="2.5"/>
+  <path d="M 178 302 L 265 318 M 178 302 L 105 320 M 178 302 L 210 335" stroke="#76b858" stroke-width="1.5" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Ground shadow under frog -->
+  <ellipse cx="192" cy="308" rx="112" ry="18" fill="#18320e" opacity="0.42"/>
+
+  <!-- Far front leg -->
+  <path d="M 248 212 C 275 218 286 248 278 282 L 295 295 C 298 299 292 302 286 299 L 274 294 L 276 304 C 276 308 269 308 267 303 L 263 293 L 252 298 C 247 300 244 295 248 290 L 259 279 C 261 255 252 238 235 232 Z" fill="url(#skinDark)" stroke="#264a14" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Far eye bump -->
+  <circle cx="272" cy="116" r="21" fill="url(#skinDark)" stroke="#264a14" stroke-width="2.5"/>
+  <ellipse cx="275" cy="116" rx="13" ry="12" fill="url(#eyeIris)" stroke="#264a14" stroke-width="2"/>
+  <ellipse cx="277" cy="116" rx="8.5" ry="4" fill="#141810" transform="rotate(-8 277 116)"/>
+  <circle cx="273" cy="112" r="2.6" fill="#ffffff" opacity="0.9"/>
+
+  <!-- Main torso -->
+  <path d="M 88 242 C 74 202 104 146 168 128 C 204 118 244 122 268 134 C 282 142 294 158 292 172 C 285 184 268 230 258 264 C 242 290 156 296 105 280 C 90 274 92 256 88 242 Z" fill="url(#skinTop)" stroke="#264a14" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Belly & Throat -->
+  <path d="M 162 284 C 198 286 244 282 264 260 C 276 242 276 218 270 198 L 210 198 C 195 224 176 254 162 284 Z" fill="url(#bellyGrad)" stroke="#8b7d42" stroke-width="2" opacity="0.95"/>
+
+  <!-- Back warts & spots -->
+  <ellipse cx="145" cy="162" rx="12" ry="8" fill="#467c25" opacity="0.65" transform="rotate(-18 145 162)"/>
+  <ellipse cx="176" cy="148" rx="9" ry="6" fill="#467c25" opacity="0.65" transform="rotate(-10 176 148)"/>
+  <circle cx="122" cy="184" r="6" fill="#467c25" opacity="0.6"/>
+  <circle cx="158" cy="182" r="5" fill="#92d665" opacity="0.55"/>
+  <circle cx="136" cy="204" r="4" fill="#467c25" opacity="0.55"/>
+
+  <!-- Upper snout (set back behind the huge lower jaw) -->
+  <path d="M 228 132 C 266 130 296 142 302 162 C 304 171 294 177 274 179 C 252 181 224 182 204 176" fill="url(#skinTop)" stroke="#264a14" stroke-width="3" stroke-linecap="round"/>
+  <!-- Nostril -->
+  <ellipse cx="290" cy="153" rx="3.2" ry="2" fill="#214010" transform="rotate(-15 290 153)"/>
+  <path d="M 286 149 C 289 147 293 148 295 151" fill="none" stroke="#96da6a" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Inside mouth shadow / upper gum gap -->
+  <path d="M 206 177 C 242 182 282 180 302 172 L 325 186 L 212 194 Z" fill="#5e2428"/>
+
+  <!-- Heavily protruding lower jaw -->
+  <path d="M 200 176
+           C 202 192 205 214 222 224
+           C 256 244 328 242 362 214
+           C 380 198 378 168 362 158
+           C 350 151 339 162 325 168
+           C 305 177 254 182 205 176 Z"
+        fill="url(#jawGrad)" stroke="#264a14" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- Underside cream highlight on massive chin -->
+  <path d="M 216 210 C 236 232 306 236 348 214 C 358 208 364 198 365 190 C 348 208 278 218 216 210 Z" fill="url(#bellyGrad)" opacity="0.9"/>
+
+  <!-- Lower lip rim and underbite curve -->
+  <path d="M 206 177 C 252 183 305 180 330 170 C 344 164 353 157 362 161 C 370 166 371 178 365 186" fill="none" stroke="#264a14" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 294 176 C 322 175 344 168 355 164" fill="none" stroke="#8fd462" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Blunt lower-jaw tusk/tooth nubs peeking over the underbite -->
+  <path d="M 332 169 L 336 159 L 342 166 Z" fill="#f7f2dc" stroke="#264a14" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M 306 176 L 309 169 L 314 175 Z" fill="#f7f2dc" stroke="#264a14" stroke-width="1.6" stroke-linejoin="round"/>
+
+  <!-- Jawline crease and chin warts -->
+  <path d="M 212 192 C 218 205 228 210 242 212" fill="none" stroke="#2e5918" stroke-width="2.2" stroke-linecap="round"/>
+  <circle cx="332" cy="195" r="4.5" fill="#467c25" opacity="0.65"/>
+  <circle cx="348" cy="186" r="3.2" fill="#467c25" opacity="0.6"/>
+  <circle cx="308" cy="202" r="5" fill="#467c25" opacity="0.55"/>
+
+  <!-- Near eye bump -->
+  <circle cx="232" cy="116" r="24" fill="url(#skinTop)" stroke="#264a14" stroke-width="2.8"/>
+  <!-- Grumpy brow ridge -->
+  <path d="M 211 103 C 224 95 245 96 254 106" fill="none" stroke="#264a14" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="234" cy="117" rx="14.5" ry="13.5" fill="url(#eyeIris)" stroke="#264a14" stroke-width="2.2"/>
+  <ellipse cx="236" cy="117" rx="9.5" ry="4.4" fill="#141810" transform="rotate(-6 236 117)"/>
+  <circle cx="230" cy="112" r="3.2" fill="#ffffff" opacity="0.95"/>
+  <circle cx="242" cy="121" r="1.4" fill="#ffffff" opacity="0.65"/>
+
+  <!-- Near hind leg (folded muscular thigh and foot) -->
+  <path d="M 128 208 C 92 204 72 232 82 264 C 90 286 126 292 162 280 C 180 274 188 258 178 242" fill="url(#skinTop)" stroke="#264a14" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 102 252 C 120 244 150 242 172 252 C 186 258 188 274 170 284 L 130 296 L 154 306 C 159 309 156 315 148 314 L 122 308 L 128 318 C 130 322 122 325 118 320 L 106 306 L 94 313 C 89 315 84 310 89 305 L 108 290 C 96 280 90 264 102 252 Z" fill="url(#skinTop)" stroke="#264a14" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Hind leg spots -->
+  <ellipse cx="118" cy="230" rx="8" ry="5" fill="#467c25" opacity="0.6" transform="rotate(15 118 230)"/>
+  <circle cx="144" cy="234" r="4.5" fill="#467c25" opacity="0.6"/>
+
+  <!-- Near front leg -->
+  <path d="M 206 198 C 228 204 236 226 232 254 L 228 286 L 252 299 C 256 302 252 307 245 305 L 228 299 L 233 312 C 234 317 226 318 223 313 L 216 299 L 200 307 C 194 309 190 303 195 298 L 210 284 C 210 258 204 242 192 232" fill="url(#skinTop)" stroke="#264a14" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Arm highlight -->
+  <path d="M 212 222 C 220 238 220 260 218 276" fill="none" stroke="#98de6a" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+</svg>

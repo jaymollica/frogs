@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#7a3b3b"/>
+      <stop offset="100%" stop-color="#2a1216"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="400" fill="url(#bg)"/>
+  <rect x="8" y="8" width="384" height="384" fill="none" stroke="#c9a23f" stroke-width="8"/>
+  <rect x="18" y="18" width="364" height="364" fill="none" stroke="#8a6a1f" stroke-width="2"/>
+
+  <!-- lily pad -->
+  <ellipse cx="180" cy="368" rx="170" ry="18" fill="#2f6b3a"/>
+
+  <!-- hind foot -->
+  <path d="M60,350 C90,345 150,350 185,362 L200,358 L192,368 L204,372 L188,374 C150,376 90,376 55,370 Z" fill="#3f8f3a" stroke="#235a22" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- body -->
+  <ellipse cx="160" cy="290" rx="115" ry="80" fill="#4ea843" stroke="#235a22" stroke-width="3"/>
+  <path d="M130,360 C180,372 250,350 268,300 C240,320 180,335 130,360 Z" fill="#d9e8a8"/>
+
+  <!-- spots -->
+  <ellipse cx="90" cy="250" rx="14" ry="9" fill="#3a8433"/>
+  <ellipse cx="125" cy="232" rx="9" ry="6" fill="#3a8433"/>
+  <ellipse cx="70" cy="285" rx="8" ry="6" fill="#3a8433"/>
+
+  <!-- hind thigh -->
+  <ellipse cx="100" cy="320" rx="62" ry="40" transform="rotate(-25 100 320)" fill="#45993c" stroke="#235a22" stroke-width="3"/>
+
+  <!-- front leg -->
+  <path d="M225,290 C232,320 232,345 238,360 L262,362 L252,368 L266,372 L246,374 L222,372 C212,350 205,320 205,295 Z" fill="#45993c" stroke="#235a22" stroke-width="3" stroke-linejoin="round"/>
+
+  <!-- ruff collar -->
+  <g fill="#f7f4ea" stroke="#b9b3a0" stroke-width="2">
+    <circle cx="135" cy="228" r="16"/>
+    <circle cx="155" cy="246" r="16"/>
+    <circle cx="178" cy="260" r="16"/>
+    <circle cx="203" cy="270" r="16"/>
+    <circle cx="228" cy="277" r="16"/>
+    <circle cx="253" cy="280" r="16"/>
+  </g>
+
+  <!-- Habsburg lower jaw: long, jutting, heavy -->
+  <path d="M195,205 L296,203 C318,192 350,186 364,202 C378,220 374,254 350,268 C312,288 245,288 195,270 Z" fill="#cfe39a" stroke="#235a22" stroke-width="3" stroke-linejoin="round"/>
+  <!-- chin shading and cleft -->
+  <path d="M368,232 C362,258 335,272 300,277" fill="none" stroke="#a9c274" stroke-width="4" stroke-linecap="round"/>
+  <path d="M356,236 C352,244 352,252 356,258" fill="none" stroke="#8fa85e" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- protruding lower lip -->
+  <path d="M288,206 C312,196 344,190 362,203 C352,212 318,214 288,212 Z" fill="#e08d8d" stroke="#8a3f46" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- upper head -->
+  <path d="M148,240 C132,180 168,137 225,135 C266,135 300,160 311,187 C314,198 306,204 296,204 L210,208 C195,232 172,246 148,240 Z" fill="#4ea843" stroke="#235a22" stroke-width="3" stroke-linejoin="round"/>
+  <!-- mouth line -->
+  <path d="M205,209 L296,204" fill="none" stroke="#235a22" stroke-width="3" stroke-linecap="round"/>
+  <path d="M205,209 C200,214 198,220 199,226" fill="none" stroke="#235a22" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- nostril -->
+  <ellipse cx="297" cy="178" rx="3.5" ry="2.2" transform="rotate(30 297 178)" fill="#1d4a1c"/>
+
+  <!-- eye -->
+  <circle cx="232" cy="138" r="27" fill="#4ea843" stroke="#235a22" stroke-width="3"/>
+  <circle cx="235" cy="138" r="18" fill="#f6e9a6" stroke="#235a22" stroke-width="2"/>
+  <ellipse cx="239" cy="141" rx="10" ry="6" fill="#1a1a1a"/>
+  <circle cx="243" cy="138" r="2" fill="#fff"/>
+  <!-- haughty eyelid -->
+  <path d="M215,134 C222,116 248,116 255,134 C242,130 228,130 215,134 Z" fill="#3f8f3a" stroke="#235a22" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- crown -->
+  <g transform="rotate(-14 178 150)">
+    <path d="M156,152 L150,118 L165,134 L178,110 L191,134 L206,118 L200,152 Z" fill="#e3b93f" stroke="#8a6a1f" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="155" y="146" width="46" height="8" rx="2" fill="#c9a23f" stroke="#8a6a1f" stroke-width="2"/>
+    <circle cx="178" cy="110" r="4" fill="#c0392b"/>
+    <circle cx="150" cy="118" r="3" fill="#2e6fbf"/>
+    <circle cx="206" cy="118" r="3" fill="#2e6fbf"/>
+    <circle cx="178" cy="150" r="2.5" fill="#c0392b"/>
+  </g>
+</svg>

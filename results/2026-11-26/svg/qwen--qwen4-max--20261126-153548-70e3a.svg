@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" width="400" height="420">
+  <ellipse cx="200" cy="395" rx="150" ry="14" fill="#000000" opacity="0.12"/>
+  <!-- body -->
+  <ellipse cx="200" cy="300" rx="128" ry="88" fill="#5fae3f"/>
+  <ellipse cx="200" cy="325" rx="95" ry="58" fill="#cfe6a5"/>
+  <!-- hind feet -->
+  <g fill="#4f9a33">
+    <path d="M75,370 q-25,10 -30,25 q20,6 35,-2 q-5,12 2,18 q14,-4 18,-16 q4,12 14,14 q10,-10 4,-24 z"/>
+    <path d="M325,370 q25,10 30,25 q-20,6 -35,-2 q5,12 -2,18 q-14,-4 -18,-16 q-4,12 -14,14 q-10,-10 -4,-24 z"/>
+  </g>
+  <!-- upper head -->
+  <path d="M72,220 Q66,120 200,112 Q334,120 328,220 Q200,244 72,220 Z" fill="#5fae3f"/>
+  <!-- eye bumps -->
+  <circle cx="140" cy="118" r="40" fill="#5fae3f"/>
+  <circle cx="260" cy="118" r="40" fill="#5fae3f"/>
+  <circle cx="140" cy="116" r="27" fill="#ffffff"/>
+  <circle cx="260" cy="116" r="27" fill="#ffffff"/>
+  <circle cx="144" cy="120" r="13" fill="#222222"/>
+  <circle cx="256" cy="120" r="13" fill="#222222"/>
+  <circle cx="148" cy="115" r="4.5" fill="#ffffff"/>
+  <circle cx="260" cy="115" r="4.5" fill="#ffffff"/>
+  <!-- nostrils -->
+  <ellipse cx="183" cy="176" rx="5" ry="7" fill="#3c7a26"/>
+  <ellipse cx="217" cy="176" rx="5" ry="7" fill="#3c7a26"/>
+  <!-- mouth interior (upper lip line) -->
+  <path d="M84,212 Q200,246 316,212 Q312,252 200,266 Q88,252 84,212 Z" fill="#7a2f33"/>
+  <!-- heavily protruding lower jaw -->
+  <path d="M58,202 Q30,300 200,368 Q370,300 342,202 Q322,244 200,252 Q78,244 58,202 Z" fill="#6fbf4b"/>
+  <path d="M70,215 Q52,300 200,356 Q348,300 330,215 Q310,250 200,258 Q90,250 70,215 Z" fill="#7fce58" opacity="0.6"/>
+  <!-- chin highlight -->
+  <ellipse cx="200" cy="330" rx="62" ry="22" fill="#a8dd85" opacity="0.7"/>
+  <!-- lower teeth jutting up past the upper lip (underbite) -->
+  <path d="M136,250 L147,214 L158,250 Z" fill="#ffffff" stroke="#dcdcdc" stroke-width="1"/>
+  <path d="M242,250 L253,214 L264,250 Z" fill="#ffffff" stroke="#dcdcdc" stroke-width="1"/>
+  <!-- jaw line -->
+  <path d="M58,202 Q78,244 200,252 Q322,244 342,202" fill="none" stroke="#3c7a26" stroke-width="4" stroke-linecap="round"/>
+  <!-- upper lip line -->
+  <path d="M84,212 Q200,246 316,212" fill="none" stroke="#3c7a26" stroke-width="4" stroke-linecap="round"/>
+  <!-- spots -->
+  <circle cx="105" cy="290" r="8" fill="#4f9a33" opacity="0.6"/>
+  <circle cx="300" cy="285" r="7" fill="#4f9a33" opacity="0.6"/>
+  <circle cx="285" cy="315" r="5" fill="#4f9a33" opacity="0.6"/>
+</svg>

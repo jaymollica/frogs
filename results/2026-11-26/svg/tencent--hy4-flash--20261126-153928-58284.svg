@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <!-- Back legs -->
+  <path d="M 100 200 Q 20 200 30 300 Q 60 320 90 260 Z" fill="#3D9E29" stroke="#245C18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 300 200 Q 380 200 370 300 Q 340 320 310 260 Z" fill="#3D9E29" stroke="#245C18" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- Main Body -->
+  <ellipse cx="200" cy="250" rx="130" ry="100" fill="#55C13D" stroke="#245C18" stroke-width="4"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="170" rx="150" ry="90" fill="#55C13D" stroke="#245C18" stroke-width="4"/>
+  
+  <!-- Upper spots -->
+  <ellipse cx="200" cy="130" rx="20" ry="12" fill="#3D9E29" opacity="0.6"/>
+  <circle cx="90" cy="110" r="12" fill="#3D9E29" opacity="0.6"/>
+  <circle cx="310" cy="110" r="12" fill="#3D9E29" opacity="0.6"/>
+
+  <!-- Eye Bulges -->
+  <circle cx="120" cy="100" r="45" fill="#55C13D" stroke="#245C18" stroke-width="4"/>
+  <circle cx="280" cy="100" r="45" fill="#55C13D" stroke="#245C18" stroke-width="4"/>
+
+  <!-- Eyes -->
+  <circle cx="120" cy="100" r="28" fill="#FFF" stroke="#245C18" stroke-width="2"/>
+  <circle cx="280" cy="100" r="28" fill="#FFF" stroke="#245C18" stroke-width="2"/>
+  
+  <!-- Pupils -->
+  <circle cx="130" cy="100" r="12" fill="#1A1A1A"/>
+  <circle cx="270" cy="100" r="12" fill="#1A1A1A"/>
+  <circle cx="126" cy="96" r="4" fill="#FFF"/>
+  <circle cx="266" cy="96" r="4" fill="#FFF"/>
+  <circle cx="134" cy="104" r="2" fill="#FFF"/>
+  <circle cx="274" cy="104" r="2" fill="#FFF"/>
+
+  <!-- Cheek folds -->
+  <path d="M 80 130 Q 120 150 150 130" fill="none" stroke="#3D9E29" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 320 130 Q 280 150 250 130" fill="none" stroke="#3D9E29" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Nostrils -->
+  <circle cx="180" cy="150" r="5" fill="#245C18"/>
+  <circle cx="220" cy="150" r="5" fill="#245C18"/>
+
+  <!-- Front legs -->
+  <path d="M 140 260 Q 70 280 80 360 Q 110 370 130 300 Z" fill="#55C13D" stroke="#245C18" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 260 260 Q 330 280 320 360 Q 290 370 270 300 Z" fill="#55C13D" stroke="#245C18" stroke-width="4" stroke-linejoin="round"/>
+  
+  <!-- Toes -->
+  <path d="M 80 360 L 65 375 M 88 362 L 78 382 M 96 362 L 91 382" fill="none" stroke="#245C18" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 320 360 L 335 375 M 312 362 L 322 382 M 304 362 L 309 382" fill="none" stroke="#245C18" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Jaw Shadow -->
+  <path d="M 35 160 C -25 460, 425 460, 355 160 C 355 260, 35 260, 35 160 Z" fill="#1A3A10" opacity="0.25" transform="translate(0, 18)"/>
+
+  <!-- Lower Jaw -->
+  <path d="M 35 160 C -25 460, 425 460, 355 160 C 355 260, 35 260, 35 160 Z" fill="#6BD455" stroke="#245C18" stroke-width="4" stroke-linejoin="round"/>
+  
+  <!-- Jaw spots -->
+  <ellipse cx="100" cy="280" rx="16" ry="10" fill="#55C13D" opacity="0.6" transform="rotate(-15 100 280)"/>
+  <ellipse cx="300" cy="280" rx="16" ry="10" fill="#55C13D" opacity="0.6" transform="rotate(15 300 280)"/>
+  <circle cx="200" cy="340" r="20" fill="#55C13D" opacity="0.6"/>
+
+  <!-- Jaw highlight / thick lip -->
+  <path d="M 60 200 C 200 280, 200 280, 330 200" fill="none" stroke="#8FE87C" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Chin groove -->
+  <path d="M 200 250 Q 200 300 200 350" fill="none" stroke="#3D9E29" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 188 350 Q 200 365 212 350" fill="none" stroke="#3D9E29" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Teeth -->
+  <path d="M 140 255 Q 160 180 185 245 Z" fill="#FFF" stroke="#245C18" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 215 245 Q 240 180 260 255 Z" fill="#FFF" stroke="#245C18" stroke-width="3" stroke-linejoin="round"/>
+</svg>

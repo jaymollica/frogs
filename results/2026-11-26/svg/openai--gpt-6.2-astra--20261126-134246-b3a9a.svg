@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" role="img" aria-labelledby="title">
+  <title id="title">Profile of a stately green frog with a prominent Habsburg jaw</title>
+  <defs>
+    <radialGradient id="bg" cx=".42" cy=".35" r=".78">
+      <stop stop-color="#fff5d8"/>
+      <stop offset="1" stop-color="#dbc89f"/>
+    </radialGradient>
+    <linearGradient id="skin" x2=".3" y2="1">
+      <stop stop-color="#b4d478"/>
+      <stop offset="1" stop-color="#628f53"/>
+    </linearGradient>
+    <linearGradient id="chin" x2="0" y2="1">
+      <stop stop-color="#e1dfa0"/>
+      <stop offset="1" stop-color="#acbc77"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="420" rx="26" fill="#32483f"/>
+  <ellipse cx="260" cy="210" rx="234" ry="193" fill="url(#bg)" stroke="#bd9b59" stroke-width="5"/>
+  <ellipse cx="251" cy="347" rx="154" ry="13" fill="#625d3f" opacity=".18"/>
+  <g stroke="#354b36" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Far eye and the seated silhouette -->
+    <path d="M307 154q-7-48 24-51 27-2 28 40" fill="#83aa63"/>
+    <path d="M107 309c-9-46 21-89 63-115 33-20 51-28 68-61 7-16 19-31 40-34 31-5 53 14 57 42 17 5 39 8 53 18 13 9 16 20 7 26-14 10-46 8-66 8 1 27-12 50-36 72-26 24-27 52-49 66-41 22-124 15-137-22Z" fill="url(#skin)"/>
+    <!-- The lower lip extends well beyond the upper muzzle -->
+    <path d="M275 184c24 8 43 11 67 10 25 0 53 0 73-9 12-6 20-9 25-3 8 10-5 30-17 40-16 14-40 22-67 22-25 0-42-4-57 7-11 8-21 22-32 29 5-20 8-32 5-47-4-19-12-36 3-49Z" fill="url(#chin)"/>
+    <path d="M273 182c28 16 58 21 91 20 25 0 48-4 64-12" fill="none"/>
+    <path d="M349 230q31 6 55-7" fill="none" stroke="#8a9b61" stroke-width="2.5"/>
+    <!-- Folded haunch and long, webbed toes -->
+    <path d="M185 249c-25-18-66-6-79 22-14 29 1 59 31 61 26 2 51-13 69-29-12 17-30 28-48 33 17 2 35 0 50-4 7-1 9 4 3 8-17 9-48 11-75 6-35-5-54-26-52-53" fill="url(#skin)"/>
+    <path d="M249 246c-7 23 1 54 12 76 7 11 18 13 32 10l27-6c7-1 9 4 2 8l-19 7 28-2c6 0 6 5 0 7-22 7-48 8-64 4-23-6-46-43-51-71" fill="url(#skin)"/>
+    <!-- Amber eye with a horizontal amphibian pupil -->
+    <circle cx="284" cy="136" r="26" fill="#bbd07c"/>
+    <ellipse cx="287" cy="136" rx="19" ry="18" fill="#e3ae49"/>
+    <ellipse cx="289" cy="137" rx="14" ry="5.5" fill="#263a30" stroke="none"/>
+    <circle cx="281" cy="129" r="4" fill="#fff6d8" stroke="none"/>
+    <path d="M263 122q18-21 40-4" fill="none" stroke-width="3"/>
+    <ellipse cx="378" cy="164" rx="4.5" ry="2.7" fill="#354b36" stroke="none" transform="rotate(17 378 164)"/>
+    <circle cx="240" cy="176" r="16" fill="#90ad66" stroke="#66834f" stroke-width="3"/>
+  </g>
+  <g fill="#52774e" opacity=".65">
+    <ellipse cx="174" cy="218" rx="10" ry="6" transform="rotate(-28 174 218)"/>
+    <ellipse cx="193" cy="205" rx="6" ry="4"/>
+    <ellipse cx="158" cy="229" rx="5" ry="3"/>
+    <ellipse cx="126" cy="276" rx="9" ry="5" transform="rotate(-35 126 276)"/>
+    <circle cx="141" cy="265" r="4"/>
+    <circle cx="327" cy="165" r="3"/>
+    <circle cx="339" cy="169" r="2"/>
+  </g>
+</svg>

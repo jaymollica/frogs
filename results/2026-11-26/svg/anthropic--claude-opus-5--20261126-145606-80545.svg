@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bodyG" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#8ed24f"/>
+      <stop offset="60%" stop-color="#5faa31"/>
+      <stop offset="100%" stop-color="#3b7a1f"/>
+    </radialGradient>
+    <radialGradient id="jawG" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#9ада5c"/>
+      <stop offset="0%" stop-color="#9adb5c"/>
+      <stop offset="70%" stop-color="#६8b63a"/>
+      <stop offset="70%" stop-color="#68b63a"/>
+      <stop offset="100%" stop-color="#447f22"/>
+    </radialGradient>
+    <radialGradient id="eyeG" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffe9a8"/>
+      <stop offset="70%" stop-color="#f3c23c"/>
+      <stop offset="100%" stop-color="#c58a16"/>
+    </radialGradient>
+  </defs>
+
+  <!-- shadow -->
+  <ellipse cx="200" cy="358" rx="138" ry="20" fill="#000" opacity="0.18"/>
+
+  <!-- hind legs -->
+  <ellipse cx="72" cy="300" rx="48" ry="34" fill="#4f9628"/>
+  <ellipse cx="328" cy="300" rx="48" ry="34" fill="#4f9628"/>
+  <g fill="#56a22c" stroke="#3b7a1f" stroke-width="3" stroke-linejoin="round">
+    <path d="M58 328 q-26 10 -40 2 q-4 10 6 14 q16 6 36 -4 z"/>
+    <path d="M78 334 q-18 20 -34 22 q0 11 11 11 q18 -2 32 -22 z"/>
+    <path d="M342 328 q26 10 40 2 q4 10 -6 14 q-16 6 -36 -4 z"/>
+    <path d="M322 334 q18 20 34 22 q0 11 -11 11 q-18 -2 -32 -22 z"/>
+  </g>
+
+  <!-- body -->
+  <ellipse cx="200" cy="248" rx="132" ry="110" fill="url(#bodyG)"/>
+  <ellipse cx="200" cy="286" rx="86" ry="66" fill="#d9e9a4" opacity="0.65"/>
+
+  <!-- head -->
+  <path d="M200 70 q-130 0 -138 112 q-4 78 138 78 q142 0 138 -78 q-8 -112 -138 -112 z" fill="url(#bodyG)"/>
+
+  <!-- spots -->
+  <g fill="#3b7a1f" opacity="0.45">
+    <ellipse cx="108" cy="190" rx="16" ry="11"/>
+    <ellipse cx="292" cy="190" rx="16" ry="11"/>
+    <ellipse cx="128" cy="270" rx="13" ry="9"/>
+    <ellipse cx="275" cy="272" rx="13" ry="9"/>
+    <ellipse cx="200" cy="332" rx="15" ry="9"/>
+  </g>
+
+  <!-- eye bulges -->
+  <circle cx="139" cy="108" r="47" fill="#6fbb38"/>
+  <circle cx="261" cy="108" r="47" fill="#6fbb38"/>
+  <circle cx="139" cy="104" r="33" fill="url(#eyeG)"/>
+  <circle cx="261" cy="104" r="33" fill="url(#eyeG)"/>
+  <ellipse cx="139" cy="106" rx="11" ry="20" fill="#13130f"/>
+  <ellipse cx="261" cy="106" rx="11" ry="20" fill="#13130f"/>
+  <circle cx="132" cy="94" r="7" fill="#fff" opacity="0.9"/>
+  <circle cx="254" cy="94" r="7" fill="#fff" opacity="0.9"/>
+
+  <!-- nostrils -->
+  <ellipse cx="180" cy="162" rx="5" ry="4" fill="#2f6418"/>
+  <ellipse cx="220" cy="162" rx="5" ry="4" fill="#2f6418"/>
+
+  <!-- upper jaw / mouth interior (recessed) -->
+  <path d="M68 196 q132 44 264 0 q6 40 -46 56 q-86 22 -172 0 q-52 -16 -46 -56 z" fill="#6aae36"/>
+  <path d="M78 203 q122 38 244 0 q-4 30 -48 42 q-74 18 -148 0 q-44 -12 -48 -42 z" fill="#7a2a36"/>
+  <path d="M96 218 q104 26 208 0 q-10 20 -44 28 q-60 14 -120 0 q-34 -8 -44 -28 z" fill="#4a1420"/>
+
+  <!-- protruding lower jaw (mandibular prognathism) -->
+  <path d="M75 205 Q200 185 325 205 Q334 300 200 310 Q66 300 75 205 Z" fill="url(#jawG)" stroke="#3b7a1f" stroke-width="3"/>
+  <ellipse cx="200" cy="268" rx="78" ry="34" fill="#dfeead" opacity="0.6"/>
+
+  <!-- lower teeth jutting up over the upper lip -->
+  <g fill="#fffdf0" stroke="#d8d2b8" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M104 201 l9 -19 l9 19 z"/>
+    <path d="M142 198 l9 -21 l9 21 z"/>
+    <path d="M181 196 l10 -23 l10 23 z"/>
+    <path d="M219 196 l10 -23 l10 23 z"/>
+    <path d="M258 198 l9 -21 l9 21 z"/>
+    <path d="M296 201 l9 -19 l9 19 z"/>
+  </g>
+
+  <!-- jaw crease -->
+  <path d="M78 212 q122 36 244 0" fill="none" stroke="#3b7a1f" stroke-width="2.5" opacity="0.5"/>
+
+  <!-- front feet -->
+  <g fill="#56a22c" stroke="#3b7a1f" stroke-width="3" stroke-linejoin="round">
+    <path d="M150 338 q-22 8 -30 22 q10 8 20 2 q-10 14 -2 20 q12 2 18 -14 q0 16 12 18 q10 -6 6 -22 z"/>
+    <path d="M250 338 q22 8 30 22 q-10 8 -20 2 q10 14 2 20 q-12 2 -18 -14 q0 16 -12 18 q-10 -6 -6 -22 z"/>
+  </g>
+</svg>

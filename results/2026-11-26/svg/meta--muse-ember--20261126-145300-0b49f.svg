@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" width="520" height="380">
+  <title>Frog with mandibular prognathism</title>
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc96e"/>
+      <stop offset="1" stop-color="#4da352"/>
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93d67f"/>
+      <stop offset="1" stop-color="#66b95a"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="380" fill="#f2f9ec"/>
+  <ellipse cx="255" cy="334" rx="198" ry="18" fill="#1a331a" opacity="0.12"/>
+  <path d="M140 225 C95 225 55 255 48 290 C44 315 72 330 118 328 C160 326 190 310 192 285 C194 255 175 225 140 225 Z" fill="#4da352" stroke="#245c2a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M88 262 C75 205 102 142 168 122 C220 106 288 110 332 130 C360 143 380 162 386 182 C389 195 378 204 360 208 C350 211 342 213 338 214 C318 220 295 224 278 226 C262 248 235 262 198 268 C152 276 105 275 88 262 Z" fill="url(#bodyGrad)" stroke="#245c2a" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="152" cy="163" rx="18" ry="11" fill="#2c7a30" opacity="0.5"/>
+  <ellipse cx="205" cy="143" rx="14" ry="9" fill="#2c7a30" opacity="0.45"/>
+  <ellipse cx="242" cy="168" rx="11" ry="7" fill="#2c7a30" opacity="0.4"/>
+  <ellipse cx="185" cy="250" rx="56" ry="18" fill="#d9edb8" opacity="0.85"/>
+  <ellipse cx="330" cy="196" rx="28" ry="12" fill="#cfeab1" opacity="0.9"/>
+  <circle cx="278" cy="170" r="13" fill="#58a95b" stroke="#245c2a" stroke-width="2" opacity="0.9"/>
+  <path d="M276 224 C315 217 365 224 410 237 C430 242 438 250 430 258 C415 270 375 275 332 268 C305 264 285 252 277 240 C270 232 268 227 276 224 Z" fill="url(#jawGrad)" stroke="#245c2a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M282 224 C305 218 330 214 350 211 C340 220 320 226 300 228 C290 229 283 228 282 224 Z" fill="#74302a"/>
+  <path d="M280 225 C310 219 332 214 348 210" fill="none" stroke="#245c2a" stroke-width="3" stroke-linecap="round"/>
+  <polygon points="320,215 326,227 332,215" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.8"/>
+  <polygon points="335,214 341,226 347,213" fill="#ffffff" stroke="#bbbbbb" stroke-width="0.8"/>
+  <circle cx="312" cy="142" r="27" fill="#62b457" stroke="#245c2a" stroke-width="3"/>
+  <circle cx="314" cy="142" r="18" fill="#ffffff" stroke="#245c2a" stroke-width="2"/>
+  <circle cx="317" cy="144" r="10" fill="#102410"/>
+  <circle cx="321" cy="138" r="4" fill="#ffffff"/>
+  <ellipse cx="368" cy="184" rx="6" ry="4" fill="#245c2a" transform="rotate(-20 368 184)"/>
+  <ellipse cx="182" cy="326" rx="76" ry="14" fill="#58b15c" stroke="#245c2a" stroke-width="3"/>
+  <path d="M232 318 L242 330 M244 320 L252 331" fill="none" stroke="#245c2a" stroke-width="2" stroke-linecap="round"/>
+  <path d="M262 258 C258 282 258 302 248 316 L278 324 C286 305 286 282 278 260 Z" fill="#4da352" stroke="#245c2a" stroke-width="3" stroke-linejoin="round"/>
+  <ellipse cx="262" cy="324" rx="20" ry="7" fill="#4da352" stroke="#245c2a" stroke-width="2"/>
+  <path d="M251 321 L247 328 M261 322 L259 330 M270 323 L271 331" fill="none" stroke="#245c2a" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

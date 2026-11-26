@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="600" height="450">
+  <rect width="600" height="450" fill="#bfe6f2"/>
+  <rect y="380" width="600" height="70" fill="#7cc4dc"/>
+  <ellipse cx="300" cy="408" rx="270" ry="30" fill="#3f8f3a" stroke="#2a6a28" stroke-width="4"/>
+  <path d="M300 408 L560 398" stroke="#2a6a28" stroke-width="3"/>
+
+  <!-- body and upper head -->
+  <path d="M105 340 C90 240 210 170 320 185 C350 150 440 160 470 200 C490 215 495 235 485 245 L350 262 C380 330 360 385 250 388 C160 390 110 380 105 340 Z" fill="#6cbf4b" stroke="#2d5a1e" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- belly -->
+  <path d="M345 275 C370 330 350 378 260 384 C300 360 320 320 345 275 Z" fill="#d9eba0"/>
+
+  <!-- back spots -->
+  <ellipse cx="200" cy="235" rx="18" ry="11" fill="#4c9a36"/>
+  <ellipse cx="255" cy="212" rx="12" ry="8" fill="#4c9a36"/>
+  <ellipse cx="160" cy="275" rx="11" ry="8" fill="#4c9a36"/>
+  <ellipse cx="300" cy="225" rx="9" ry="6" fill="#4c9a36"/>
+
+  <!-- lower teeth poking up in front of the upper lip -->
+  <path d="M495 252 L502 228 L509 252 Z" fill="#ffffff" stroke="#2d5a1e" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M512 252 L519 230 L526 252 Z" fill="#ffffff" stroke="#2d5a1e" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- protruding lower jaw -->
+  <path d="M340 258 L490 250 L530 246 C556 244 563 268 549 286 C525 318 440 336 385 330 C352 325 336 292 340 258 Z" fill="#a9d86a" stroke="#2d5a1e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M500 300 C520 292 535 282 543 270" fill="none" stroke="#7fb24a" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- nostril -->
+  <ellipse cx="466" cy="212" rx="4" ry="2.5" fill="#2d5a1e" transform="rotate(30 466 212)"/>
+
+  <!-- eye -->
+  <circle cx="385" cy="172" r="34" fill="#6cbf4b" stroke="#2d5a1e" stroke-width="4"/>
+  <circle cx="389" cy="172" r="23" fill="#fff8d6" stroke="#2d5a1e" stroke-width="3"/>
+  <ellipse cx="394" cy="174" rx="13" ry="7" fill="#1a1a1a"/>
+  <circle cx="399" cy="170" r="3" fill="#ffffff"/>
+  <path d="M357 160 C372 142 402 140 417 158" fill="none" stroke="#2d5a1e" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- hind leg -->
+  <path d="M120 362 C108 292 222 268 272 330 C292 360 272 396 232 400 L135 400 C116 396 115 378 120 362 Z" fill="#5fb040" stroke="#2d5a1e" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M200 400 L318 402" stroke="#2d5a1e" stroke-width="22" stroke-linecap="round"/>
+  <path d="M200 400 L318 402" stroke="#5fb040" stroke-width="15" stroke-linecap="round"/>
+  <path d="M315 402 L345 394 M315 402 L350 404 M315 402 L342 412" stroke="#2d5a1e" stroke-width="11" stroke-linecap="round"/>
+  <path d="M315 402 L345 394 M315 402 L350 404 M315 402 L342 412" stroke="#5fb040" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- front leg -->
+  <path d="M362 325 L382 392" stroke="#2d5a1e" stroke-width="24" stroke-linecap="round"/>
+  <path d="M362 325 L382 392" stroke="#6cbf4b" stroke-width="17" stroke-linecap="round"/>
+  <path d="M383 395 L412 388 M383 395 L418 398 M383 395 L408 408" stroke="#2d5a1e" stroke-width="11" stroke-linecap="round"/>
+  <path d="M383 395 L412 388 M383 395 L418 398 M383 395 L408 408" stroke="#6cbf4b" stroke-width="6" stroke-linecap="round"/>
+</svg>

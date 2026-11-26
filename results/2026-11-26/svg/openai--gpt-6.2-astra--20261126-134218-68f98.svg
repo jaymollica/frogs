@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">His Royal Croakness</title>
+  <desc id="desc">A side-profile portrait of a crowned green frog with a conspicuously projecting lower jaw.</desc>
+  <defs>
+    <radialGradient id="bg" cx=".42" cy=".32" r=".82">
+      <stop stop-color="#ffedc0"/>
+      <stop offset="1" stop-color="#dba26c"/>
+    </radialGradient>
+    <linearGradient id="skin" x2=".7" y2="1">
+      <stop stop-color="#bbd881"/>
+      <stop offset="1" stop-color="#659968"/>
+    </linearGradient>
+    <clipPath id="frame"><ellipse cx="240" cy="180" rx="212" ry="157"/></clipPath>
+  </defs>
+  <path fill="#293f42" d="M0 0h480v360H0z"/>
+  <ellipse cx="240" cy="180" rx="219" ry="164" fill="none" stroke="#e5bf77" stroke-width="2"/>
+  <g clip-path="url(#frame)" stroke="#304b3d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <ellipse cx="240" cy="180" rx="212" ry="157" fill="url(#bg)" stroke="none"/>
+    <!-- Far eye and the little court crown -->
+    <path d="M242 127q-4-41 21-45 29-3 28 42" fill="#78a474"/>
+    <path d="m143 97-19-39 32 15 6-34 22 28 21-25 1 46z" fill="#e7ae48"/>
+    <path d="m141 89 64-12 2 12-63 13z" fill="#ffdb79"/>
+    <circle cx="175" cy="83" r="5" fill="#ac4148" stroke-width="2"/>
+    <!-- Profile: the upper muzzle ends well behind the chin -->
+    <path d="M82 347q5-56 48-90 20-16 24-45-17-24-12-56 5-36 36-49 8-38 38-40 35-3 45 36 17 11 39 17 37 11 42 26 6 17-22 23l-39 6q29 7 65 3l31-4q20-2 18 14-2 26-40 41-20 9-57 15-26 12-28 34l19 64z" fill="url(#skin)"/>
+    <!-- Pale, jutting lower lip and throat -->
+    <path d="M208 158q22 18 73 17 30 6 65 3l31-4q20-2 18 14-2 26-40 41-20 9-57 15-26 12-28 34l6 15q-39-16-58-52-15-30-10-64" fill="#d7df99" stroke="none"/>
+    <path d="M205 155q22 23 76 20 35 7 69 2l27-3q20-2 18 14-3 26-40 41-22 10-57 15" fill="none"/>
+    <path d="M319 195q34 0 59-9" fill="none" stroke="#a8b77d" stroke-width="3"/>
+    <!-- Near eye -->
+    <ellipse cx="218" cy="105" rx="28" ry="27" fill="#ece397"/>
+    <ellipse cx="223" cy="106" rx="18" ry="7" fill="#253c35" stroke="none"/>
+    <circle cx="230" cy="102" r="3" fill="#fff9d8" stroke="none"/>
+    <path d="M188 99q13-32 42-20" fill="none" stroke="#5e895d" stroke-width="5"/>
+    <ellipse cx="319" cy="141" rx="5" ry="3" fill="#304b3d" stroke="none" transform="rotate(16 319 141)"/>
+    <g fill="#638c62" stroke="none">
+      <ellipse cx="168" cy="145" rx="7" ry="5"/>
+      <circle cx="180" cy="156" r="4"/>
+      <circle cx="162" cy="161" r="3"/>
+      <circle cx="270" cy="134" r="3"/>
+      <circle cx="279" cy="138" r="2"/>
+    </g>
+    <!-- Velvet mantle and ermine collar -->
+    <path d="M127 246q59 27 142 33l35 66H64q18-65 63-99z" fill="#963f50"/>
+    <path d="M126 237q64 33 147 34l6 24q-97-5-166-39z" fill="#f5ecd3"/>
+    <path d="m141 251 3 6m23 3 4 7m27 1 4 6m30 0 4 7" fill="none" stroke-width="3"/>
+    <path d="m102 328 20-48m37 62 9-48" fill="none" stroke="#703643"/>
+    <circle cx="258" cy="288" r="10" fill="#e7ae48"/>
+    <circle cx="258" cy="288" r="4" fill="#517c77" stroke-width="2"/>
+  </g>
+  <ellipse cx="240" cy="180" rx="212" ry="157" fill="none" stroke="#e5bf77" stroke-width="4"/>
+</svg>

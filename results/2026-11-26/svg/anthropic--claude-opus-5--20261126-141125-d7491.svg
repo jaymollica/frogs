@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="g1" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#8dc85f"/>
+      <stop offset="100%" stop-color="#5e9640"/>
+    </radialGradient>
+    <radialGradient id="g2" cx="50%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#9ed46e"/>
+      <stop offset="100%" stop-color="#63994 0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="200" cy="372" rx="140" ry="16" fill="#000" opacity="0.15"/>
+
+  <!-- hind legs -->
+  <path d="M60 300 C20 310 20 350 55 355 C80 358 100 345 105 330 Z" fill="#5e9640" stroke="#3c6428" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M340 300 C380 310 380 350 345 355 C320 358 300 345 295 330 Z" fill="#5e9640" stroke="#3c6428" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- body -->
+  <ellipse cx="200" cy="300" rx="150" ry="78" fill="url(#g1)" stroke="#3c6428" stroke-width="6"/>
+  <ellipse cx="200" cy="318" rx="100" ry="52" fill="#cfe8a8" opacity="0.8"/>
+
+  <!-- arms / hands -->
+  <path d="M86 296 C52 318 50 352 72 362 C92 371 112 358 118 340"
+        fill="#6aa84f" stroke="#3c6428" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M314 296 C348 318 350 352 328 362 C308 371 288 358 282 340"
+        fill="#6aa84f" stroke="#3c6428" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- upper head -->
+  <path d="M200 60 C300 60 322 130 322 178 C322 206 300 216 200 216 C100 216 78 206 78 178 C78 130 100 60 200 60 Z"
+        fill="url(#g2)" stroke="#3c6428" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- upper lip line / small upper mouth -->
+  <path d="M96 196 C140 210 260 210 304 196" fill="none" stroke="#3c6428" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- nostrils -->
+  <ellipse cx="172" cy="150" rx="7" ry="5" fill="#3c6428"/>
+  <ellipse cx="228" cy="150" rx="7" ry="5" fill="#3c6428"/>
+
+  <!-- HABSBURG JAW: enormous protruding lower jaw -->
+  <path d="M92 182
+           C56 214 48 272 72 306
+           C96 340 150 352 200 352
+           C250 352 304 340 328 306
+           C352 272 344 214 308 182
+           C296 214 250 226 200 226
+           C150 226 104 214 92 182 Z"
+        fill="#7cb85f" stroke="#3c6428" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- jaw shading & chin crease -->
+  <path d="M110 250 C150 268 250 268 290 250" fill="none" stroke="#4e8236" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M200 300 L200 330" fill="none" stroke="#4e8236" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="200" cy="300" rx="78" ry="40" fill="#cfe8a8" opacity="0.45"/>
+
+  <!-- lower teeth sticking up over the upper lip (underbite) -->
+  <path d="M168 214 L168 194 Q178 186 188 194 L188 214 Z" fill="#fffdf2" stroke="#d8d2bd" stroke-width="2"/>
+  <path d="M212 214 L212 194 Q222 186 232 194 L232 214 Z" fill="#fffdf2" stroke="#d8d2bd" stroke-width="2"/>
+
+  <!-- bulging eyes -->
+  <g>
+    <circle cx="124" cy="74" r="50" fill="#79b14f" stroke="#3c6428" stroke-width="6"/>
+    <circle cx="276" cy="74" r="50" fill="#79b14f" stroke="#3c6428" stroke-width="6"/>
+    <circle cx="124" cy="70" r="36" fill="#f6e36b" stroke="#3c6428" stroke-width="4"/>
+    <circle cx="276" cy="70" r="36" fill="#f6e36b" stroke="#3c6428" stroke-width="4"/>
+    <ellipse cx="124" cy="72" rx="11" ry="24" fill="#1d1d1d"/>
+    <ellipse cx="276" cy="72" rx="11" ry="24" fill="#1d1d1d"/>
+    <circle cx="116" cy="56" r="7" fill="#fff" opacity="0.9"/>
+    <circle cx="268" cy="56" r="7" fill="#fff" opacity="0.9"/>
+    <!-- heavy droopy eyelids -->
+    <path d="M78 58 C96 34 152 34 170 58 C150 48 98 48 78 58 Z" fill="#5e9640" stroke="#3c6428" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M230 58 C248 34 304 34 322 58 C302 48 250 48 230 58 Z" fill="#5e9640" stroke="#3c6428" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+
+  <!-- spots -->
+  <circle cx="150" cy="132" r="9" fill="#4e8236" opacity="0.5"/>
+  <circle cx="250" cy="132" r="9" fill="#4e8236" opacity="0.5"/>
+  <circle cx="200" cy="112" r="7" fill="#4e8236" opacity="0.4"/>
+</svg>

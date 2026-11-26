@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 260" role="img" aria-labelledby="title desc">
+  <title id="title">Frog with mandibular prognathism</title>
+  <desc id="desc">A green frog in profile with a lower jaw that extends well beyond its upper snout.</desc>
+  <defs>
+    <linearGradient id="skin" x2="0" y2="1">
+      <stop stop-color="#a6db60"/>
+      <stop offset="1" stop-color="#58a64c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="164" cy="222" rx="133" ry="13" fill="#dce9d3"/>
+  <g stroke="#284936" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M49 188C26 152 51 118 91 115c36-3 54 15 69 40l35 9c7 30-24 55-78 55-39 0-59-7-68-31Z" fill="url(#skin)"/>
+    <path d="M106 179c28 6 58-5 76-22 12 35-16 59-61 60l-26-10Z" fill="#dfeb9d" stroke="none"/>
+    <path d="M123 175c-17-29-48-38-66-19-12 13-7 32 10 43l-26 7c-8 3-8 10 1 12h65c10 0 13-6 8-12l-13-12" fill="#75b851"/>
+    <path d="m59 215 12-6m9 8 11-6" fill="none"/>
+    <path d="M160 172c-6 18-3 33 11 42l-9 6c-4 3-1 7 4 7h43c7 0 9-5 4-9l-22-13 6-31" fill="#79b950"/>
+    <path d="m176 225 8-6m7 6 7-6" fill="none"/>
+    <path d="M114 155c-4-18 4-39 19-53-6-23 9-44 31-46 17-2 32 9 37 24 27 0 56 12 70 28 8 9 9 18 1 25l-14 9 38-5c10-1 15 6 11 14-10 23-39 40-76 44-54 6-105-6-117-40Z" fill="url(#skin)"/>
+    <path d="M128 155c28 20 81 12 130-13l38-5c10-1 15 6 11 14-10 23-39 40-76 44-45 5-84-4-103-23" fill="#d8e88e"/>
+    <path d="M144 150c32 14 83 8 115-12 9 2 19 2 29 0" fill="none"/>
+    <ellipse cx="167" cy="85" rx="21" ry="24" fill="#f4cf59"/>
+    <ellipse cx="174" cy="85" rx="8" ry="15" fill="#233c29" stroke="none"/>
+    <circle cx="177" cy="79" r="3.5" fill="#fff9db" stroke="none"/>
+    <path d="m254 111 5-1" fill="none"/>
+  </g>
+  <g fill="#478f47" opacity=".65">
+    <circle cx="90" cy="132" r="5"/>
+    <circle cx="103" cy="142" r="3"/>
+    <circle cx="75" cy="136" r="3.5"/>
+    <circle cx="131" cy="122" r="4"/>
+  </g>
+</svg>

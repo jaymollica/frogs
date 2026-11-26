@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="A cartoon frog with a heavily protruding lower jaw">
+  <defs>
+    <radialGradient id="skin" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#8ee66f"/>
+      <stop offset="65%" stop-color="#55bd47"/>
+      <stop offset="100%" stop-color="#2f8f35"/>
+    </radialGradient>
+    <radialGradient id="belly" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#e8f6a9"/>
+      <stop offset="100%" stop-color="#b7d86a"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#1d4f22" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="400" cy="555" rx="285" ry="30" fill="#1d5f2e" opacity="0.25"/>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="250" cy="475" rx="115" ry="55" fill="#3ca944" transform="rotate(-13 250 475)"/>
+    <ellipse cx="550" cy="475" rx="115" ry="55" fill="#3ca944" transform="rotate(13 550 475)"/>
+    <ellipse cx="210" cy="508" rx="72" ry="28" fill="#2e8f38" transform="rotate(-8 210 508)"/>
+    <ellipse cx="590" cy="508" rx="72" ry="28" fill="#2e8f38" transform="rotate(8 590 508)"/>
+
+    <ellipse cx="400" cy="410" rx="205" ry="135" fill="url(#skin)"/>
+    <ellipse cx="400" cy="445" rx="135" ry="80" fill="url(#belly)" opacity="0.95"/>
+
+    <path d="M205 320
+             C218 232 290 173 400 170
+             C510 173 582 232 595 320
+             C605 388 538 432 400 432
+             C262 432 195 388 205 320Z"
+          fill="url(#skin)"/>
+
+    <ellipse cx="292" cy="178" rx="62" ry="58" fill="#58c64b"/>
+    <ellipse cx="508" cy="178" rx="62" ry="58" fill="#58c64b"/>
+    <circle cx="292" cy="174" r="39" fill="#f8ffe9"/>
+    <circle cx="508" cy="174" r="39" fill="#f8ffe9"/>
+    <circle cx="302" cy="181" r="18" fill="#172416"/>
+    <circle cx="498" cy="181" r="18" fill="#172416"/>
+    <circle cx="309" cy="173" r="6" fill="#ffffff"/>
+    <circle cx="505" cy="173" r="6" fill="#ffffff"/>
+
+    <path d="M230 315
+             C268 275 328 258 400 258
+             C472 258 532 275 570 315
+             C546 356 483 377 400 377
+             C317 377 254 356 230 315Z"
+          fill="#7ed95f"/>
+
+    <ellipse cx="330" cy="283" rx="11" ry="7" fill="#215d2b"/>
+    <ellipse cx="470" cy="283" rx="11" ry="7" fill="#215d2b"/>
+
+    <path d="M192 337
+             C225 405 294 439 400 439
+             C506 439 575 405 608 337
+             C603 463 529 544 400 552
+             C271 544 197 463 192 337Z"
+          fill="#4aae42"/>
+
+    <path d="M172 366
+             C210 438 292 474 400 474
+             C508 474 590 438 628 366
+             C646 459 586 542 470 566
+             C445 571 422 574 400 574
+             C378 574 355 571 330 566
+             C214 542 154 459 172 366Z"
+          fill="#74cf55"/>
+
+    <path d="M156 382
+             C203 463 286 501 400 501
+             C514 501 597 463 644 382
+             C664 454 632 517 569 554
+             C518 584 459 592 400 592
+             C341 592 282 584 231 554
+             C168 517 136 454 156 382Z"
+          fill="#86da61"/>
+
+    <path d="M195 402
+             C252 463 315 489 400 489
+             C485 489 548 463 605 402"
+          fill="none" stroke="#21672a" stroke-width="10" stroke-linecap="round"/>
+
+    <path d="M225 421
+             C279 454 330 468 400 468
+             C470 468 521 454 575 421"
+          fill="none" stroke="#d9f193" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+
+    <path d="M265 390
+             C300 418 346 432 400 432
+             C454 432 500 418 535 390"
+          fill="none" stroke="#1d5828" stroke-width="8" stroke-linecap="round"/>
+
+    <circle cx="250" cy="328" r="11" fill="#328d36" opacity="0.65"/>
+    <circle cx="555" cy="329" r="12" fill="#328d36" opacity="0.65"/>
+    <circle cx="214" cy="388" r="8" fill="#328d36" opacity="0.55"/>
+    <circle cx="586" cy="389" r="8" fill="#328d36" opacity="0.55"/>
+    <circle cx="325" cy="222" r="7" fill="#3aa340" opacity="0.65"/>
+    <circle cx="475" cy="222" r="7" fill="#3aa340" opacity="0.65"/>
+  </g>
+</svg>

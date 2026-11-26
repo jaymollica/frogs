@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#6b4a32"/>
+      <stop offset="100%" stop-color="#2a1a12"/>
+    </radialGradient>
+    <linearGradient id="jawGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d9e8a0"/>
+      <stop offset="100%" stop-color="#b5cc74"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Portrait background and frame -->
+  <rect width="600" height="600" fill="#1c120c"/>
+  <rect x="20" y="20" width="560" height="560" fill="url(#bg)" stroke="#c9a23f" stroke-width="14"/>
+  <rect x="36" y="36" width="528" height="528" fill="none" stroke="#8a6a1f" stroke-width="3"/>
+
+  <!-- Back leg foot -->
+  <g stroke="#3f7a2c" stroke-linecap="round" fill="none">
+    <path d="M150 528 L285 540" stroke-width="18"/>
+    <path d="M280 539 L318 528" stroke-width="9"/>
+    <path d="M280 540 L324 544" stroke-width="9"/>
+    <path d="M280 541 L312 557" stroke-width="9"/>
+  </g>
+
+  <!-- Body -->
+  <ellipse cx="255" cy="440" rx="150" ry="105" fill="#5a9e3a"/>
+  <ellipse cx="325" cy="462" rx="78" ry="78" fill="#cfe090"/>
+
+  <!-- Back spots -->
+  <ellipse cx="170" cy="390" rx="16" ry="10" fill="#3f7a2c"/>
+  <ellipse cx="205" cy="365" rx="11" ry="7" fill="#3f7a2c"/>
+  <ellipse cx="135" cy="425" rx="9" ry="7" fill="#3f7a2c"/>
+
+  <!-- Haunch -->
+  <ellipse cx="185" cy="475" rx="95" ry="58" transform="rotate(-20 185 475)" fill="#4a8a31"/>
+  <path d="M120 500 C150 520, 210 520, 250 495" fill="none" stroke="#3f7a2c" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Front arm -->
+  <g stroke="#4a8a31" stroke-linecap="round" fill="none">
+    <path d="M335 440 L350 530" stroke-width="22"/>
+    <path d="M350 530 L388 526" stroke-width="9"/>
+    <path d="M350 532 L392 540" stroke-width="9"/>
+    <path d="M350 534 L380 552" stroke-width="9"/>
+  </g>
+
+  <!-- Ruff collar -->
+  <g fill="#f6f1e4" stroke="#cfc6b0" stroke-width="2">
+    <circle cx="165" cy="372" r="20"/>
+    <circle cx="195" cy="388" r="20"/>
+    <circle cx="228" cy="400" r="20"/>
+    <circle cx="262" cy="408" r="20"/>
+    <circle cx="297" cy="412" r="20"/>
+    <circle cx="332" cy="412" r="20"/>
+    <circle cx="366" cy="408" r="20"/>
+    <circle cx="398" cy="400" r="20"/>
+    <circle cx="180" cy="362" r="16"/>
+    <circle cx="212" cy="378" r="16"/>
+    <circle cx="246" cy="388" r="16"/>
+    <circle cx="281" cy="394" r="16"/>
+    <circle cx="316" cy="396" r="16"/>
+    <circle cx="350" cy="394" r="16"/>
+    <circle cx="383" cy="388" r="16"/>
+  </g>
+
+  <!-- Crown -->
+  <g transform="translate(268 208) rotate(-32)">
+    <path d="M-30 0 L-36 -42 L-16 -22 L0 -52 L16 -22 L36 -42 L30 0 Z" fill="#e3b93c" stroke="#8a6a1f" stroke-width="3" stroke-linejoin="round"/>
+    <rect x="-30" y="-8" width="60" height="10" fill="#c9a23f" stroke="#8a6a1f" stroke-width="2"/>
+    <circle cx="0" cy="-52" r="5" fill="#c0392b"/>
+    <circle cx="-36" cy="-42" r="4" fill="#2e6fb5"/>
+    <circle cx="36" cy="-42" r="4" fill="#2e6fb5"/>
+    <circle cx="0" cy="-3" r="3.5" fill="#c0392b"/>
+  </g>
+
+  <!-- Upper head -->
+  <path d="M225 330 C210 240, 270 180, 340 185 C400 190, 455 220, 462 252 C464 264, 456 270, 444 270 C400 272, 340 280, 300 292 Z" fill="#5a9e3a"/>
+
+  <!-- Eye bump -->
+  <circle cx="345" cy="205" r="36" fill="#5a9e3a"/>
+  <circle cx="348" cy="207" r="26" fill="#f2d24b"/>
+  <ellipse cx="352" cy="210" rx="14" ry="8" fill="#1a1a1a"/>
+  <circle cx="358" cy="205" r="3" fill="#ffffff"/>
+  <!-- Haughty eyelid -->
+  <path d="M320 203 C325 172, 372 172, 376 203 C358 194, 338 194, 320 203 Z" fill="#4a8a31"/>
+  <path d="M320 203 C338 194, 358 194, 376 203" fill="none" stroke="#2f5f20" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Nostril -->
+  <ellipse cx="440" cy="236" rx="5" ry="3" transform="rotate(25 440 236)" fill="#2f5f20"/>
+
+  <!-- Habsburg jaw: massive protruding lower jaw with underbite -->
+  <path d="M240 318 C300 296, 380 280, 448 274 C462 272, 470 256, 490 254 C516 252, 536 280, 536 314 C536 360, 508 384, 460 392 C390 404, 300 394, 245 372 Z" fill="url(#jawGrad)" stroke="#8fa85a" stroke-width="2"/>
+
+  <!-- Thick pouting lower lip -->
+  <path d="M300 296 C360 284, 410 278, 448 276 C464 274, 472 259, 490 257 C506 256, 520 268, 526 284" fill="none" stroke="#c98b7a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M250 316 C300 298, 380 282, 448 275 C462 273, 470 257, 490 255" fill="none" stroke="#2f5f20" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Chin details -->
+  <path d="M488 330 C500 338, 512 334, 518 324" fill="none" stroke="#8fa85a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 372 C360 388, 430 388, 480 376" fill="none" stroke="#a3bb66" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="500" cy="356" r="2.5" fill="#8fa85a"/>
+
+  <!-- Head spots -->
+  <ellipse cx="270" cy="255" rx="10" ry="6" fill="#3f7a2c"/>
+  <ellipse cx="295" cy="235" rx="6" ry="4" fill="#3f7a2c"/>
+  <ellipse cx="400" cy="222" rx="7" ry="4" fill="#3f7a2c"/>
+</svg>

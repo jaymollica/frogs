@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="ttl dsc">
+  <title id="ttl">Frog with a Habsburg jaw</title>
+  <desc id="dsc">A cartoon green frog with heavy-lidded eyes, a tiny gold crown, and a massively protruding lower jaw whose teeth point upward past the upper lip.</desc>
+
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ed05a"/>
+      <stop offset="1" stop-color="#57a531"/>
+    </linearGradient>
+    <linearGradient id="jaws" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ad865"/>
+      <stop offset="1" stop-color="#69b83a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffdf7e"/>
+      <stop offset="1" stop-color="#e0a72c"/>
+    </linearGradient>
+    <path id="foot" d="M -42 -6 Q 0 -26 42 -6 L 42 2 Q 36 24 21 15 Q 11 26 0 15 Q -11 26 -21 15 Q -36 24 -42 2 Z"/>
+  </defs>
+
+  <rect width="512" height="512" fill="#f4fbef"/>
+  <circle cx="256" cy="262" r="234" fill="#e4f3d6"/>
+  <ellipse cx="256" cy="494" rx="188" ry="25" fill="#c3e3b3"/>
+
+  <g stroke="#2c5a2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+
+    <!-- hind legs -->
+    <ellipse cx="120" cy="404" rx="52" ry="60" fill="#4f9a2c"/>
+    <ellipse cx="392" cy="404" rx="52" ry="60" fill="#4f9a2c"/>
+
+    <!-- body -->
+    <ellipse cx="256" cy="372" rx="148" ry="108" fill="url(#skin)"/>
+    <ellipse cx="256" cy="404" rx="94" ry="66" fill="#e6f6bb" stroke="none" opacity="0.85"/>
+    <g fill="#4f9a2c" stroke="none" opacity="0.45">
+      <ellipse cx="146" cy="348" rx="19" ry="12"/>
+      <ellipse cx="368" cy="354" rx="16" ry="11"/>
+      <ellipse cx="126" cy="412" rx="13" ry="9"/>
+      <ellipse cx="388" cy="418" rx="12" ry="8"/>
+    </g>
+
+    <!-- front feet -->
+    <use href="#foot" transform="translate(176,474)" fill="url(#skin)"/>
+    <use href="#foot" transform="translate(336,474)" fill="url(#skin)"/>
+
+    <!-- head -->
+    <ellipse cx="256" cy="240" rx="130" ry="98" fill="url(#skin)"/>
+
+    <!-- little crown -->
+    <path d="M 230 140 L 226 102 L 242 120 L 256 94 L 270 120 L 286 102 L 282 140 Z" fill="url(#gold)" stroke-width="4"/>
+    <circle cx="256" cy="128" r="5" fill="#d9534f" stroke-width="3"/>
+
+    <!-- eye domes -->
+    <circle cx="190" cy="158" r="48" fill="url(#skin)"/>
+    <circle cx="322" cy="158" r="48" fill="url(#skin)"/>
+
+    <!-- eyes -->
+    <circle cx="190" cy="158" r="33" fill="#fdfdf6" stroke-width="4"/>
+    <circle cx="322" cy="158" r="33" fill="#fdfdf6" stroke-width="4"/>
+    <circle cx="196" cy="167" r="14" fill="#22331f" stroke="none"/>
+    <circle cx="328" cy="167" r="14" fill="#22331f" stroke="none"/>
+    <circle cx="191" cy="161" r="4.5" fill="#ffffff" stroke="none"/>
+    <circle cx="323" cy="161" r="4.5" fill="#ffffff" stroke="none"/>
+
+    <!-- heavy aristocratic lids -->
+    <path d="M 155 156 A 35 35 0 0 1 225 156 Q 190 140 155 156 Z" fill="#7cc247" stroke="none"/>
+    <path d="M 287 156 A 35 35 0 0 1 357 156 Q 322 140 287 156 Z" fill="#7cc247" stroke="none"/>
+    <path d="M 155 156 Q 190 140 225 156" fill="none" stroke-width="4"/>
+    <path d="M 287 156 Q 322 140 357 156" fill="none" stroke-width="4"/>
+
+    <!-- nostrils -->
+    <ellipse cx="234" cy="220" rx="6" ry="4" fill="#2c5a2b" stroke="none"/>
+    <ellipse cx="278" cy="220" rx="6" ry="4" fill="#2c5a2b" stroke="none"/>
+
+    <!-- receding upper mouth -->
+    <path d="M 152 232 Q 256 258 360 232 Q 256 288 152 232 Z" fill="#4a2c2c" stroke-width="4"/>
+
+    <!-- lower teeth, jutting up past the upper lip -->
+    <g fill="#fffdf3" stroke-width="3">
+      <path d="M 148 272 L 151 240 Q 160 232 169 240 L 172 272 Z"/>
+      <path d="M 182 272 L 185 232 Q 196 222 207 232 L 210 272 Z"/>
+      <path d="M 240 272 L 243 228 Q 256 216 269 228 L 272 272 Z"/>
+      <path d="M 302 272 L 305 232 Q 316 222 327 232 L 330 272 Z"/>
+      <path d="M 340 272 L 343 240 Q 352 232 361 240 L 364 272 Z"/>
+    </g>
+
+    <!-- the Habsburg jaw -->
+    <path d="M 128 244 C 122 316 176 372 256 372 C 336 372 390 316 384 244 C 356 268 156 268 128 244 Z" fill="url(#jaws)"/>
+    <ellipse cx="256" cy="334" rx="70" ry="26" fill="#c2ec8d" stroke="none" opacity="0.45"/>
+    <path d="M 206 350 Q 256 366 306 350" fill="none" stroke="#4f9a2c" stroke-width="4" opacity="0.6"/>
+    <g fill="#e88a8a" stroke="none" opacity="0.35">
+      <ellipse cx="170" cy="304" rx="22" ry="12"/>
+      <ellipse cx="342" cy="304" rx="22" ry="12"/>
+    </g>
+  </g>
+</svg>

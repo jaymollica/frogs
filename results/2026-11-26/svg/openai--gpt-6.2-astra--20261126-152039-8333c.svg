@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" role="img" aria-labelledby="title desc">
+  <title id="title">The Baron of Bullfrog Pond</title>
+  <desc id="desc">A speckled green frog in profile sits on a lily pad, its enormous lime-green lower jaw jutting well beyond its snub nose.</desc>
+  <defs>
+    <linearGradient id="water" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e5f6e7"/>
+      <stop offset="1" stop-color="#9acec4"/>
+    </linearGradient>
+    <linearGradient id="skin" x2=".4" y2="1">
+      <stop stop-color="#b5de63"/>
+      <stop offset=".55" stop-color="#78b952"/>
+      <stop offset="1" stop-color="#478d52"/>
+    </linearGradient>
+    <linearGradient id="chin" x2=".15" y2="1">
+      <stop stop-color="#e8ec90"/>
+      <stop offset=".55" stop-color="#d6e283"/>
+      <stop offset="1" stop-color="#a8c472"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="440" rx="26" fill="url(#water)"/>
+  <g fill="none" stroke="#80b8af" stroke-width="3" stroke-linecap="round">
+    <path d="M37 335h49m-21 12h32m439-23h67m-39 13h22M189 409h75m173-11h46"/>
+  </g>
+  <path d="M44 362c22-32 137-48 261-43 116 4 212 24 228 43l-91 3 62 18c-83 26-408 20-460-21Z" fill="#559c79"/>
+  <path d="M61 360c92-11 202-10 302 0m-169 23 83-23" fill="none" stroke="#75b38b" stroke-width="3"/>
+  <ellipse cx="280" cy="355" rx="170" ry="16" fill="#32775d" opacity=".52"/>
+  <g stroke="#284d39" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M347 139c-7-34 4-62 28-65 27-4 43 25 36 53Z" fill="#73ad51"/>
+    <ellipse cx="381" cy="99" rx="16" ry="18" fill="#f2d461"/>
+    <path d="M124 317c-18-54 14-119 75-143 42-17 74-18 88-51 4-36 20-62 49-62 34 0 50 29 46 60 28 3 54 12 67 31 9 13 6 26-3 33-22 16-56 20-72 58-18 48-40 85-92 100-60 18-131 12-158-26Z" fill="url(#skin)"/>
+    <g fill="#548f49" stroke="none">
+      <ellipse cx="207" cy="198" rx="13" ry="7" transform="rotate(-22 207 198)"/>
+      <ellipse cx="235" cy="185" rx="8" ry="5"/>
+      <ellipse cx="265" cy="178" rx="11" ry="6" transform="rotate(-30 265 178)"/>
+      <circle cx="248" cy="201" r="4"/>
+      <circle cx="287" cy="158" r="5"/>
+    </g>
+    <path d="M285 232c26 3 36-21 51-35 26-24 64-17 103-20 44-3 86-17 119-18 24-1 35 15 27 34-12 30-53 63-101 80-44 15-89 13-120 28-33 16-66 12-85-8" fill="url(#chin)"/>
+    <path d="M316 188c28-18 51-10 81-8 42 3 89-9 125-14 22-4 43-7 53 0" fill="none" stroke="#3a5436"/>
+    <path d="M361 201c49 9 123-4 169-14" fill="none" stroke="#f4f1b5" stroke-width="7"/>
+    <path d="M381 257c51-1 100-18 129-35" fill="none" stroke="#afc470" stroke-width="3"/>
+    <circle cx="339" cy="106" r="28" fill="#f6d766"/>
+    <ellipse cx="343" cy="107" rx="18" ry="7" fill="#243d32" stroke="none"/>
+    <circle cx="349" cy="100" r="5" fill="#fffae5" stroke="none"/>
+    <ellipse cx="433" cy="153" rx="5" ry="3" fill="#34583b" stroke="none" transform="rotate(16 433 153)"/>
+    <path d="M186 240c-31-15-74 4-85 42-12 39 13 59 55 60l-43 8c-12 2-14 9-3 10l102-2c17-1 28-9 24-18-3-8-20-11-41-11 46-20 44-68 10-84" fill="url(#skin)"/>
+    <path d="M135 277c9-17 28-25 43-20" fill="none" stroke="#bbd779" stroke-width="6"/>
+    <path d="M281 252c-13 20-4 47 13 71 12 17 20 27 34 29l35 5c11 1 13-7 4-10l-17-6 34 4c11 1 13-7 4-10l-33-7 23-1c9-1 9-8 1-10l-43-1c-15-22-18-43-15-58" fill="url(#skin)"/>
+  </g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" role="img" aria-labelledby="title desc">
+  <title id="title">Frog with mandibular prognathism</title>
+  <desc id="desc">A green frog in right-facing profile sits on a lily pad. Its pale lower jaw projects well beyond its rounded upper snout.</desc>
+  <defs>
+    <linearGradient id="skin" x2=".35" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b8dc73"/>
+      <stop offset="1" stop-color="#609e57"/>
+    </linearGradient>
+    <linearGradient id="chin" x2="0" y2="1">
+      <stop stop-color="#f6e9ac"/>
+      <stop offset="1" stop-color="#d1d88f"/>
+    </linearGradient>
+  </defs>
+  <rect width="520" height="380" rx="24" fill="#edf7ef"/>
+  <g fill="none" stroke="#bbded3" stroke-width="3" stroke-linecap="round">
+    <path d="M33 315q18 6 40 2m344-6q34 0 57-8M105 343q42 8 79 4"/>
+  </g>
+  <path d="M64 303c2-21 77-36 173-36s183 14 182 35c-1 8-13 15-33 21l-86-16 53 24c-24 5-70 9-111 8-100 0-180-15-178-36Z" fill="#89bf94"/>
+  <g stroke="#355a43" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M96 247c-3-47 24-93 71-107 34-11 68-14 91-40 12-13 16-40 39-49 24-9 51 5 58 31 3 12 0 23-3 29 16 6 39 20 45 32 5 10-1 18-15 21l-37 6c-16 22-35 47-56 66-27 25-57 41-103 43-47 2-84-4-90-32Z" fill="url(#skin)"/>
+    <path d="M254 155c31 8 66 12 104 9 25-1 49-5 70-14 9-4 16-3 18 3 4 10-7 24-21 32-21 13-51 17-78 19-15 26-37 45-63 54-14-18-25-54-30-103Z" fill="url(#chin)"/>
+    <path d="M247 147q5 9 13 10" fill="none"/>
+    <ellipse cx="254" cy="125" rx="16" ry="18" fill="#8cb364" stroke-width="3"/>
+    <circle cx="312" cy="86" r="25" fill="#ecd57c"/>
+    <ellipse cx="316" cy="86" rx="18" ry="7" fill="#253b33" stroke="none"/>
+    <circle cx="323" cy="81" r="4" fill="#fffbea" stroke="none"/>
+    <ellipse cx="381" cy="139" rx="4" ry="2.8" fill="#355a43" stroke="none"/>
+    <path d="M268 199c-8 21-3 40 6 58l-12 34-19 5c-5 2-5 7 1 8l26-3 20 5c6 2 9-2 5-6l-11-7 15 1c7 0 8-5 2-8l-14-4 12-27c3-8 2-17 0-24" fill="url(#skin)"/>
+    <path d="M180 206c-24-23-64-14-79 10-17 27-6 52 21 60l40 8-42 7-21-3c-6-1-9 4-3 7l17 6 63-1c12 0 23-5 28-13 5-9-2-20-13-24l-38-14" fill="url(#skin)"/>
+  </g>
+  <g fill="#689957">
+    <ellipse cx="174" cy="162" rx="11" ry="6" transform="rotate(-16 174 162)"/>
+    <ellipse cx="200" cy="153" rx="7" ry="4"/>
+    <ellipse cx="150" cy="175" rx="6" ry="4"/>
+    <ellipse cx="123" cy="226" rx="8" ry="5" transform="rotate(-33 123 226)"/>
+    <circle cx="139" cy="217" r="4"/>
+  </g>
+</svg>

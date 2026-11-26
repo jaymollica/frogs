@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title">
+  <title id="title">A green frog in profile with a protruding lower jaw</title>
+  <rect width="480" height="360" rx="32" fill="#f5f8ed"/>
+  <ellipse cx="237" cy="307" rx="173" ry="18" fill="#dde6cd"/>
+  <g stroke="#294a35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M131 241c-25 12-45 30-50 48-3 12 13 17 29 12l63-24z" fill="#729e4b"/>
+    <path d="M267 221c23 11 44 31 53 54l26 8c10 4 11 14 2 17l-47 1c-12 0-19-6-24-15l-26-41z" fill="#729e4b"/>
+    <path d="M93 248c-7-51 28-93 77-101 22-4 40-2 56-12 10-7 19-17 28-24 0-26 17-47 43-48 24-1 43 16 47 38 25 9 43 26 50 49 5 15-4 27-21 32l-39 15c-20 44-57 81-107 91-55 11-125 6-134-40z" fill="#8dba5b"/>
+    <path d="M222 271c43-16 66-47 86-67 15-16 37-27 65-31 13-2 27-5 39-12 14-8 25-3 24 9-2 26-26 43-58 49-24 5-47 5-68 3-18 24-50 50-88 49z" fill="#dce7a3"/>
+    <path d="M285 172c25 4 48 6 73 2 15-3 26-7 35-13" fill="none"/>
+    <path d="M307 226c6 18 10 41 9 58l28 9c8 3 7 12-2 14l-24-2c-3 6-12 7-19 4l-16-7c-6-3-8-9-7-16l1-39" fill="#8dba5b"/>
+    <path d="M157 190c-30 1-49 21-48 46 1 22 20 35 46 36l-22 14c-10 6-7 16 4 17l54-2c21-2 35-15 35-35 0-22-15-43-35-50" fill="#7ba94e"/>
+    <ellipse cx="300" cy="105" rx="26" ry="28" fill="#f6d579"/>
+    <ellipse cx="310" cy="106" rx="10" ry="17" fill="#283b2e" stroke="none"/>
+    <circle cx="313" cy="99" r="4" fill="#fff8dc" stroke="none"/>
+    <path d="m373 136 4 2" fill="none"/>
+  </g>
+  <g fill="#5f903f">
+    <ellipse cx="202" cy="171" rx="12" ry="7" transform="rotate(-18 202 171)"/>
+    <ellipse cx="226" cy="161" rx="7" ry="5"/>
+    <ellipse cx="235" cy="191" rx="10" ry="6" transform="rotate(-20 235 191)"/>
+    <ellipse cx="155" cy="220" rx="10" ry="6" transform="rotate(-22 155 220)"/>
+    <circle cx="175" cy="233" r="5"/>
+  </g>
+</svg>

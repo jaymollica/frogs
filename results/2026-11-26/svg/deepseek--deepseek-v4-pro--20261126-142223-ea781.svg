@@ -1,0 +1,221 @@
+<svg viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradients for the frog's skin and eyes -->
+    <radialGradient id="bodyGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9CCC65"/>
+      <stop offset="100%" stop-color="#558B2F"/>
+    </radialGradient>
+    <radialGradient id="jawGrad" cx="50%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8BC34A"/>
+      <stop offset="60%" stop-color="#689F38"/>
+      <stop offset="100%" stop-color="#33691E"/>
+    </radialGradient>
+    <radialGradient id="eyeGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="80%" stop-color="#B0BEC5"/>
+      <stop offset="100%" stop-color="#78909C"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="800" fill="#1B2A3A"/>
+  
+  <!-- Regal Frame -->
+  <rect x="20" y="20" width="760" height="760" fill="none" stroke="#F1C40F" stroke-width="12" rx="20"/>
+  <rect x="40" y="40" width="720" height="720" fill="none" stroke="#D4AC0D" stroke-width="6" rx="15"/>
+  <rect x="50" y="50" width="700" height="700" fill="none" stroke="#F1C40F" stroke-width="2" rx="10"/>
+
+  <!-- Drop Shadow -->
+  <ellipse cx="400" cy="760" rx="200" ry="25" fill="#0F1520" opacity="0.8"/>
+
+  <!-- Back Legs -->
+  <g id="back-legs">
+    <ellipse cx="200" cy="650" rx="90" ry="130" fill="url(#bodyGrad)" stroke="#33691E" stroke-width="6" transform="rotate(-30 200 650)"/>
+    <ellipse cx="600" cy="650" rx="90" ry="130" fill="url(#bodyGrad)" stroke="#33691E" stroke-width="6" transform="rotate(30 600 650)"/>
+    <!-- Back Feet -->
+    <path d="M 130 730 L 70 750 M 140 760 L 80 780 M 160 780 L 110 810 M 120 730 L 60 770" stroke="#558B2F" stroke-width="15" stroke-linecap="round"/>
+    <path d="M 670 730 L 730 750 M 660 760 L 720 780 M 640 780 L 690 810 M 680 730 L 740 770" stroke="#558B2F" stroke-width="15" stroke-linecap="round"/>
+  </g>
+
+  <!-- Body -->
+  <ellipse cx="400" cy="580" rx="240" ry="180" fill="url(#bodyGrad)" stroke="#33691E" stroke-width="8"/>
+  <!-- Belly Highlight -->
+  <ellipse cx="400" cy="620" rx="180" ry="140" fill="#C5E1A5" opacity="0.4"/>
+
+  <!-- The Order of the Golden Fleece (Habsburg reference) -->
+  <g id="golden-fleece" transform="translate(400, 640)">
+    <!-- Chain -->
+    <path d="M 0 0 L 0 -40" stroke="#F1C40F" stroke-width="8" stroke-dasharray="8 6"/>
+    <rect x="-10" y="-20" width="20" height="15" fill="#9B59B6" rx="4"/>
+    <!-- Fleece Body -->
+    <path d="M -20 -10 C -50 15, -40 50, 0 60 C 40 50, 50 15, 20 -10 Z" fill="#F1C40F" stroke="#D4AC0D" stroke-width="5"/>
+    <path d="M -15 -10 C -30 5, -20 20, 0 25" fill="none" stroke="#D4AC0D" stroke-width="4"/>
+    <circle cx="0" cy="-15" r="8" fill="#E74C3C"/>
+  </g>
+
+  <!-- Arms -->
+  <g id="arms">
+    <path d="M 180 520 Q 200 700 280 700" fill="none" stroke="url(#bodyGrad)" stroke-width="55" stroke-linecap="round"/>
+    <path d="M 620 520 Q 600 700 520 700" fill="none" stroke="url(#bodyGrad)" stroke-width="55" stroke-linecap="round"/>
+    <!-- Fingers -->
+    <circle cx="275" cy="700" r="20" fill="#689F38"/>
+    <circle cx="245" cy="720" r="15" fill="#689F38"/>
+    <circle cx="225" cy="730" r="15" fill="#689F38"/>
+    <circle cx="295" cy="720" r="15" fill="#689F38"/>
+    
+    <circle cx="525" cy="700" r="20" fill="#689F38"/>
+    <circle cx="555" cy="720" r="15" fill="#689F38"/>
+    <circle cx="575" cy="730" r="15" fill="#689F38"/>
+    <circle cx="505" cy="720" r="15" fill="#689F38"/>
+  </g>
+
+  <!-- Upper Head -->
+  <ellipse cx="400" cy="280" rx="220" ry="140" fill="url(#bodyGrad)" stroke="#33691E" stroke-width="8"/>
+  
+  <!-- Head Highlight -->
+  <path d="M 220 240 Q 400 150 580 240" fill="none" stroke="#AED581" stroke-width="15" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Eyes and Sockets -->
+  <g id="eyes">
+    <!-- Sockets -->
+    <ellipse cx="270" cy="190" rx="75" ry="60" fill="#689F38" stroke="#33691E" stroke-width="6"/>
+    <ellipse cx="530" cy="190" rx="75" ry="60" fill="#689F38" stroke="#33691E" stroke-width="6"/>
+    
+    <!-- Eyeballs -->
+    <ellipse cx="270" cy="190" rx="60" ry="50" fill="url(#eyeGrad)" stroke="#2A3B1B" stroke-width="4"/>
+    <ellipse cx="530" cy="190" rx="60" ry="50" fill="url(#eyeGrad)" stroke="#2A3B1B" stroke-width="4"/>
+    
+    <!-- Bloodshot Veins -->
+    <path d="M 220 210 Q 230 195 240 205 M 310 200 Q 315 195 325 205" fill="none" stroke="#E74C3C" stroke-width="4" opacity="0.6"/>
+    <path d="M 460 210 Q 470 195 480 205 M 550 200 Q 555 195 565 205" fill="none" stroke="#E74C3C" stroke-width="4" opacity="0.6"/>
+    
+    <!-- Heavy Eyelids (Sleepy, inbred look) -->
+    <path d="M 195 190 Q 270 120 345 190 Z" fill="#689F38" stroke="#33691E" stroke-width="6"/>
+    <path d="M 455 190 Q 530 120 605 190 Z" fill="#689F38" stroke="#33691E" stroke-width="6"/>
+    
+    <!-- Pupils (Crossed/confused) -->
+    <ellipse cx="280" cy="200" rx="18" ry="22" fill="#1A1A1A"/>
+    <ellipse cx="520" cy="200" rx="18" ry="22" fill="#1A1A1A"/>
+    
+    <!-- Eye Highlights -->
+    <circle cx="275" cy="195" r="6" fill="white" opacity="0.8"/>
+    <circle cx="515" cy="195" r="6" fill="white" opacity="0.8"/>
+  </g>
+
+  <!-- Nostrils -->
+  <circle cx="320" cy="270" r="10" fill="#33691E"/>
+  <circle cx="480" cy="270" r="10" fill="#33691E"/>
+
+  <!-- Upper Lip & Mouth Area -->
+  <!-- The upper lip recedes, typical of an underbite -->
+  <path d="M 180 360 Q 400 320 620 360" fill="none" stroke="#8BC34A" stroke-width="20" stroke-linecap="round"/>
+  <path d="M 180 360 Q 400 320 620 360" fill="none" stroke="#1A1A1A" stroke-width="8" stroke-linecap="round"/>
+  
+  <!-- Inside of Mouth (exposed due to inability to close) -->
+  <path d="M 180 370 Q 400 450 620 370 Q 400 500 180 370 Z" fill="#4A1515"/>
+
+  <!-- The Habsburg Jaw (Massive, protruding lower mandible) -->
+  <g id="habsburg-jaw">
+    <!-- Base lower jaw structure -->
+    <path d="M 160 370 C 130 650, 300 780, 400 780 C 500 780, 670 650, 640 370 Z" fill="url(#jawGrad)" stroke="#33691E" stroke-width="8"/>
+    
+    <!-- Horizontal/Drooping folds indicating weight and prognathism -->
+    <path d="M 180 420 Q 400 600 620 420" fill="none" stroke="#33691E" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 220 520 Q 400 720 580 520" fill="none" stroke="#33691E" stroke-width="10" stroke-linecap="round" opacity="0.6"/>
+    
+    <!-- Vertical skin folds -->
+    <path d="M 280 450 Q 250 600 280 720" fill="none" stroke="#33691E" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 520 450 Q 550 600 520 720" fill="none" stroke="#33691E" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+    <path d="M 400 480 L 400 750" fill="none" stroke="#33691E" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
+    
+    <!-- Bulbous, prominent lower lip lobes (The classic "Habsburg Lip") -->
+    <!-- Left lobe -->
+    <ellipse cx="260" cy="480" rx="90" ry="70" fill="#689F38" stroke="#33691E" stroke-width="6"/>
+    <!-- Right lobe -->
+    <ellipse cx="540" cy="480" rx="90" ry="70" fill="#689F38" stroke="#33691E" stroke-width="6"/>
+    <!-- Central protruding shelf/lip -->
+    <ellipse cx="400" cy="510" rx="140" ry="90" fill="#8BC34A" stroke="#33691E" stroke-width="8"/>
+    <!-- Overlapping center bulb for maximum protrusion -->
+    <ellipse cx="400" cy="530" rx="110" ry="70" fill="#9CCC65" stroke="#33691E" stroke-width="6"/>
+  </g>
+
+  <!-- Tongue (Lolling out due to massive underbite) -->
+  <g id="tongue">
+    <path d="M 330 410 Q 250 550 280 720" fill="none" stroke="#E74C3C" stroke-width="35" stroke-linecap="round"/>
+    <path d="M 330 410 Q 250 550 280 720" fill="none" stroke="#C0392B" stroke-width="10" stroke-linecap="round" stroke-dasharray="20 15"/>
+    <!-- Tongue split -->
+    <path d="M 280 720 Q 270 740 260 730 M 280 720 Q 290 740 300 730" fill="none" stroke="#C0392B" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Drool -->
+  <g id="drool" fill="#E0F7FA" opacity="0.8">
+    <circle cx="280" cy="450" r="6"/>
+    <circle cx="520" cy="460" r="8"/>
+    <path d="M 350 680 Q 355 710 350 730" stroke="#E0F7FA" stroke-width="4" fill="none" opacity="0.6"/>
+    <circle cx="350" cy="730" r="4"/>
+  </g>
+
+  <!-- Warts and Skin Texture (Frog-like & Habsburg-like) -->
+  <g id="warts" fill="#558B2F" opacity="0.7">
+    <!-- Head warts -->
+    <circle cx="220" cy="300" r="15"/>
+    <circle cx="200" cy="340" r="10"/>
+    <circle cx="580" cy="300" r="15"/>
+    <circle cx="600" cy="340" r="10"/>
+    <circle cx="400" cy="240" r="18"/>
+    <circle cx="350" cy="280" r="12"/>
+    <circle cx="450" cy="280" r="12"/>
+    <!-- Jaw warts -->
+    <circle cx="280" cy="460" r="22"/>
+    <circle cx="520" cy="460" r="22"/>
+    <circle cx="400" cy="500" r="25"/>
+    <circle cx="340" cy="570" r="30"/>
+    <circle cx="460" cy="570" r="30"/>
+    <circle cx="300" cy="650" r="20"/>
+    <circle cx="500" cy="650" r="20"/>
+    <circle cx="400" cy="700" r="35"/>
+  </g>
+  
+  <g id="wart-highlights" fill="#AED581" opacity="0.6">
+    <circle cx="218" cy="298" r="5"/>
+    <circle cx="198" cy="338" r="3"/>
+    <circle cx="578" cy="298" r="5"/>
+    <circle cx="598" cy="338" r="3"/>
+    <circle cx="398" cy="238" r="6"/>
+    <circle cx="348" cy="278" r="4"/>
+    <circle cx="448" cy="278" r="4"/>
+    <circle cx="278" cy="458" r="7"/>
+    <circle cx="518" cy="458" r="7"/>
+    <circle cx="398" cy="498" r="8"/>
+    <circle cx="338" cy="568" r="10"/>
+    <circle cx="458" cy="568" r="10"/>
+    <circle cx="298" cy="648" r="6"/>
+    <circle cx="498" cy="648" r="6"/>
+    <circle cx="398" cy="698" r="12"/>
+  </g>
+
+  <!-- Royal Crown (Archducal style for the Habsburgs) -->
+  <g id="crown">
+    <!-- Crown base -->
+    <rect x="240" y="60" width="320" height="50" rx="15" fill="#F1C40F" stroke="#D4AC0D" stroke-width="8"/>
+    <!-- Crown peaks (arches) -->
+    <path d="M 240 110 L 260 20 L 300 70 L 350 10 L 400 80 L 450 10 L 500 70 L 540 20 L 560 110 Z" fill="#F1C40F" stroke="#D4AC0D" stroke-width="8" stroke-linejoin="round"/>
+    <!-- Jewels -->
+    <circle cx="270" cy="85" r="12" fill="#E74C3C"/>
+    <circle cx="320" cy="85" r="12" fill="#3498DB"/>
+    <circle cx="400" cy="60" r="15" fill="#9B59B6"/>
+    <circle cx="480" cy="85" r="12" fill="#3498DB"/>
+    <circle cx="530" cy="85" r="12" fill="#E74C3C"/>
+    <!-- Crown highlights -->
+    <circle cx="268" cy="83" r="4" fill="white" opacity="0.5"/>
+    <circle cx="398" cy="58" r="5" fill="white" opacity="0.5"/>
+    <circle cx="528" cy="83" r="4" fill="white" opacity="0.5"/>
+  </g>
+
+  <!-- Sparse Red Hair (Another Habsburg trait) -->
+  <g id="hair" fill="none" stroke="#D35400" stroke-width="8" stroke-linecap="round">
+    <path d="M 360 130 Q 350 80 330 60"/>
+    <path d="M 400 110 L 400 50"/>
+    <path d="M 440 130 Q 450 80 470 60"/>
+  </g>
+</svg>

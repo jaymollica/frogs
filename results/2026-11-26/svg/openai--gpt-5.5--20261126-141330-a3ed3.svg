@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Cartoon frog with a pronounced Habsburg jaw">
+  <defs>
+    <radialGradient id="skin" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#8ee66a"/>
+      <stop offset="65%" stop-color="#45b83f"/>
+      <stop offset="100%" stop-color="#2e8f35"/>
+    </radialGradient>
+    <radialGradient id="belly" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#d9f7a6"/>
+      <stop offset="100%" stop-color="#89cf55"/>
+    </radialGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#14451f" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="#dff7ff"/>
+
+  <ellipse cx="256" cy="460" rx="178" ry="26" fill="#2f7a39" opacity="0.18"/>
+
+  <g filter="url(#softShadow)">
+    <ellipse cx="256" cy="292" rx="145" ry="126" fill="url(#skin)"/>
+
+    <circle cx="166" cy="164" r="56" fill="#4fbd45"/>
+    <circle cx="346" cy="164" r="56" fill="#4fbd45"/>
+    <circle cx="166" cy="164" r="39" fill="#f7fff1"/>
+    <circle cx="346" cy="164" r="39" fill="#f7fff1"/>
+    <circle cx="177" cy="170" r="15" fill="#16231b"/>
+    <circle cx="335" cy="170" r="15" fill="#16231b"/>
+    <circle cx="183" cy="162" r="5" fill="#ffffff"/>
+    <circle cx="341" cy="162" r="5" fill="#ffffff"/>
+
+    <ellipse cx="256" cy="300" rx="105" ry="72" fill="url(#belly)" opacity="0.9"/>
+
+    <path d="M143 268 C180 296, 333 296, 369 268" fill="none" stroke="#1b5f2e" stroke-width="9" stroke-linecap="round"/>
+
+    <path d="M143 279 C172 337, 346 337, 376 279 C381 322, 354 367, 310 384 C275 398, 225 398, 191 384 C150 368, 126 322, 143 279 Z" fill="#6bcf4e" stroke="#1f7b35" stroke-width="7"/>
+
+    <path d="M172 304 C203 325, 310 328, 345 304" fill="none" stroke="#2a8338" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+
+    <path d="M190 342 C218 394, 300 400, 329 342 C329 410, 302 452, 256 456 C210 452, 186 410, 190 342 Z" fill="#78d75a" stroke="#1f7b35" stroke-width="7"/>
+
+    <path d="M189 343 C220 367, 292 370, 326 343" fill="none" stroke="#1f6d2d" stroke-width="8" stroke-linecap="round"/>
+
+    <path d="M198 359 C230 379, 284 381, 316 359" fill="none" stroke="#b9ed78" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+
+    <ellipse cx="218" cy="239" rx="7" ry="5" fill="#206b2f"/>
+    <ellipse cx="294" cy="239" rx="7" ry="5" fill="#206b2f"/>
+
+    <circle cx="121" cy="290" r="9" fill="#2e9b37" opacity="0.7"/>
+    <circle cx="389" cy="293" r="10" fill="#2e9b37" opacity="0.7"/>
+    <circle cx="113" cy="245" r="6" fill="#2e9b37" opacity="0.65"/>
+    <circle cx="401" cy="247" r="6" fill="#2e9b37" opacity="0.65"/>
+    <circle cx="233" cy="190" r="5" fill="#2e9b37" opacity="0.6"/>
+    <circle cx="279" cy="190" r="5" fill="#2e9b37" opacity="0.6"/>
+
+    <path d="M143 355 C103 362, 77 390, 70 426 C95 420, 126 420, 158 438 C160 405, 159 380, 143 355 Z" fill="#48b640" stroke="#1f7b35" stroke-width="6"/>
+    <path d="M369 355 C409 362, 435 390, 442 426 C417 420, 386 420, 354 438 C352 405, 353 380, 369 355 Z" fill="#48b640" stroke="#1f7b35" stroke-width="6"/>
+
+    <path d="M166 430 C133 444, 101 444, 75 431" fill="none" stroke="#1f7b35" stroke-width="7" stroke-linecap="round"/>
+    <path d="M346 430 C379 444, 411 444, 437 431" fill="none" stroke="#1f7b35" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bodyG" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#7ec45a"/>
+      <stop offset="100%" stop-color="#4b8f36"/>
+    </radialGradient>
+    <radialGradient id="jawG" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#8fd06a"/>
+      <stop offset="100%" stop-color="#5a9c3f"/>
+    </radialGradient>
+    <radialGradient id="eyeG" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#95d972"/>
+      <stop offset="100%" stop-color="#4e9138"/>
+    </radialGradient>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="200" cy="356" rx="150" ry="22" fill="#000" opacity="0.15"/>
+
+  <!-- hind legs -->
+  <path d="M82 268 q-48 18 -44 60 q4 38 46 32 q-26 -34 18 -62 z" fill="#45822f"/>
+  <path d="M318 268 q48 18 44 60 q-4 38 -46 32 q26 -34 -18 -62 z" fill="#45822f"/>
+  <!-- hind feet -->
+  <g fill="#3d7529">
+    <path d="M40 346 q-26 -6 -32 6 q-2 10 14 10 q-10 8 2 14 q12 5 22 -6 q-6 10 6 13 q13 3 18 -10 q6 -14 -4 -24 z"/>
+    <path d="M360 346 q26 -6 32 6 q2 10 -14 10 q10 8 -2 14 q-12 5 -22 -6 q6 10 -6 13 q-13 3 -18 -10 q-6 -14 4 -24 z"/>
+  </g>
+
+  <!-- body -->
+  <ellipse cx="200" cy="278" rx="118" ry="84" fill="url(#bodyG)"/>
+  <ellipse cx="200" cy="300" rx="78" ry="56" fill="#d8e9a6" opacity="0.85"/>
+
+  <!-- front legs -->
+  <path d="M128 300 q-18 34 -8 56 q6 14 20 10 q-10 -28 10 -56 z" fill="#4e9638"/>
+  <path d="M272 300 q18 34 8 56 q-6 14 -20 10 q10 -28 -10 -56 z" fill="#4e9638"/>
+  <g fill="#3d7529">
+    <path d="M128 356 q-22 2 -24 12 q0 9 16 7 q-6 10 6 12 q11 2 16 -8 q2 10 12 9 q11 -2 9 -14 q-2 -14 -14 -18 z"/>
+    <path d="M272 356 q22 2 24 12 q0 9 -16 7 q6 10 -6 12 q-11 2 -16 -8 q-2 10 -12 9 q-11 -2 -9 -14 q2 -14 14 -18 z"/>
+  </g>
+
+  <!-- HEAD (upper skull / snout) -->
+  <path d="M100 206
+           q-6 -70 46 -100
+           q54 -32 108 0
+           q52 30 46 100
+           q-50 18 -100 18
+           q-50 0 -100 -18 z"
+        fill="url(#bodyG)"/>
+  <!-- snout shading -->
+  <path d="M140 150 q60 -26 120 0 q10 32 4 54 q-64 16 -128 0 q-6 -22 4 -54 z" fill="#6cb44e" opacity="0.5"/>
+
+  <!-- nostrils -->
+  <ellipse cx="178" cy="152" rx="6" ry="4.5" fill="#2f5c22"/>
+  <ellipse cx="222" cy="152" rx="6" ry="4.5" fill="#2f5c22"/>
+
+  <!-- MOUTH GAP (dark) -->
+  <path d="M96 196 q104 26 208 0 q2 14 -2 22 q-104 26 -204 0 q-4 -8 -2 -22 z" fill="#43211f"/>
+
+  <!-- HEAVILY PROTRUDING LOWER JAW -->
+  <path d="M74 186
+           q-14 56 20 86
+           q48 40 106 40
+           q58 0 106 -40
+           q34 -30 20 -86
+           q-26 34 -126 34
+           q-100 0 -126 -34 z"
+        fill="url(#jawG)" stroke="#3f7a2c" stroke-width="3"/>
+  <!-- chin highlight -->
+  <ellipse cx="200" cy="268" rx="76" ry="34" fill="#e2efb0" opacity="0.8"/>
+  <!-- jaw crease lines -->
+  <path d="M96 214 q24 26 48 34" fill="none" stroke="#3f7a2c" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M304 214 q-24 26 -48 34" fill="none" stroke="#3f7a2c" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- lower-jaw tusks jutting up over the upper lip -->
+  <path d="M150 208 l12 -2 l6 -48 l-12 2 z" fill="#fffdf0" stroke="#d8d2b4" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M250 208 l-12 -2 l-6 -48 l12 2 z" fill="#fffdf0" stroke="#d8d2b4" stroke-width="2" stroke-linejoin="round"/>
+  <!-- small lower teeth -->
+  <g fill="#fdf8e3">
+    <path d="M186 206 l10 0 l-5 -16 z"/>
+    <path d="M204 206 l10 0 l-5 -16 z"/>
+  </g>
+
+  <!-- BULGING EYES -->
+  <g>
+    <circle cx="148" cy="104" r="40" fill="url(#eyeG)" stroke="#3f7a2c" stroke-width="3"/>
+    <circle cx="252" cy="104" r="40" fill="url(#eyeG)" stroke="#3f7a2c" stroke-width="3"/>
+    <circle cx="148" cy="106" r="27" fill="#ffd34d"/>
+    <circle cx="252" cy="106" r="27" fill="#ffd34d"/>
+    <ellipse cx="148" cy="106" rx="9" ry="20" fill="#191919"/>
+    <ellipse cx="252" cy="106" rx="9" ry="20" fill="#191919"/>
+    <circle cx="140" cy="94" r="7" fill="#fff" opacity="0.9"/>
+    <circle cx="244" cy="94" r="7" fill="#fff" opacity="0.9"/>
+    <!-- eyelids -->
+    <path d="M110 92 q38 -34 76 0 q-38 -16 -76 0 z" fill="#4b8f36"/>
+    <path d="M214 92 q38 -34 76 0 q-38 -16 -76 0 z" fill="#4b8f36"/>
+  </g>
+
+  <!-- spots -->
+  <g fill="#3b7a2b" opacity="0.45">
+    <ellipse cx="126" cy="252" rx="16" ry="11"/>
+    <ellipse cx="282" cy="246" rx="14" ry="10"/>
+    <ellipse cx="200" cy="140" rx="12" ry="7" opacity="0.3"/>
+    <ellipse cx="118" cy="176" rx="11" ry="8"/>
+    <ellipse cx="284" cy="176" rx="11" ry="8"/>
+  </g>
+</svg>

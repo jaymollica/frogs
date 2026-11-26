@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 280" role="img" aria-labelledby="title">
+  <title id="title">A frog with a prominent Habsburg jaw</title>
+  <ellipse cx="180" cy="251" rx="136" ry="13" fill="#284d36" opacity=".14"/>
+  <g stroke="#24432d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 210C103 184 69 187 63 210c-3 10 2 19 11 24l-24 6c-7 2-5 10 2 10l67-2 23-22Z" fill="#70a447"/>
+    <path d="M220 214c26-29 63-31 72-9 5 11 0 22-9 28l26 7c7 2 5 10-2 10l-69-2-25-20Z" fill="#70a447"/>
+    <path d="M103 216c2-46 32-72 72-72 47 0 75 29 77 72 1 22-27 32-75 32-43 0-75-10-74-32Z" fill="#82b653"/>
+    <path d="M135 228c5-24 22-37 45-37 24 0 41 14 47 37-23 18-69 18-92 0Z" fill="#d8dd8a" stroke="none"/>
+    <path d="M108 144c-15 14-25 33-19 49 9 25 48 37 87 37 37 0 57-15 75-26 16-9 34-11 42-23 8-11 1-24-13-28-28-9-48-12-78-12Z" fill="#b4cb69"/>
+    <path d="M84 166c-9-12-10-33 1-50 7-11 17-19 27-25-6-23 6-45 26-49 22-5 40 10 44 30 7-1 15-1 22 0 3-19 19-32 38-29 21 4 33 25 28 47 15 12 24 28 22 43-2 16-16 24-36 25-17 1-28 4-40 13-23 17-50 22-77 17-26-4-44-8-55-22Z" fill="#8dbb55"/>
+    <path d="M93 169c24 16 69 26 98 16 24-8 32-21 55-24 16-2 29 4 44 1" fill="none"/>
+    <path d="M233 192c13-8 29-8 38-12" fill="none" stroke="#789641" stroke-width="3"/>
+    <ellipse cx="143" cy="78" rx="24" ry="26" fill="#f7e5a5"/>
+    <ellipse cx="236" cy="78" rx="22" ry="25" fill="#f7e5a5"/>
+    <path d="M123 79c11-6 27-6 39-1m55 1c10-6 25-6 36-1" stroke-width="8"/>
+    <path d="M220 117l2-1m24 0 2 1" stroke-width="5"/>
+    <path d="M116 207c-7 12-9 23-8 34m132-33c8 12 11 23 10 33" fill="none"/>
+  </g>
+  <g fill="#5b903d" opacity=".65">
+    <circle cx="105" cy="131" r="4"/>
+    <circle cx="118" cy="141" r="3"/>
+    <circle cx="110" cy="151" r="2.5"/>
+    <circle cx="174" cy="109" r="3"/>
+    <circle cx="185" cy="116" r="2.5"/>
+    <circle cx="177" cy="123" r="2"/>
+  </g>
+</svg>

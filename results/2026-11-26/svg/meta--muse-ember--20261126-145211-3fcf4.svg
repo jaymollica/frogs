@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+<title>Frog with mandibular prognathism</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#EAF7EF"/><stop offset="100%" stop-color="#CFEBD6"/></linearGradient>
+<linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#6BCB77"/><stop offset="100%" stop-color="#379245"/></linearGradient>
+<linearGradient id="jawGrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#E3F17A"/><stop offset="100%" stop-color="#A9CC63"/></linearGradient>
+<clipPath id="bodyClip"><path d="M432 192C408 128 338 88 252 94C162 100 92 154 86 236C83 292 108 338 166 360C238 386 358 380 414 344C442 326 452 300 446 268C443 242 440 214 432 192Z"/></clipPath>
+</defs>
+<rect width="600" height="450" fill="url(#bg)"/>
+<ellipse cx="300" cy="408" rx="215" ry="22" fill="#1B4332" opacity="0.14"/>
+<ellipse cx="148" cy="312" rx="72" ry="44" fill="#43A047" stroke="#1B5E20" stroke-width="5" transform="rotate(-18 148 312)"/>
+<path d="M205 344C165 372 115 382 68 374" fill="none" stroke="#1B5E20" stroke-width="32" stroke-linecap="round"/>
+<path d="M205 344C165 372 115 382 68 374" fill="none" stroke="#55B45E" stroke-width="22" stroke-linecap="round"/>
+<path d="M68 374L38 360M68 374L34 376M68 374L44 392" fill="none" stroke="#1B5E20" stroke-width="13" stroke-linecap="round"/>
+<path d="M68 374L38 360M68 374L34 376M68 374L44 392" fill="none" stroke="#55B45E" stroke-width="7" stroke-linecap="round"/>
+<path d="M432 192C408 128 338 88 252 94C162 100 92 154 86 236C83 292 108 338 166 360C238 386 358 380 414 344C442 326 452 300 446 268C443 242 440 214 432 192Z" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="5" stroke-linejoin="round"/>
+<g clip-path="url(#bodyClip)">
+<ellipse cx="325" cy="315" rx="135" ry="62" fill="#DFF0B3" opacity="0.85"/>
+<ellipse cx="250" cy="132" rx="115" ry="34" fill="#FFFFFF" opacity="0.18"/>
+<circle cx="180" cy="165" r="14" fill="#1B5E20" opacity="0.20"/>
+<circle cx="242" cy="128" r="10" fill="#1B5E20" opacity="0.20"/>
+<circle cx="152" cy="222" r="9" fill="#1B5E20" opacity="0.18"/>
+<circle cx="288" cy="168" r="8" fill="#1B5E20" opacity="0.16"/>
+</g>
+<path d="M382 282C370 318 386 354 416 378" fill="none" stroke="#1B5E20" stroke-width="30" stroke-linecap="round"/>
+<path d="M382 282C370 318 386 354 416 378" fill="none" stroke="#4CAF50" stroke-width="20" stroke-linecap="round"/>
+<path d="M416 378L398 396M416 378L418 400M416 378L438 392" fill="none" stroke="#1B5E20" stroke-width="12" stroke-linecap="round"/>
+<path d="M416 378L398 396M416 378L418 400M416 378L438 392" fill="none" stroke="#4CAF50" stroke-width="6" stroke-linecap="round"/>
+<ellipse cx="340" cy="272" rx="58" ry="30" fill="#EAF2A8"/>
+<circle cx="348" cy="198" r="15" fill="#7AC74F" stroke="#1B5E20" stroke-width="3"/>
+<circle cx="348" cy="198" r="7" fill="#5BAE3A"/>
+<circle cx="392" cy="140" r="44" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="5"/>
+<circle cx="403" cy="133" r="24" fill="#FFFFFF" stroke="#1B5E20" stroke-width="3"/>
+<circle cx="410" cy="133" r="12" fill="#16210F"/>
+<circle cx="415" cy="127" r="4.5" fill="#FFFFFF"/>
+<path d="M368 118Q392 98 418 112" fill="none" stroke="#1B5E20" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+<ellipse cx="412" cy="214" rx="19" ry="12" fill="#F48FB1" opacity="0.38"/>
+<circle cx="430" cy="194" r="4.5" fill="#1B5E20"/>
+<polygon points="432,236 442,258 452,236" fill="#FFFFFF" stroke="#1B5E20" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M286 250C335 266 405 258 496 250C516 248 526 260 516 276C500 302 440 322 380 316C332 311 298 291 284 270C280 263 281 254 286 250Z" fill="url(#jawGrad)" stroke="#1B5E20" stroke-width="5" stroke-linejoin="round"/>
+<path d="M325 288C355 303 395 305 430 295" fill="none" stroke="#5A7D2A" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+<path d="M442 236C400 250 340 258 290 250" fill="none" stroke="#143512" stroke-width="5" stroke-linecap="round"/>
+<polygon points="452,255 459,235 467,254" fill="#FFFFFF" stroke="#1B5E20" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="472,254 480,230 489,253" fill="#FFFFFF" stroke="#1B5E20" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="492,253 500,231 509,254" fill="#FFFFFF" stroke="#1B5E20" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>

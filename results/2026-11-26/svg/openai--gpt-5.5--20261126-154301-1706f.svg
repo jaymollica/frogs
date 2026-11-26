@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="A frog with a heavily protruding lower jaw">
+  <defs>
+    <radialGradient id="skin" cx="38%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#8ee86a"/>
+      <stop offset="65%" stop-color="#4fbe45"/>
+      <stop offset="100%" stop-color="#2f8f35"/>
+    </radialGradient>
+    <radialGradient id="jaw" cx="55%" cy="35%" r="80%">
+      <stop offset="0%" stop-color="#b7f07b"/>
+      <stop offset="70%" stop-color="#6ac653"/>
+      <stop offset="100%" stop-color="#3c963e"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="221" cy="349" rx="118" ry="91" fill="url(#skin)" stroke="#1e6929" stroke-width="8"/>
+  <path d="M147 352 C93 361 57 396 42 447 C83 456 139 443 169 411 C188 390 187 364 147 352Z" fill="#3ba33b" stroke="#1e6929" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M258 371 C320 374 369 408 386 459 C337 470 271 454 236 417 C215 394 218 375 258 371Z" fill="#3ba33b" stroke="#1e6929" stroke-width="8" stroke-linejoin="round"/>
+  <ellipse cx="98" cy="454" rx="41" ry="17" fill="#55bd42" stroke="#1e6929" stroke-width="7"/>
+  <ellipse cx="350" cy="462" rx="47" ry="18" fill="#55bd42" stroke="#1e6929" stroke-width="7"/>
+
+  <path d="M128 174 C142 114 197 79 266 85 C333 91 386 135 397 196 C405 240 374 275 319 289 L195 292 C144 283 114 233 128 174Z" fill="url(#skin)" stroke="#1e6929" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M250 233 C309 218 397 218 454 251 C493 274 492 322 453 348 C407 379 308 371 238 341 C187 319 180 264 250 233Z" fill="url(#jaw)" stroke="#1e6929" stroke-width="9" stroke-linejoin="round"/>
+  <path d="M191 239 C248 263 356 265 456 253" fill="none" stroke="#1b5b25" stroke-width="8" stroke-linecap="round"/>
+  <path d="M287 305 C332 326 394 328 438 310" fill="none" stroke="#438d38" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+  <circle cx="205" cy="111" r="43" fill="#69ca4f" stroke="#1e6929" stroke-width="8"/>
+  <circle cx="314" cy="119" r="42" fill="#69ca4f" stroke="#1e6929" stroke-width="8"/>
+  <circle cx="207" cy="111" r="27" fill="#f7ffd9" stroke="#1e6929" stroke-width="5"/>
+  <circle cx="316" cy="119" r="27" fill="#f7ffd9" stroke="#1e6929" stroke-width="5"/>
+  <circle cx="217" cy="115" r="11" fill="#182a1a"/>
+  <circle cx="326" cy="123" r="11" fill="#182a1a"/>
+  <circle cx="221" cy="110" r="4" fill="#ffffff"/>
+  <circle cx="330" cy="118" r="4" fill="#ffffff"/>
+
+  <ellipse cx="360" cy="191" rx="9" ry="6" fill="#1b5b25"/>
+  <ellipse cx="254" cy="184" rx="8" ry="5" fill="#1b5b25"/>
+  <path d="M151 190 C165 209 190 216 217 210" fill="none" stroke="#75d45a" stroke-width="7" stroke-linecap="round" opacity="0.7"/>
+  <circle cx="159" cy="265" r="8" fill="#2d8d34" opacity="0.7"/>
+  <circle cx="182" cy="312" r="7" fill="#2d8d34" opacity="0.6"/>
+  <circle cx="407" cy="286" r="8" fill="#438d38" opacity="0.55"/>
+  <circle cx="356" cy="330" r="7" fill="#438d38" opacity="0.5"/>
+</svg>

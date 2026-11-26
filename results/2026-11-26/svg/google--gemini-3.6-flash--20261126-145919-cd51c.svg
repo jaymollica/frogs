@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <!-- Skin Gradients -->
+    <radialGradient id="frogBody" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#66BB6A"/>
+      <stop offset="70%" stop-color="#388E3C"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </radialGradient>
+    
+    <linearGradient id="mandibleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#81C784"/>
+      <stop offset="40%" stop-color="#4CAF50"/>
+      <stop offset="85%" stop-color="#2E7D32"/>
+      <stop offset="100%" stop-color="#1B5E20"/>
+    </linearGradient>
+
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F1F8E9"/>
+      <stop offset="60%" stop-color="#DCEDC8"/>
+      <stop offset="100%" stop-color="#C5E1A5"/>
+    </linearGradient>
+
+    <!-- Eye Gradient -->
+    <radialGradient id="eyeGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFEE58"/>
+      <stop offset="50%" stop-color="#FBC02D"/>
+      <stop offset="100%" stop-color="#E65100"/>
+    </radialGradient>
+
+    <!-- Teeth Gradient -->
+    <linearGradient id="toothGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#F5F5F5"/>
+      <stop offset="100%" stop-color="#E0E0E0"/>
+    </linearGradient>
+
+    <!-- Shadows -->
+    <radialGradient id="dropShadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.4)"/>
+      <stop offset="60%" stop-color="rgba(0,0,0,0.15)"/>
+      <stop offset="100%" stop-color="rgba(0,0,0,0)"/>
+    </radialGradient>
+    
+    <linearGradient id="jawShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="rgba(0, 0, 0, 0.45)"/>
+      <stop offset="100%" stop-color="rgba(0, 0, 0, 0)"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="400" cy="530" rx="260" ry="35" fill="url(#dropShadow)"/>
+
+  <!-- Left Back Leg (Background) -->
+  <g id="left-back-leg">
+    <path d="M 180 380 C 130 380, 110 460, 160 510 C 200 540, 250 510, 230 460 C 210 420, 210 390, 180 380 Z" fill="#2E7D32"/>
+    <path d="M 145 495 L 90 515 L 115 530 L 140 530 L 165 535 L 175 510 Z" fill="#2E7D32"/>
+  </g>
+
+  <!-- Right Back Leg (Background) -->
+  <g id="right-back-leg">
+    <path d="M 440 400 C 500 390, 560 430, 530 490 C 510 520, 460 520, 440 470 Z" fill="#2E7D32"/>
+    <path d="M 505 480 L 565 505 L 545 520 L 525 525 L 490 515 Z" fill="#2E7D32"/>
+  </g>
+
+  <!-- Main Body / Torso -->
+  <path id="body" d="M 210 350 C 180 430, 220 520, 330 525 C 430 530, 480 470, 460 390 C 440 350, 360 330, 280 330 Z" fill="url(#frogBody)"/>
+
+  <!-- Belly Highlight -->
+  <path id="belly" d="M 260 360 C 230 420, 260 505, 340 515 C 410 520, 450 470, 430 400 C 400 370, 320 350, 260 360 Z" fill="url(#bellyGrad)"/>
+
+  <!-- Spots on Body -->
+  <g id="spots" fill="#1B5E20" opacity="0.35">
+    <circle cx="230" cy="400" r="14"/>
+    <circle cx="260" cy="445" r="9"/>
+    <circle cx="225" cy="460" r="11"/>
+    <circle cx="440" cy="430" r="16"/>
+    <circle cx="420" cy="465" r="10"/>
+  </g>
+
+  <!-- Left Front Arm -->
+  <g id="left-arm">
+    <path d="M 265 410 C 240 450, 245 490, 255 525 L 230 530 L 255 538 L 275 535 L 285 520 C 275 480, 280 440, 290 410 Z" fill="url(#frogBody)"/>
+  </g>
+
+  <!-- Right Front Arm -->
+  <g id="right-arm">
+    <path d="M 410 400 C 420 440, 425 480, 435 520 L 420 532 L 445 535 L 460 528 L 450 515 C 440 480, 435 440, 425 400 Z" fill="url(#frogBody)"/>
+  </g>
+
+  <!-- Upper Head & Recessed Upper Snout -->
+  <!-- Note: Upper snout is intentionally short/recessed to emphasize prognathism -->
+  <g id="upper-head">
+    <path d="M 250 270 C 240 220, 270 180, 330 170 C 380 160, 440 190, 460 230 C 470 250, 465 265, 435 270 C 370 275, 290 280, 250 270 Z" fill="url(#frogBody)"/>
+    
+    <!-- Nostril (Recessed Upper Jaw) -->
+    <ellipse cx="435" cy="240" rx="4" ry="7" transform="rotate(20 435 240)" fill="#1B5E20"/>
+  </g>
+
+  <!-- Eyes (Bulging & Top-Mounted) -->
+  <g id="eyes">
+    <!-- Left Eye -->
+    <circle cx="315" cy="155" r="42" fill="url(#frogBody)"/>
+    <circle cx="322" cy="150" r="30" fill="url(#eyeGrad)"/>
+    <ellipse cx="322" cy="150" rx="18" ry="7" transform="rotate(-15 322 150)" fill="#111111"/>
+    <circle cx="310" cy="140" r="7" fill="#FFFFFF" opacity="0.8"/>
+    <circle cx="305" cy="148" r="3" fill="#FFFFFF" opacity="0.8"/>
+    <!-- Left Eyelid (Grumpy/Heavy) -->
+    <path d="M 278 142 C 295 125, 340 125, 355 142 C 335 135, 298 135, 278 142 Z" fill="#388E3C"/>
+
+    <!-- Right Eye -->
+    <circle cx="415" cy="170" r="36" fill="url(#frogBody)"/>
+    <circle cx="420" cy="168" r="25" fill="url(#eyeGrad)"/>
+    <ellipse cx="420" cy="168" rx="15" ry="6" transform="rotate(-5 420 168)" fill="#111111"/>
+    <circle cx="412" cy="158" r="6" fill="#FFFFFF" opacity="0.8"/>
+    <!-- Right Eyelid -->
+    <path d="M 382 160 C 400 142, 440 148, 450 165 C 430 155, 398 155, 382 160 Z" fill="#388E3C"/>
+  </g>
+
+  <!-- Upper Lip Shadow cast onto Mandible -->
+  <path d="M 260 275 Q 350 278 445 272 L 455 285 Q 350 295 260 285 Z" fill="rgba(0,0,0,0.3)"/>
+
+  <!-- Mouth Cavity / Dark Interior (Visible due to massive underbite) -->
+  <path d="M 255 270 C 320 275, 410 275, 445 270 C 470 270, 520 270, 545 285 C 470 315, 350 320, 255 270 Z" fill="#3A080C"/>
+  <!-- Tongue hint -->
+  <path d="M 330 290 C 370 285, 420 285, 450 295 C 410 310, 360 310, 330 290 Z" fill="#9C27B0" opacity="0.6"/>
+
+  <!-- ========================================== -->
+  <!-- PROGNATHIC MANDIBLE (PROTRUDING LOWER JAW) -->
+  <!-- ========================================== -->
+  <g id="prognathic-mandible">
+    <!-- Massive jutting lower jaw structure extending FAR past the upper jaw -->
+    <path d="M 245 265 
+             C 280 320, 310 365, 390 375 
+             C 470 385, 540 370, 590 330 
+             C 625 300, 615 265, 565 270 
+             C 505 276, 455 278, 430 278 
+             C 340 278, 280 268, 245 265 Z" 
+          fill="url(#mandibleGrad)" 
+          stroke="#1B5E20" 
+          stroke-width="3"/>
+
+    <!-- Chin Shelf / Mental Protrusion Highlight (Emphasizing the forward thrust) -->
+    <path d="M 440 373 
+             C 520 370, 585 340, 605 305 
+             C 615 285, 595 276, 560 282 
+             C 490 292, 440 340, 440 373 Z" 
+          fill="#A5D6A7" 
+          opacity="0.45"/>
+
+    <!-- Strong Chin Contour Line (Bulldog / Underbite crease) -->
+    <path d="M 460 283 C 490 315, 530 325, 585 300" fill="none" stroke="#1B5E20" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M 430 310 C 470 350, 520 355, 570 325" fill="none" stroke="#2E7D32" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Mandible Spots -->
+    <circle cx="530" cy="335" r="8" fill="#1B5E20" opacity="0.3"/>
+    <circle cx="565" cy="310" r="6" fill="#1B5E20" opacity="0.3"/>
+    <circle cx="490" cy="350" r="10" fill="#1B5E20" opacity="0.3"/>
+
+    <!-- PROTRUDING BOTTOM TEETH (Pointing UP past upper lip) -->
+    <!-- Large Front Left Tooth -->
+    <path d="M 505 278 L 513 250 L 524 277 Z" fill="url(#toothGrad)" stroke="#B0BEC5" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Large Front Right Tooth (Centerpiece) -->
+    <path d="M 535 275 L 546 242 L 557 272 Z" fill="url(#toothGrad)" stroke="#B0BEC5" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Smaller Side Canine/Tooth -->
+    <path d="M 568 272 L 575 248 L 582 270 Z" fill="url(#toothGrad)" stroke="#B0BEC5" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Extra accent tooth -->
+    <path d="M 475 280 L 481 258 L 489 279 Z" fill="url(#toothGrad)" stroke="#B0BEC5" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Lower Lip Rim Line -->
+    <path d="M 245 265 C 330 278, 430 278, 565 270 C 585 269, 600 278, 590 290" fill="none" stroke="#81C784" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Shadow Under the Protruding Jaw onto Neck/Chest -->
+  <path d="M 270 325 C 340 375, 430 380, 485 365 C 440 405, 340 400, 270 325 Z" fill="url(#jawShadow)"/>
+
+  <!-- Details & Highlights -->
+  <!-- Cheek Highlight -->
+  <ellipse cx="300" cy="240" rx="30" ry="15" transform="rotate(-10 300 240)" fill="#AED581" opacity="0.3"/>
+  
+  <!-- Jaw Tip Specular Highlight -->
+  <path d="M 575 277 C 590 285, 595 295, 580 305" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400" role="img" aria-label="Frog with mandibular prognathism: the lower jaw juts far ahead of the upper snout">
+  <defs>
+    <clipPath id="bodyClip">
+      <path d="M78,318 C55,285 60,225 110,192 C155,162 215,155 258,172 C282,182 300,190 302,198 C305,207 292,213 272,217 C232,226 168,240 132,266 C108,283 92,300 88,320 Z"/>
+    </clipPath>
+    <radialGradient id="eyeGrad" cx="40%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#ffe08a"/>
+      <stop offset="100%" stop-color="#e0a52e"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7ccb55"/>
+      <stop offset="100%" stop-color="#4f9c37"/>
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8ed46a"/>
+      <stop offset="100%" stop-color="#5aa83f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" fill="#f3fbe9"/>
+  <ellipse cx="196" cy="331" rx="146" ry="16" fill="#2f6b23" opacity="0.15"/>
+
+  <!-- far-side limbs -->
+  <path d="M205,240 C200,268 200,296 203,314 C204,322 214,323 217,315 C222,296 222,266 218,242 Z" fill="#3d7c2b"/>
+  <g stroke="#3d7c2b" stroke-width="8" stroke-linecap="round" fill="none">
+    <path d="M208,316 L243,318"/>
+    <path d="M208,320 L240,329"/>
+    <path d="M206,322 L225,335"/>
+  </g>
+  <ellipse cx="92" cy="272" rx="44" ry="40" fill="#3d7c2b"/>
+
+  <!-- body -->
+  <path d="M78,318 C55,285 60,225 110,192 C155,162 215,155 258,172 C282,182 300,190 302,198 C305,207 292,213 272,217 C232,226 168,240 132,266 C108,283 92,300 88,320 Z" fill="url(#skin)" stroke="#2f6b23" stroke-width="3" stroke-linejoin="round"/>
+
+  <g clip-path="url(#bodyClip)">
+    <ellipse cx="182" cy="278" rx="118" ry="52" fill="#d7edaa" opacity="0.85"/>
+    <ellipse cx="141" cy="192" rx="15" ry="9" fill="#3f7d2e" opacity="0.45" transform="rotate(-25 141 192)"/>
+    <ellipse cx="106" cy="219" rx="11" ry="7" fill="#3f7d2e" opacity="0.45" transform="rotate(-20 106 219)"/>
+    <ellipse cx="178" cy="180" rx="10" ry="6" fill="#3f7d2e" opacity="0.4" transform="rotate(-15 178 180)"/>
+    <ellipse cx="126" cy="243" rx="9" ry="6" fill="#3f7d2e" opacity="0.35"/>
+    <path d="M96,196 C146,170 208,161 252,170" stroke="#a8e37f" stroke-width="5" fill="none" opacity="0.55" stroke-linecap="round"/>
+  </g>
+
+  <!-- tympanum -->
+  <circle cx="206" cy="196" r="13" fill="#4a9134" opacity="0.85"/>
+  <circle cx="206" cy="196" r="7" fill="#3a7527" opacity="0.6"/>
+
+  <!-- far eye -->
+  <circle cx="209" cy="150" r="20" fill="#4f9636" stroke="#2f6b23" stroke-width="2.5"/>
+  <circle cx="207" cy="151" r="12.5" fill="#c99a30"/>
+  <ellipse cx="207" cy="151" rx="8" ry="5" fill="#1c1c1c"/>
+
+  <!-- near eye -->
+  <circle cx="251" cy="151" r="27" fill="#71c24d" stroke="#2f6b23" stroke-width="3"/>
+  <circle cx="253" cy="149" r="19" fill="url(#eyeGrad)" stroke="#2f6b23" stroke-width="2"/>
+  <ellipse cx="253" cy="150" rx="12" ry="7" fill="#1c1c1c" transform="rotate(-8 253 150)"/>
+  <circle cx="246" cy="142" r="5" fill="#ffffff" opacity="0.85"/>
+  <path d="M232,138 C240,126 266,126 273,140" stroke="#2f6b23" stroke-width="2.5" fill="none" opacity="0.5"/>
+
+  <!-- nostril + receding upper snout edge -->
+  <ellipse cx="291" cy="189" rx="3.6" ry="2.6" fill="#2f6b23" transform="rotate(-20 291 189)"/>
+  <path d="M302,199 C296,205 286,209 274,212" stroke="#2f6b23" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- near front leg -->
+  <path d="M231,243 C226,268 227,297 231,315 C232,323 243,324 246,316 C251,297 250,266 246,244 Z" fill="#5aa83f" stroke="#2f6b23" stroke-width="2.5"/>
+  <g stroke="#5aa83f" stroke-width="9" stroke-linecap="round" fill="none">
+    <path d="M236,317 L276,318"/>
+    <path d="M236,321 L272,330"/>
+    <path d="M234,323 L254,336"/>
+  </g>
+  <g stroke="#2f6b23" stroke-width="1.6" fill="none" opacity="0.5">
+    <path d="M236,317 L276,318"/>
+    <path d="M236,321 L272,330"/>
+    <path d="M234,323 L254,336"/>
+  </g>
+
+  <!-- throat / vocal sac -->
+  <ellipse cx="252" cy="236" rx="45" ry="28" fill="#e2f2b8" stroke="#2f6b23" stroke-width="2.5"/>
+  <path d="M225,252 C240,262 266,262 282,250" stroke="#bcd98c" stroke-width="2.5" fill="none"/>
+
+  <!-- PROGNATHIC LOWER JAW: projects well beyond the upper snout -->
+  <path d="M234,204 C262,214 296,214 322,202 C336,195 346,186 352,178 C360,184 358,199 347,210 C326,230 288,240 254,237 C238,235 229,222 234,204 Z" fill="url(#jawGrad)" stroke="#2f6b23" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M240,224 C270,232 312,226 340,206" stroke="#c7e79a" stroke-width="4" fill="none" opacity="0.7" stroke-linecap="round"/>
+  <path d="M234,204 C262,214 296,214 322,202 C336,195 346,186 352,178" stroke="#2f6b23" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M347,182 C351,187 351,194 347,200" stroke="#2f6b23" stroke-width="2" fill="none" opacity="0.6"/>
+
+  <!-- near hind leg -->
+  <ellipse cx="110" cy="270" rx="50" ry="44" fill="#5fb444" stroke="#2f6b23" stroke-width="3"/>
+  <path d="M84,246 C104,238 130,244 142,262" stroke="#3f7d2e" stroke-width="3" fill="none" opacity="0.5"/>
+  <path d="M96,300 C112,314 132,318 148,314" stroke="#3f7d2e" stroke-width="3" fill="none" opacity="0.5"/>
+  <g stroke="#5fb444" stroke-width="11" stroke-linecap="round" fill="none">
+    <path d="M122,310 L178,316"/>
+    <path d="M120,315 L174,329"/>
+    <path d="M118,319 L156,336"/>
+  </g>
+  <g stroke="#2f6b23" stroke-width="1.8" fill="none" opacity="0.55">
+    <path d="M122,310 L178,316"/>
+    <path d="M120,315 L174,329"/>
+    <path d="M118,319 L156,336"/>
+  </g>
+</svg>

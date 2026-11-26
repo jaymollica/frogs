@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <rect width="400" height="300" fill="#cdeaf5"/>
+  <rect y="250" width="400" height="50" fill="#7fc4dc"/>
+  <!-- lily pad -->
+  <ellipse cx="195" cy="262" rx="165" ry="22" fill="#2e7d32"/>
+  <ellipse cx="195" cy="259" rx="160" ry="19" fill="#43a047"/>
+  <!-- body -->
+  <ellipse cx="160" cy="190" rx="95" ry="60" fill="#4caf50" stroke="#2e6b30" stroke-width="3"/>
+  <ellipse cx="185" cy="215" rx="60" ry="32" fill="#c5e1a5"/>
+  <!-- spots -->
+  <circle cx="110" cy="160" r="8" fill="#388e3c"/>
+  <circle cx="140" cy="145" r="6" fill="#388e3c"/>
+  <circle cx="165" cy="160" r="5" fill="#388e3c"/>
+  <!-- hind leg -->
+  <path d="M75 200 C60 160, 120 150, 140 195 C150 225, 130 245, 100 248 L170 250 C182 250, 182 260, 170 260 L80 260 C55 255, 55 220, 75 200 Z" fill="#43a047" stroke="#2e6b30" stroke-width="3" stroke-linejoin="round"/>
+  <!-- front leg -->
+  <path d="M215 210 C210 230, 222 245, 228 250 L255 250 C265 251, 265 260, 255 260 L215 260 C200 250, 195 225, 200 210 Z" fill="#43a047" stroke="#2e6b30" stroke-width="3" stroke-linejoin="round"/>
+  <!-- upper head -->
+  <path d="M205 165 C192 120, 240 98, 285 118 C305 126, 318 140, 318 152 C318 160, 312 165, 300 165 L228 168 Z" fill="#4caf50" stroke="#2e6b30" stroke-width="3" stroke-linejoin="round"/>
+  <!-- eye -->
+  <circle cx="258" cy="112" r="20" fill="#4caf50" stroke="#2e6b30" stroke-width="3"/>
+  <circle cx="261" cy="111" r="13" fill="#fffde7" stroke="#2e6b30" stroke-width="1.5"/>
+  <ellipse cx="265" cy="112" rx="6" ry="8" fill="#1b1b1b"/>
+  <circle cx="267" cy="108" r="2" fill="#fff"/>
+  <!-- grumpy brow -->
+  <path d="M242 96 L280 104" stroke="#2e6b30" stroke-width="4" stroke-linecap="round"/>
+  <!-- nostril -->
+  <ellipse cx="306" cy="138" rx="2.5" ry="1.8" fill="#2e6b30"/>
+  <!-- lower teeth -->
+  <path d="M324 156 L328 137 L335 152 Z" fill="#fff" stroke="#888" stroke-width="1"/>
+  <path d="M338 150 L344 131 L351 150 Z" fill="#fff" stroke="#888" stroke-width="1"/>
+  <!-- protruding lower jaw -->
+  <path d="M228 168 L312 165 C320 165, 324 151, 336 146 C354 141, 368 156, 364 177 C359 202, 300 223, 235 212 C218 205, 216 180, 228 168 Z" fill="#aed581" stroke="#2e6b30" stroke-width="3" stroke-linejoin="round"/>
+  <!-- chin crease -->
+  <path d="M330 190 C340 186, 348 180, 351 172" fill="none" stroke="#7cb342" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M250 200 C275 207, 300 204, 318 197" fill="none" stroke="#7cb342" stroke-width="2" stroke-linecap="round"/>
+</svg>

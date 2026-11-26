@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <radialGradient id="bodyGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#66BB6A" />
+      <stop offset="100%" stop-color="#388E3C" />
+    </radialGradient>
+    <radialGradient id="jawGrad" cx="50%" cy="100%" r="100%">
+      <stop offset="0%" stop-color="#FFCC80" />
+      <stop offset="100%" stop-color="#FF8A65" />
+    </radialGradient>
+    <radialGradient id="tongueGrad" cx="50%" cy="20%" r="80%">
+      <stop offset="0%" stop-color="#EF5350" />
+      <stop offset="100%" stop-color="#C62828" />
+    </radialGradient>
+    <radialGradient id="headGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#66BB6A" />
+      <stop offset="100%" stop-color="#2E7D32" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="250" cy="350" r="230" fill="#E8F5E9" />
+
+  <!-- Drop Shadow -->
+  <ellipse cx="250" cy="520" rx="160" ry="25" fill="#CFD8DC" />
+
+  <!-- Back Legs -->
+  <g id="back-legs">
+    <!-- Left Leg -->
+    <ellipse cx="140" cy="420" rx="50" ry="75" transform="rotate(35 140 420)" fill="#388E3C" />
+    <ellipse cx="90" cy="460" rx="25" ry="60" transform="rotate(65 90 460)" fill="#2E7D32" />
+    <path d="M 60 490 L 30 510 M 70 500 L 40 525 M 80 505 L 55 530" stroke="#2E7D32" stroke-width="12" stroke-linecap="round" fill="none" />
+    <ellipse cx="40" cy="520" rx="10" ry="15" transform="rotate(15 40 520)" fill="#1B5E20" />
+    <ellipse cx="50" cy="530" rx="10" ry="15" transform="rotate(5 50 530)" fill="#1B5E20" />
+    <ellipse cx="60" cy="535" rx="10" ry="15" fill="#1B5E20" />
+    
+    <!-- Right Leg -->
+    <ellipse cx="360" cy="420" rx="50" ry="75" transform="rotate(-35 360 420)" fill="#388E3C" />
+    <ellipse cx="410" cy="460" rx="25" ry="60" transform="rotate(-65 410 460)" fill="#2E7D32" />
+    <path d="M 440 490 L 470 510 M 430 500 L 460 525 M 420 505 L 445 530" stroke="#2E7D32" stroke-width="12" stroke-linecap="round" fill="none" />
+    <ellipse cx="460" cy="520" rx="10" ry="15" transform="rotate(-15 460 520)" fill="#1B5E20" />
+    <ellipse cx="450" cy="530" rx="10" ry="15" transform="rotate(-5 450 530)" fill="#1B5E20" />
+    <ellipse cx="440" cy="535" rx="10" ry="15" fill="#1B5E20" />
+  </g>
+
+  <!-- Front Legs -->
+  <g id="front-legs">
+    <!-- Left Front Leg -->
+    <ellipse cx="130" cy="330" rx="18" ry="45" transform="rotate(30 130 330)" fill="#43A047" />
+    <ellipse cx="100" cy="370" rx="15" ry="45" transform="rotate(70 100 370)" fill="#388E3C" />
+    <ellipse cx="85" cy="380" rx="8" ry="15" transform="rotate(-30 85 380)" fill="#1B5E20" />
+    <ellipse cx="75" cy="395" rx="8" ry="15" transform="rotate(-50 75 395)" fill="#1B5E20" />
+    <ellipse cx="70" cy="412" rx="8" ry="15" transform="rotate(-70 70 412)" fill="#1B5E20" />
+    
+    <!-- Right Front Leg -->
+    <ellipse cx="370" cy="330" rx="18" ry="45" transform="rotate(-30 370 330)" fill="#43A047" />
+    <ellipse cx="400" cy="370" rx="15" ry="45" transform="rotate(-70 400 370)" fill="#388E3C" />
+    <ellipse cx="415" cy="380" rx="8" ry="15" transform="rotate(30 415 380)" fill="#1B5E20" />
+    <ellipse cx="425" cy="395" rx="8" ry="15" transform="rotate(50 425 395)" fill="#1B5E20" />
+    <ellipse cx="430" cy="412" rx="8" ry="15" transform="rotate(70 430 412)" fill="#1B5E20" />
+  </g>
+
+  <!-- Body -->
+  <ellipse cx="250" cy="380" rx="130" ry="110" fill="url(#bodyGrad)" />
+  
+  <!-- Belly -->
+  <ellipse cx="250" cy="400" rx="80" ry="70" fill="#A5D6A7" />
+  
+  <!-- Body Spots -->
+  <g fill="#1B5E20" opacity="0.4">
+    <circle cx="180" cy="340" r="12" />
+    <circle cx="320" cy="350" r="15" />
+    <circle cx="220" cy="370" r="10" />
+    <circle cx="300" cy="390" r="18" />
+    <circle cx="190" cy="420" r="8" />
+    <circle cx="340" cy="430" r="14" />
+  </g>
+
+  <!-- Head Base -->
+  <ellipse cx="250" cy="200" rx="145" ry="105" fill="url(#headGrad)" />
+
+  <!-- Eye Bumps -->
+  <circle cx="145" cy="135" r="48" fill="#43A047" />
+  <circle cx="355" cy="135" r="48" fill="#43A047" />
+
+  <!-- Eyes -->
+  <g id="eyes">
+    <!-- Left Eye -->
+    <circle cx="145" cy="135" r="35" fill="white" />
+    <ellipse cx="150" cy="135" rx="6" ry="18" fill="black" />
+    <circle cx="148" cy="128" r="4" fill="white" />
+    <!-- Left Brow -->
+    <path d="M 110 130 Q 145 105 180 135" stroke="#1B5E20" stroke-width="6" fill="none" stroke-linecap="round" />
+    
+    <!-- Right Eye -->
+    <circle cx="355" cy="135" r="35" fill="white" />
+    <ellipse cx="350" cy="135" rx="6" ry="18" fill="black" />
+    <circle cx="352" cy="128" r="4" fill="white" />
+    <!-- Right Brow -->
+    <path d="M 320 135 Q 355 105 390 130" stroke="#1B5E20" stroke-width="6" fill="none" stroke-linecap="round" />
+  </g>
+
+  <!-- Nostrils -->
+  <circle cx="215" cy="195" r="5" fill="#1B5E20" />
+  <circle cx="285" cy="195" r="5" fill="#1B5E20" />
+
+  <!-- Cheek Folds -->
+  <path d="M 115 240 C 95 250, 85 270, 95 280 C 105 260, 115 260, 115 240 Z" fill="#FFA726" />
+  <path d="M 385 240 C 405 250, 415 270, 405 280 C 395 260, 385 260, 385 240 Z" fill="#FFA726" />
+
+  <!-- Lower Jaw Base (Massively Protruding) -->
+  <path d="M 110 240 C 110 460, 190 530, 250 530 C 310 530, 390 460, 390 240 Q 250 350, 110 240 Z" fill="url(#jawGrad)" />
+
+  <!-- Lower Jaw Folds (3D volume details) -->
+  <g stroke="#FF8A65" stroke-width="6" fill="none" stroke-linecap="round">
+    <path d="M 140 290 C 160 420, 220 480, 250 480" />
+    <path d="M 360 290 C 340 420, 280 480, 250 480" />
+    <path d="M 180 360 C 200 450, 230 490, 250 490" />
+    <path d="M 320 360 C 300 450, 270 490, 250 490" />
+  </g>
+
+  <!-- Lower Lip Highlight -->
+  <path d="M 140 280 Q 250 390, 360 280" stroke="#FFE0B2" stroke-width="8" fill="none" stroke-linecap="round" opacity="0.6" />
+
+  <!-- Mouth Interior -->
+  <path d="M 120 240 Q 250 295, 380 240 Q 250 325, 120 240 Z" fill="#2B0D00" />
+
+  <!-- Underbite Teeth (Protruding from lower jaw upwards) -->
+  <g fill="#FFF9C4" stroke="#E65100" stroke-width="2" stroke-linejoin="round">
+    <!-- Right Side -->
+    <polygon points="160,250 170,215 180,250" />
+    <polygon points="190,268 200,235 210,268" />
+    <polygon points="220,285 230,252 240,285" />
+    <!-- Center -->
+    <polygon points="245,298 255,262 265,298" />
+    <polygon points="255,298 265,262 275,298" />
+    <!-- Left Side -->
+    <polygon points="260,285 270,252 280,285" />
+    <polygon points="290,268 300,235 310,268" />
+    <polygon points="320,250 330,215 340,250" />
+  </g>
+
+  <!-- Tongue (Drooping heavily over the lower jaw) -->
+  <g id="tongue">
+    <!-- Tongue Shadow -->
+    <path d="M 230 280 C 190 370, 230 500, 250 515 C 270 500, 310 370, 270 280 Z" fill="black" opacity="0.3" transform="translate(5, 10)" />
+    <!-- Tongue Base -->
+    <path d="M 230 280 C 190 370, 230 500, 250 515 C 270 500, 310 370, 270 280 Z" fill="url(#tongueGrad)" />
+    <!-- Tongue Fold & Highlight -->
+    <path d="M 245 300 C 230 370, 245 470, 250 490 C 255 470, 270 370, 255 300 Z" fill="#FFCDD2" opacity="0.6" />
+    <path d="M 220 380 Q 250 400 280 380" stroke="#B71C1C" stroke-width="4" fill="none" opacity="0.5" stroke-linecap="round" />
+  </g>
+
+  <!-- Drool from corners -->
+  <g fill="#80DEEA" opacity="0.8">
+    <path d="M 120 240 Q 110 265 115 275 Q 125 260 125 245 Z" />
+    <path d="M 380 240 Q 390 265 385 275 Q 375 260 375 245 Z" />
+    <circle cx="117" cy="285" r="4" />
+    <circle cx="383" cy="285" r="4" />
+  </g>
+</svg>

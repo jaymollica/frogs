@@ -92,8 +92,10 @@ models:
     superseded_by: z-ai/glm-5.3
   - slug: qwen/qwen3.7-max
     provider: Alibaba
-    status: current
+    status: retired
     added: 2026-08-02
+    retired: 2026-11-26
+    superseded_by: qwen/qwen4-max
   - slug: meta-llama/llama-4-maverick
     provider: Meta
     status: current
@@ -111,14 +113,18 @@ models:
     source: "auto: score+successor (AA 57.6, usage #29)"
   - slug: anthropic/claude-fable-5.1
     provider: Anthropic
-    status: current
+    status: retired
     added: 2026-09-27
     source: "auto: score+successor (AA 53.4, usage #35)"
+    retired: 2026-11-26
+    superseded_by: anthropic/claude-fable-5.2
   - slug: openai/gpt-6-astra
     provider: OpenAI
-    status: current
+    status: retired
     added: 2026-09-27
     source: "auto: score (AA 52.7, usage #25)"
+    retired: 2026-11-26
+    superseded_by: openai/gpt-6.2-astra
   - slug: openai/gpt-6-sol
     provider: OpenAI
     status: retired
@@ -190,9 +196,11 @@ models:
     source: "auto: score (AA 52.6, usage #70)"
   - slug: openai/gpt-6.1-sol
     provider: OpenAI
-    status: current
+    status: retired
     added: 2026-10-15
     source: "auto: score+successor (AA 51.8, usage #17)"
+    retired: 2026-11-26
+    superseded_by: openai/gpt-6.2-sol
   - slug: meta/muse-spark-1.3
     provider: Meta
     status: current
@@ -238,3 +246,48 @@ models:
     status: current
     added: 2026-11-08
     source: "auto: score+successor (AA 34.6, usage #4)"
+  - slug: anthropic/claude-fable-5.2
+    provider: Anthropic
+    status: current
+    added: 2026-11-26
+    source: "auto: score+successor (AA 64.8, usage #41)"
+  - slug: openai/gpt-6.2-astra
+    provider: OpenAI
+    status: current
+    added: 2026-11-26
+    source: "auto: score+successor (AA 62.2, usage #56)"
+  - slug: google/gemini-4-neon
+    provider: Google
+    status: current
+    added: 2026-11-26
+    source: "auto: score (AA 61.5, usage #26)"
+  - slug: google/gemini-4-carbon
+    provider: Google
+    status: current
+    added: 2026-11-26
+    source: "auto: score (AA 60.1, usage #21)"
+  - slug: openai/gpt-6.2-sol
+    provider: OpenAI
+    status: current
+    added: 2026-11-26
+    source: "auto: score+successor (AA 57.3, usage #27)"
+  - slug: google/gemini-4-hydrogen
+    provider: Google
+    status: current
+    added: 2026-11-26
+    source: "auto: score (AA 54.1, usage #49)"
+  - slug: qwen/qwen4-max
+    provider: Alibaba
+    status: current
+    added: 2026-11-26
+    source: "auto: score+successor (AA 42.8, usage #28)"
+  - slug: meta/muse-ember
+    provider: Meta
+    status: current
+    added: 2026-11-26
+    source: "auto: score (AA 36.1, usage #32)"
+  - slug: tencent/hy4-flash
+    provider: Tencent
+    status: current
+    added: 2026-11-26
+    source: "auto: usage (usage #2)"

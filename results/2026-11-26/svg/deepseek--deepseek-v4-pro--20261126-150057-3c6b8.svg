@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="75%">
+      <stop offset="0%" stop-color="#ffe8d6"/>
+      <stop offset="100%" stop-color="#ddb892"/>
+    </radialGradient>
+
+    <!-- Body Gradient -->
+    <radialGradient id="bodyGrad" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#52b788"/>
+      <stop offset="100%" stop-color="#2d6a4f"/>
+    </radialGradient>
+
+    <!-- Underbite Protrusion Gradient -->
+    <linearGradient id="underbiteGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2d6a4f"/>
+      <stop offset="70%" stop-color="#40916c"/>
+      <stop offset="100%" stop-color="#52b788"/>
+    </linearGradient>
+
+    <!-- Eye Gradient -->
+    <radialGradient id="eyeGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffe8d6"/>
+      <stop offset="20%" stop-color="#f4a261"/>
+      <stop offset="80%" stop-color="#e76f51"/>
+      <stop offset="100%" stop-color="#9c2a00"/>
+    </radialGradient>
+
+    <!-- Drop Shadow Filter -->
+    <filter id="dropShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="15" stdDeviation="10" flood-color="#1b4332" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="500" height="500" fill="url(#bgGrad)"/>
+
+  <!-- Water Ripples -->
+  <ellipse cx="250" cy="440" rx="180" ry="30" fill="none" stroke="#a2d2ff" stroke-width="2" opacity="0.4"/>
+  <ellipse cx="250" cy="455" rx="120" ry="20" fill="none" stroke="#a2d2ff" stroke-width="2" opacity="0.4"/>
+
+  <!-- Lily Pad -->
+  <g filter="url(#dropShadow)">
+    <path d="M 50 420 C 150 490, 350 490, 450 420 C 350 440, 150 440, 50 420 Z" fill="#335c67" opacity="0.9"/>
+    <!-- Lily Pad Veins -->
+    <path d="M 250 425 L 180 450 M 250 425 L 320 450 M 250 425 L 150 435 M 250 425 L 350 435" stroke="#1e3d42" stroke-width="3" stroke-linecap="round" fill="none"/>
+    <!-- Lily Pad Slit -->
+    <path d="M 250 425 L 250 470" stroke="#ddb892" stroke-width="12" stroke-linecap="round"/>
+  </g>
+
+  <!-- Frog Group -->
+  <g filter="url(#dropShadow)">
+    <!-- Back Left Leg -->
+    <path d="M 180 320 C 120 380, 80 420, 100 460 C 120 480, 160 470, 180 420 Z" fill="#1b4332"/>
+    <!-- Back Left Foot -->
+    <path d="M 80 460 L 50 480 M 80 460 L 60 490 M 80 460 L 80 490" stroke="#1b4332" stroke-width="10" stroke-linecap="round"/>
+
+    <!-- Back Right Leg -->
+    <path d="M 320 340 C 380 400, 420 440, 400 480 C 380 500, 340 490, 320 450 Z" fill="#2d6a4f"/>
+    <!-- Back Right Foot -->
+    <path d="M 400 480 L 380 510 M 400 480 L 400 520 M 400 480 L 420 510" stroke="#2d6a4f" stroke-width="12" stroke-linecap="round"/>
+
+    <!-- Front Left Leg (Background) -->
+    <path d="M 220 330 C 200 380, 180 420, 190 440" stroke="#1b4332" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <!-- Front Left Fingers -->
+    <path d="M 190 440 L 170 460 M 190 440 L 180 470 M 190 440 L 195 465" stroke="#1b4332" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Body -->
+    <ellipse cx="250" cy="300" rx="130" ry="140" fill="url(#bodyGrad)"/>
+
+    <!-- Head Base & Upper Lip -->
+    <path d="M 180 200 C 150 220, 250 180, 380 200 C 400 205, 420 215, 410 225 C 350 230, 250 235, 180 230 Z" fill="url(#bodyGrad)"/>
+
+    <!-- Mouth Interior (Open Mouth Slit) -->
+    <path d="M 180 230 C 250 240, 350 235, 410 225 C 380 250, 320 260, 250 260 C 200 260, 180 255, 180 230 Z" fill="#641919" stroke="#1b0c0c" stroke-width="2"/>
+
+    <!-- Lower Jaw (Mandibular Prognathism / Underbite) -->
+    <!-- Note the extension to x=440, past the upper lip at x=410 -->
+    <path d="M 180 230 C 250 260, 380 265, 440 255 C 460 255, 475 275, 460 290 C 420 330, 320 340, 200 290 C 170 275, 170 250, 180 230 Z" fill="url(#underbiteGrad)"/>
+
+    <!-- Underbite Outer Highlight (For 3D Protrusion Effect) -->
+    <path d="M 450 260 C 460 265, 465 275, 455 285" fill="none" stroke="#b7e4c7" stroke-width="4" stroke-linecap="round" opacity="0.8"/>
+    <!-- Underbite Edges -->
+    <path d="M 180 230 C 250 260, 380 265, 440 255" fill="none" stroke="#52b788" stroke-width="3" stroke-linecap="round"/>
+    <path d="M 460 290 C 420 330, 320 340, 200 290" fill="none" stroke="#1b4332" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Chin Belly Patch -->
+    <ellipse cx="300" cy="340" rx="70" ry="40" fill="#95d5b2" opacity="0.4"/>
+  </g>
+
+  <!-- Eyes -->
+  <g>
+    <!-- Left Eye (Background) -->
+    <circle cx="190" cy="180" r="35" fill="#1b4332"/>
+    <circle cx="195" cy="175" r="30" fill="url(#eyeGrad)"/>
+    <!-- Diamond Pupil -->
+    <polygon points="195,165 200,175 195,185 190,175" fill="#1b4332"/>
+    <!-- Eye Highlight -->
+    <circle cx="190" cy="170" r="5" fill="white"/>
+
+    <!-- Right Eye (Foreground) -->
+    <circle cx="320" cy="160" r="45" fill="#1b4332"/>
+    <circle cx="320" cy="155" r="38" fill="url(#eyeGrad)"/>
+    <!-- Diamond Pupil -->
+    <polygon points="320,145 330,155 320,165 310,155" fill="#1b4332"/>
+    <!-- Eye Highlights -->
+    <circle cx="315" cy="145" r="6" fill="white"/>
+    <circle cx="325" cy="150" r="2" fill="white"/>
+    <!-- Eye Shimmer -->
+    <path d="M 310 140 Q 320 130 330 140 Q 320 145 310 140 Z" fill="#ffffff" opacity="0.4"/>
+  </g>
+
+  <!-- Front Right Leg (Foreground) -->
+  <g>
+    <path d="M 330 340 C 360 400, 390 440, 370 470" stroke="#2d6a4f" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <!-- Leg Shadow for Depth -->
+    <path d="M 330 340 C 360 400, 390 440, 370 470" stroke="#1b4332" stroke-width="22" stroke-linecap="round" fill="none" opacity="0.3" transform="translate(0, 5)"/>
+    <!-- Fingers -->
+    <path d="M 370 470 L 350 500 M 370 470 L 365 510 M 370 470 L 385 500 M 370 470 L 395 485" stroke="#2d6a4f" stroke-width="10" stroke-linecap="round"/>
+    <!-- Suction Pads (Toe Tips) -->
+    <circle cx="350" cy="500" r="8" fill="#74c69d"/>
+    <circle cx="365" cy="510" r="8" fill="#74c69d"/>
+    <circle cx="385" cy="500" r="8" fill="#74c69d"/>
+    <circle cx="395" cy="485" r="8" fill="#74c69d"/>
+  </g>
+
+  <!-- Skin Spots & Textures -->
+  <g>
+    <!-- Back Spots -->
+    <circle cx="170" cy="280" r="15" fill="#1b4332" opacity="0.6"/>
+    <circle cx="190" cy="360" r="22" fill="#1b4332" opacity="0.6"/>
+    <circle cx="140" cy="390" r="10" fill="#1b4332" opacity="0.6"/>
+    <circle cx="260" cy="390" r="18" fill="#1b4332" opacity="0.6"/>
+    <circle cx="360" cy="300" r="25" fill="#1b4332" opacity="0.6"/>
+    <circle cx="420" cy="280" r="14" fill="#1b4332" opacity="0.6"/>
+    <circle cx="390" cy="240" r="8" fill="#1b4332" opacity="0.6"/>
+    <circle cx="210" cy="240" r="10" fill="#1b4332" opacity="0.6"/>
+    
+    <!-- Head Spots -->
+    <circle cx="250" cy="190" r="12" fill="#1b4332" opacity="0.6"/>
+    <circle cx="300" cy="180" r="8" fill="#1b4332" opacity="0.6"/>
+    <circle cx="370" cy="190" r="6" fill="#1b4332" opacity="0.6"/>
+
+    <!-- Jaw Spots (Smaller to preserve underbite visibility) -->
+    <circle cx="400" cy="270" r="4" fill="#1b4332" opacity="0.5"/>
+    <circle cx="420" cy="280" r="5" fill="#1b4332" opacity="0.5"/>
+    <circle cx="360" cy="300" r="6" fill="#1b4332" opacity="0.5"/>
+    <circle cx="280" cy="295" r="7" fill="#1b4332" opacity="0.5"/>
+
+    <!-- Chin Cleft Detail (Emphasizes mandibular structure) -->
+    <path d="M 290 300 Q 300 315 310 300" fill="none" stroke="#1b4332" stroke-width="4" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <!-- Environmental Details (Water Droplets on Lily Pad) -->
+  <g>
+    <path d="M 120 440 Q 120 448 116 452 Q 112 448 112 440 Q 116 432 120 440 Z" fill="#a8dadc" opacity="0.7"/>
+    <circle cx="116" cy="440" r="2" fill="white" opacity="0.9"/>
+
+    <path d="M 380 430 Q 380 438 376 442 Q 372 438 372 430 Q 376 422 380 430 Z" fill="#a8dadc" opacity="0.7"/>
+    <circle cx="376" cy="430" r="2" fill="white" opacity="0.9"/>
+  </g>
+</svg>

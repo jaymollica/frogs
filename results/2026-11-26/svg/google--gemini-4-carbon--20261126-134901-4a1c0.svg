@@ -1,0 +1,326 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600" width="100%" height="100%">
+  <defs>
+    <!-- Moody Old Master Background -->
+    <radialGradient id="bgGrad" cx="45%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#3a2e21"/>
+      <stop offset="55%" stop-color="#1e1710"/>
+      <stop offset="100%" stop-color="#0b0805"/>
+    </radialGradient>
+
+    <!-- Frog Skin Gradients -->
+    <linearGradient id="skinMain" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#769448"/>
+      <stop offset="50%" stop-color="#557030"/>
+      <stop offset="100%" stop-color="#33451b"/>
+    </linearGradient>
+
+    <linearGradient id="jawGrad" x1="0%" y1="15%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#8da858"/>
+      <stop offset="35%" stop-color="#6c873e"/>
+      <stop offset="75%" stop-color="#475c26"/>
+      <stop offset="100%" stop-color="#2b3816"/>
+    </linearGradient>
+
+    <radialGradient id="chinHighlight" cx="25%" cy="65%" r="55%">
+      <stop offset="0%" stop-color="#b8c977" stop-opacity="0.75"/>
+      <stop offset="60%" stop-color="#7c9647" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#475c26" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="throatPale" x1="10%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#c4cf86"/>
+      <stop offset="55%" stop-color="#8fa354"/>
+      <stop offset="100%" stop-color="#455726"/>
+    </linearGradient>
+
+    <!-- Fleshy Habsburg Lower Lip -->
+    <linearGradient id="lipGrad" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#d48c84"/>
+      <stop offset="45%" stop-color="#ad635c"/>
+      <stop offset="100%" stop-color="#6e3934"/>
+    </linearGradient>
+
+    <!-- Golden Eye Iris -->
+    <radialGradient id="irisGrad" cx="45%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#f5d061"/>
+      <stop offset="65%" stop-color="#c99026"/>
+      <stop offset="100%" stop-color="#75490b"/>
+    </radialGradient>
+
+    <!-- Royal Velvet Doublet -->
+    <linearGradient id="velvetGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#241c24"/>
+      <stop offset="50%" stop-color="#130f14"/>
+      <stop offset="100%" stop-color="#070508"/>
+    </linearGradient>
+
+    <!-- Ruff Gradients -->
+    <linearGradient id="ruffLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e6"/>
+      <stop offset="65%" stop-color="#ded5c1"/>
+      <stop offset="100%" stop-color="#aba08a"/>
+    </linearGradient>
+
+    <linearGradient id="ruffShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9e947f"/>
+      <stop offset="100%" stop-color="#595143"/>
+    </linearGradient>
+
+    <!-- Gold Trim -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fce38a"/>
+      <stop offset="50%" stop-color="#c79528"/>
+      <stop offset="100%" stop-color="#6e4d0b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="500" height="600" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Painterly Halo Behind Head -->
+  <ellipse cx="245" cy="275" rx="175" ry="195" fill="#4f3e29" opacity="0.22"/>
+
+  <!-- ================= ROYAL ATTIRE ================= -->
+  <!-- Velvet Doublet / Torso -->
+  <path d="M 135 600 C 140 500, 175 435, 225 415 L 365 410 C 425 435, 455 505, 465 600 Z" fill="url(#velvetGrad)"/>
+
+  <!-- Puffed Shoulder Sleeve (Viewer's Right) -->
+  <path d="M 335 435 C 395 430, 445 475, 450 560 C 415 570, 355 555, 330 495 Z" fill="#1b141c" stroke="#2e232e" stroke-width="1.5"/>
+  <!-- Gold Slashes on Sleeve -->
+  <path d="M 365 460 Q 395 495 390 545" fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.75"/>
+  <path d="M 395 465 Q 425 500 422 550" fill="none" stroke="url(#goldGrad)" stroke-width="3" opacity="0.75"/>
+  <path d="M 422 480 Q 442 510 442 548" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" opacity="0.65"/>
+
+  <!-- Doublet Center Seam & Gold Buttons -->
+  <path d="M 225 435 Q 208 515 202 600" fill="none" stroke="#30272e" stroke-width="3"/>
+  <circle cx="215" cy="485" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="210" cy="520" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="206" cy="555" r="4.5" fill="url(#goldGrad)"/>
+  <circle cx="203" cy="590" r="4.5" fill="url(#goldGrad)"/>
+
+  <!-- Order of the Golden Fly/Fleece Chain -->
+  <path d="M 185 432 Q 215 535 345 435" fill="none" stroke="url(#goldGrad)" stroke-width="7" stroke-dasharray="10 4"/>
+  <path d="M 185 432 Q 215 535 345 435" fill="none" stroke="#fff3b0" stroke-width="1.5" stroke-dasharray="6 8" opacity="0.7"/>
+  <!-- Pendant Ring & Golden Fly-Fleece -->
+  <circle cx="242" cy="492" r="7" fill="none" stroke="url(#goldGrad)" stroke-width="3"/>
+  <g transform="translate(242, 512)">
+    <ellipse cx="-7" cy="-2" rx="9" ry="4.5" transform="rotate(-35 -7 -2)" fill="url(#goldGrad)"/>
+    <ellipse cx="7" cy="-2" rx="9" ry="4.5" transform="rotate(35 7 -2)" fill="url(#goldGrad)"/>
+    <ellipse cx="0" cy="3" rx="6" ry="9" fill="url(#goldGrad)"/>
+    <circle cx="0" cy="-7" r="4" fill="#fce38a"/>
+  </g>
+
+  <!-- Back Layer of Spanish Ruff Collar -->
+  <path d="M 165 375 C 145 355, 175 335, 215 340 L 385 335 C 425 345, 435 385, 400 405 Z" fill="#474034"/>
+
+  <!-- Ruff Pleats (Under-shadow layer) -->
+  <g fill="url(#ruffShadow)" stroke="#3d372c" stroke-width="1.2">
+    <ellipse cx="172" cy="392" rx="24" ry="13" transform="rotate(-15 172 392)"/>
+    <ellipse cx="195" cy="408" rx="25" ry="15" transform="rotate(-10 195 408)"/>
+    <ellipse cx="228" cy="420" rx="24" ry="17" transform="rotate(-5 228 420)"/>
+    <ellipse cx="266" cy="426" rx="24" ry="18"/>
+    <ellipse cx="305" cy="425" rx="25" ry="18" transform="rotate(6 305 425)"/>
+    <ellipse cx="344" cy="418" rx="26" ry="16" transform="rotate(14 344 418)"/>
+    <ellipse cx="378" cy="404" rx="26" ry="14" transform="rotate(22 378 404)"/>
+    <ellipse cx="400" cy="384" rx="24" ry="12" transform="rotate(30 400 384)"/>
+  </g>
+
+  <!-- ================= FROG HEAD & HABSBURG JAW ================= -->
+
+  <!-- Far Eye Bulge (Viewer's Left / Frog's Right Eye) -->
+  <g>
+    <circle cx="216" cy="196" r="33" fill="#465e26"/>
+    <ellipse cx="211" cy="198" rx="24" ry="25" fill="url(#irisGrad)"/>
+    <!-- Horizontal Frog Pupil -->
+    <ellipse cx="208" cy="199" rx="15" ry="5.5" transform="rotate(-4 208 199)" fill="#120d06"/>
+    <circle cx="202" cy="192" r="4.5" fill="#fff9e6" opacity="0.85"/>
+    <!-- Heavy Aristocratic Upper Eyelid -->
+    <path d="M 183 196 C 184 166, 236 162, 248 188 C 232 184, 198 188, 183 196 Z" fill="#587532"/>
+    <path d="M 184 196 Q 214 186 247 189" fill="none" stroke="#31421a" stroke-width="2.5"/>
+    <!-- Lower Baggy Lid -->
+    <path d="M 186 207 Q 212 222 242 210 Q 214 232 186 207 Z" fill="#465e26"/>
+  </g>
+
+  <!-- Neck & Back of Head Base -->
+  <path d="M 210 212
+           C 182 218, 154 232, 146 254
+           C 142 264, 148 272, 162 275
+           L 285 302
+           L 365 368
+           C 372 325, 382 268, 362 230
+           C 345 198, 265 195, 210 212 Z"
+        fill="url(#skinMain)"/>
+
+  <!-- Upper Snout Shading & Nostril (Recessed behind the massive lower jaw!) -->
+  <path d="M 146 254 C 143 265, 152 273, 175 277 C 215 284, 255 292, 295 302 L 295 285 C 245 275, 185 262, 146 254 Z" fill="#3b4f1f" opacity="0.65"/>
+  <!-- Frog Nostril -->
+  <ellipse cx="164" cy="249" rx="5.5" ry="3" transform="rotate(-18 164 249)" fill="#1f2b0f"/>
+  <path d="M 157 247 Q 164 242 172 247" fill="none" stroke="#8da858" stroke-width="1.5" opacity="0.7"/>
+
+  <!-- Dark Inner Mouth Crevice (Showing Severe Underbite) -->
+  <path d="M 144 266 Q 210 278 292 299 Q 215 292 132 276 Z" fill="#261110"/>
+
+  <!-- THE COLOSSAL HABSBURG MANDIBLE & CHIN -->
+  <!-- Bony, elongated, jutting far past the upper snout (x=146 vs x=82!) and dropping deep -->
+  <path d="M 88 265
+           C 78 272, 79 294, 85 322
+           C 91 352, 98 378, 122 390
+           C 152 404, 205 398, 258 386
+           C 305 376, 345 376, 366 365
+           L 345 308
+           C 295 305, 215 292, 145 275
+           Z"
+        fill="url(#jawGrad)"/>
+
+  <!-- Pale Frog Throat / Under-jaw Illumination -->
+  <path d="M 86 286
+           C 84 322, 95 368, 122 386
+           C 154 402, 222 392, 295 375
+           C 235 372, 165 352, 126 312
+           C 108 294, 96 285, 86 286 Z"
+        fill="url(#throatPale)" opacity="0.65"/>
+
+  <path d="M 84 275
+           C 80 315, 94 374, 125 389
+           C 162 402, 235 390, 315 372
+           L 285 302 Z"
+        fill="url(#chinHighlight)"/>
+
+  <!-- Distinct Bony Chin Prominence & Royal Chin Cleft / Dimple -->
+  <path d="M 94 345 C 96 368, 108 382, 128 384" fill="none" stroke="#d4de9b" stroke-width="2.5" opacity="0.55" stroke-linecap="round"/>
+  <path d="M 105 381 C 110 368, 118 364, 124 366" fill="none" stroke="#2d3b17" stroke-width="2.2" opacity="0.55" stroke-linecap="round"/>
+
+  <!-- Heavy Fleshy Jowl Fold -->
+  <path d="M 188 352 C 228 368, 278 364, 312 338" fill="none" stroke="#2d3b17" stroke-width="2.5" opacity="0.55" stroke-linecap="round"/>
+  <path d="M 245 375 C 278 378, 315 368, 336 348" fill="none" stroke="#2d3b17" stroke-width="2" opacity="0.45" stroke-linecap="round"/>
+
+  <!-- PROTRUDING, DROOPING HABSBURG LOWER LIP -->
+  <!-- Juts way out to x=80, curling lazily forward over the mandible -->
+  <path d="M 148 267
+           C 122 259, 92 254, 82 264
+           C 75 271, 83 284, 104 287
+           C 142 293, 222 298, 294 303
+           C 298 303, 300 299, 293 297
+           C 235 287, 178 276, 148 267 Z"
+        fill="url(#lipGrad)"/>
+
+  <!-- Wet Specular Highlight on Everted Lower Lip -->
+  <path d="M 87 265 C 98 260, 124 265, 156 273" fill="none" stroke="#f2bdb8" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 96 272 C 112 271, 132 275, 146 278" fill="none" stroke="#fae1de" stroke-width="1.3" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Upper Snout Overlapping Back Half of Mouth (Anatomical lock for the underbite) -->
+  <path d="M 147 266
+           C 162 272, 228 286, 295 301
+           C 304 303, 312 307, 316 312"
+        fill="none" stroke="#2b3b16" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Aristocratic Smirk / Downturned Corner of Frog Mouth -->
+  <path d="M 288 292 C 304 298, 314 308, 316 320" fill="none" stroke="#31421a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 316 306 C 324 312, 326 324, 320 332" fill="none" stroke="#4f692c" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- Under-lip Shadow Shelf (Accentuates the pouting overhang) -->
+  <path d="M 83 281 C 98 291, 138 295, 205 299" fill="none" stroke="#2c3b17" stroke-width="3.5" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Frog Tympanum (Ear Drum behind eye/mouth) -->
+  <ellipse cx="338" cy="266" rx="16" ry="20" transform="rotate(10 338 266)" fill="#3d5221" stroke="#2b3b16" stroke-width="2"/>
+  <ellipse cx="337" cy="266" rx="11" ry="14" transform="rotate(10 337 266)" fill="#4d632c" opacity="0.6"/>
+
+  <!-- Supratympanic Ridge (Classic Frog Brow-to-Shoulder Fold) -->
+  <path d="M 314 216 C 338 228, 356 248, 364 282" fill="none" stroke="#2b3b16" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 315 214 C 339 226, 357 246, 365 280" fill="none" stroke="#8da858" stroke-width="1.5" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Near Eye Bulge (Viewer's Right / Frog's Left Eye) -->
+  <g>
+    <!-- Eye Socket Base -->
+    <circle cx="286" cy="200" r="39" fill="url(#skinMain)"/>
+    <!-- Golden Iris -->
+    <ellipse cx="277" cy="202" rx="28" ry="29" fill="url(#irisGrad)"/>
+    <ellipse cx="277" cy="202" rx="28" ry="29" fill="none" stroke="#2b1e08" stroke-width="2"/>
+    <!-- Horizontal Frog Slit Pupil -->
+    <path d="M 256 203 C 264 196, 286 196, 296 202 C 286 209, 264 209, 256 203 Z" fill="#0f0a04"/>
+    <!-- Eye Catchlights -->
+    <circle cx="268" cy="193" r="5.5" fill="#fffbe8" opacity="0.9"/>
+    <circle cx="282" cy="197" r="2.2" fill="#fffbe8" opacity="0.7"/>
+
+    <!-- Heavy, Bored Habsburg Upper Eyelid -->
+    <path d="M 248 201
+             C 248 164, 314 158, 324 195
+             C 302 189, 272 192, 248 201 Z"
+          fill="url(#skinMain)"/>
+    <!-- Eyelid Fold Crease -->
+    <path d="M 251 190 C 274 179, 302 179, 321 189" fill="none" stroke="#31421a" stroke-width="2" opacity="0.75"/>
+    <path d="M 248 201 C 272 192, 302 189, 324 195" fill="none" stroke="#233012" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Heavy Lower Eyelid Bag -->
+    <path d="M 250 212 C 272 227, 302 225, 319 210 C 305 236, 266 238, 250 212 Z" fill="#475e27"/>
+    <path d="M 252 212 C 273 225, 300 223, 317 210" fill="none" stroke="#2b3b16" stroke-width="2"/>
+  </g>
+
+  <!-- Subtle Frog Skin Warts / Texture Spots -->
+  <g fill="#36471c" opacity="0.45">
+    <circle cx="328" cy="232" r="4"/>
+    <circle cx="342" cy="240" r="2.5"/>
+    <circle cx="352" cy="304" r="4.5"/>
+    <circle cx="340" cy="322" r="3"/>
+    <circle cx="356" cy="335" r="3.5"/>
+    <circle cx="242" cy="242" r="3.5"/>
+    <circle cx="222" cy="248" r="2.5"/>
+    <circle cx="255" cy="252" r="2"/>
+    <circle cx="152" cy="328" r="3"/>
+    <circle cx="172" cy="342" r="2.2"/>
+  </g>
+  <g fill="#9ab562" opacity="0.35">
+    <circle cx="327" cy="230" r="2"/>
+    <circle cx="351" cy="302" r="2"/>
+    <circle cx="241" cy="241" r="1.8"/>
+    <circle cx="122" cy="305" r="2.2"/>
+    <circle cx="105" cy="325" r="1.8"/>
+  </g>
+
+  <!-- ================= FOREGROUND RUFF PLEATS ================= -->
+  <!-- Tucked cleanly under the back jaw while the massive Habsburg chin juts out OVER the left side! -->
+  <g>
+    <!-- Individual Figure-8 Starched Linen Folds -->
+    <path d="M 162 392 C 146 386, 146 402, 168 404 C 188 406, 198 394, 182 389 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+    <path d="M 184 402 C 166 400, 168 418, 192 418 C 212 418, 220 402, 202 397 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+    <path d="M 212 407 C 196 410, 200 430, 224 428 C 244 426, 246 406, 228 402 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+    <path d="M 248 409 C 234 415, 240 436, 264 434 C 284 432, 282 410, 265 405 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+    <path d="M 286 407 C 274 415, 282 436, 306 433 C 324 430, 320 408, 302 403 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+    <path d="M 322 401 C 314 410, 324 430, 346 425 C 364 420, 356 398, 338 395 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+    <path d="M 355 391 C 350 402, 364 418, 384 410 C 398 404, 388 384, 370 384 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+    <path d="M 378 376 C 378 386, 394 398, 410 388 C 422 380, 408 364, 390 367 Z" fill="url(#ruffLight)" stroke="#786f5d" stroke-width="1.3"/>
+
+    <!-- Dark Hollows Inside Ruff Loops for 3D Crispness -->
+    <ellipse cx="165" cy="396" rx="8" ry="3.5" transform="rotate(8 165 396)" fill="#524b3d"/>
+    <ellipse cx="190" cy="409" rx="9" ry="4.5" transform="rotate(4 190 409)" fill="#524b3d"/>
+    <ellipse cx="221" cy="417" rx="9" ry="5.5" fill="#524b3d"/>
+    <ellipse cx="259" cy="421" rx="9" ry="6" fill="#524b3d"/>
+    <ellipse cx="298" cy="419" rx="9" ry="6" transform="rotate(-6 298 419)" fill="#524b3d"/>
+    <ellipse cx="337" cy="412" rx="9" ry="5.5" transform="rotate(-14 337 412)" fill="#524b3d"/>
+    <ellipse cx="371" cy="399" rx="8.5" ry="4.5" transform="rotate(-22 371 399)" fill="#524b3d"/>
+    <ellipse cx="396" cy="381" rx="7.5" ry="3.5" transform="rotate(-28 396 381)" fill="#524b3d"/>
+  </g>
+
+  <!-- Cast Shadow of the Massive Chin Over the Left Edge of the Ruff -->
+  <path d="M 152 396 C 175 404, 218 402, 265 390 C 228 388, 185 392, 152 396 Z" fill="#1b1710" opacity="0.55"/>
+
+  <!-- Re-asserting the Tip of the Habsburg Chin Overlapping Front-Left Space -->
+  <path d="M 92 348 C 98 375, 110 388, 134 393 C 162 399, 202 396, 245 388" fill="none" stroke="#273614" stroke-width="2.5"/>
+
+  <!-- Tiny Aristocratic Gold Crown Tilted on Back of Head -->
+  <g transform="translate(318, 162) rotate(16)">
+    <path d="M -28 18 L -34 -4 L -16 8 L 0 -10 L 16 8 L 34 -4 L 28 18 Z" fill="url(#goldGrad)" stroke="#5c3e06" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M -28 18 Q 0 24 28 18 L 26 25 Q 0 31 -26 25 Z" fill="url(#goldGrad)" stroke="#5c3e06" stroke-width="1.5"/>
+    <!-- Jewels -->
+    <circle cx="0" cy="22" r="3" fill="#9e1b24"/>
+    <circle cx="-15" cy="21" r="2.2" fill="#1d4e6e"/>
+    <circle cx="15" cy="21" r="2.2" fill="#1d4e6e"/>
+    <circle cx="0" cy="-11" r="2.8" fill="#fcf0b6"/>
+    <circle cx="-34" cy="-5" r="2.3" fill="#fcf0b6"/>
+    <circle cx="34" cy="-5" r="2.3" fill="#fcf0b6"/>
+  </g>
+
+  <!-- Subtle Museum Portrait Vignette -->
+  <rect width="500" height="600" fill="none" stroke="#080604" stroke-width="24" opacity="0.65"/>
+  <rect x="14" y="14" width="472" height="572" fill="none" stroke="#6e5429" stroke-width="1.5" opacity="0.35"/>
+</svg>

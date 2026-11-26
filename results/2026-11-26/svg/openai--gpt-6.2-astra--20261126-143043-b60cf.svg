@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-labelledby="title desc">
+  <title id="title">Frog with an underbite</title>
+  <desc id="desc">A green frog in right-facing profile, with a pale lower jaw that projects beyond its rounded upper snout.</desc>
+  <defs>
+    <linearGradient id="skin" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a8d776"/>
+      <stop offset="1" stop-color="#579c65"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="360" rx="24" fill="#f4f3df"/>
+  <path d="M40 295c42-29 176-43 294-19l-66 12 76 3c-69 37-244 46-304 4Z" fill="#a8cbb0"/>
+  <g stroke="#304f41" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M80 264c-10-39 15-82 61-103 40-18 65-23 91-56 17-22 42-31 62-20 18 10 21 29 37 42 12 10 32 13 40 26 5 8 3 16-3 21l-57 42c-25 15-38 38-67 51-54 24-136 32-164-3Z" fill="url(#skin)"/>
+    <path d="M244 162c30 15 75 24 124 12 17-4 29-10 40-11 9-1 14 5 11 12-6 16-31 29-63 38-33 9-55 10-80 27-18 12-33 22-52 25 17-26 28-66 20-103Z" fill="#d9df96"/>
+    <path d="M244 159c29 21 82 28 124 15" fill="none"/>
+    <path d="M245 197c6 21 0 42-3 57l31 20c9-1 23-2 25 2 2 5-10 7-18 7l-20-2c-14-7-35-15-39-23-3-7 4-31 4-45" fill="#83ba73"/>
+    <path d="M146 199c-29-6-57 14-60 40-3 21 11 33 38 33l45-4-32 19-34 1c-7 0-10 6-4 8l44 1c15-2 44-15 59-28 9-8 7-18-4-21l-46-2c14-12 14-34-6-47Z" fill="url(#skin)"/>
+    <path d="M260 100c8-16 29-18 40-3 6 8 6 18 2 25-16 7-34 4-46-4 0-7 1-12 4-18Z" fill="#edcf76"/>
+    <path d="M265 110q15-10 32 1-17 8-32-1Z" fill="#263c34" stroke="none"/>
+    <path d="M347 147l5 1" fill="none"/>
+  </g>
+  <g fill="#50875e">
+    <ellipse cx="153" cy="178" rx="9" ry="5" transform="rotate(-22 153 178)"/>
+    <ellipse cx="175" cy="167" rx="6" ry="4"/>
+    <circle cx="190" cy="156" r="4"/>
+    <ellipse cx="117" cy="221" rx="7" ry="4" transform="rotate(-35 117 221)"/>
+    <circle cx="129" cy="213" r="3"/>
+  </g>
+  <circle cx="237" cy="143" r="12" fill="#80ad70" stroke="#619064" stroke-width="3"/>
+  <circle cx="277" cy="104" r="3" fill="#fff9dd"/>
+</svg>
