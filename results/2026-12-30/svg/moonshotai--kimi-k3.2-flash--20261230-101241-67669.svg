@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700" width="900" height="700">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#fffdf7"/>
+      <stop offset="1" stop-color="#e8e1d1"/>
+    </radialGradient>
+    <linearGradient id="bodySkin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#86b957"/>
+      <stop offset="0.55" stop-color="#5d943b"/>
+      <stop offset="1" stop-color="#3e6f30"/>
+    </linearGradient>
+    <linearGradient id="headSkin" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#98c567"/>
+      <stop offset="0.5" stop-color="#72a647"/>
+      <stop offset="1" stop-color="#538536"/>
+    </linearGradient>
+    <linearGradient id="jawSkin" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#88b458"/>
+      <stop offset="0.52" stop-color="#a4c56d"/>
+      <stop offset="1" stop-color="#c1cd85"/>
+    </linearGradient>
+    <linearGradient id="limbSkin" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6fa344"/>
+      <stop offset="1" stop-color="#3f7131"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="38%" cy="32%" r="70%">
+      <stop offset="0" stop-color="#fff59b"/>
+      <stop offset="0.55" stop-color="#e6b936"/>
+      <stop offset="1" stop-color="#9d691c"/>
+    </radialGradient>
+    <filter id="softShadow" x="-30%" y="-50%" width="160%" height="200%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+  </defs>
+
+  <rect width="900" height="700" fill="url(#bg)"/>
+  <circle cx="752" cy="119" r="70" fill="#dfe8c9" opacity="0.35"/>
+  <circle cx="139" cy="147" r="43" fill="#e5d9bd" opacity="0.35"/>
+  <ellipse cx="454" cy="598" rx="334" ry="39" fill="#625c48" opacity="0.2" filter="url(#softShadow)"/>
+  <ellipse cx="467" cy="587" rx="281" ry="22" fill="#57553f" opacity="0.16"/>
+
+  <!-- Far hind leg -->
+  <path d="M275 420 C211 432 161 478 157 527 C153 565 192 584 257 579 L367 568 C391 565 398 551 380 544 C345 532 310 527 280 512 C257 500 260 460 275 420Z" fill="#477b35" stroke="#2d572b" stroke-width="3"/>
+  <path d="M174 553 C213 565 287 554 347 553" fill="none" stroke="#79a952" stroke-width="7" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Far foreleg -->
+  <path d="M552 404 C584 432 600 480 596 526 C594 546 610 553 632 557 C652 561 655 575 638 579 C620 583 603 576 588 575 C575 585 554 587 548 578 C543 570 556 561 566 554 C549 526 532 479 528 438Z" fill="#477d35" stroke="#2e582c" stroke-width="3"/>
+  <path d="M605 563 C624 565 641 566 653 571 M590 568 C608 575 619 582 625 588" fill="none" stroke="#477d35" stroke-width="11" stroke-linecap="round"/>
+
+  <!-- Main body -->
+  <path d="M265 273 C326 218 424 211 505 244 C583 276 632 348 629 432 C626 511 570 559 481 565 C378 573 273 542 229 478 C187 417 197 326 265 273Z" fill="url(#bodySkin)" stroke="#2e592c" stroke-width="4"/>
+  <path d="M251 295 C318 248 415 244 495 272 C550 291 588 331 605 379" fill="none" stroke="#b5d57d" stroke-width="11" stroke-linecap="round" opacity="0.28"/>
+  <path d="M276 467 C328 518 424 546 513 532 C554 526 583 509 602 482 C583 537 535 559 477 563 C390 568 307 546 263 505Z" fill="#b6c97b" opacity="0.45"/>
+
+  <!-- Dorsal markings -->
+  <g fill="#386b2e" opacity="0.5">
+    <ellipse cx="292" cy="306" rx="19" ry="10" transform="rotate(-24 292 306)"/>
+    <ellipse cx="332" cy="281" rx="13" ry="8" transform="rotate(-18 332 281)"/>
+    <ellipse cx="272" cy="348" rx="15" ry="11"/>
+    <ellipse cx="314" cy="356" rx="23" ry="12" transform="rotate(18 314 356)"/>
+    <ellipse cx="245" cy="390" rx="11" ry="17" transform="rotate(-20 245 390)"/>
+    <ellipse cx="354" cy="325" rx="10" ry="7"/>
+    <ellipse cx="293" cy="403" rx="14" ry="9" transform="rotate(32 293 403)"/>
+  </g>
+  <g fill="#c4dc8a" opacity="0.34">
+    <circle cx="311" cy="323" r="5"/>
+    <circle cx="340" cy="306" r="4"/>
+    <circle cx="266" cy="371" r="4"/>
+    <circle cx="336" cy="385" r="6"/>
+    <circle cx="286" cy="437" r="5"/>
+  </g>
+
+  <!-- Near hind leg, folded -->
+  <path d="M322 399 C248 376 169 400 145 457 C122 514 149 557 209 567 C260 576 322 552 367 522 C403 498 416 457 393 430 C378 412 352 405 322 399Z" fill="url(#limbSkin)" stroke="#2d582b" stroke-width="4"/>
+  <path d="M171 449 C195 417 249 405 301 413" fill="none" stroke="#a7ca70" stroke-width="10" stroke-linecap="round" opacity="0.38"/>
+  <path d="M184 538 C229 548 283 528 326 499" fill="none" stroke="#345f2c" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  <path d="M174 534 C147 551 137 572 155 584 C177 599 231 588 280 581 L372 576 C394 575 401 562 383 555 C349 544 307 545 271 541 C234 536 202 527 174 534Z" fill="#548b3b" stroke="#2d582b" stroke-width="4"/>
+  <path d="M160 574 C189 580 224 568 257 564" fill="none" stroke="#9bc269" stroke-width="5" stroke-linecap="round" opacity="0.45"/>
+  <path d="M347 560 C378 559 405 563 421 571 M341 568 C368 574 388 582 397 590 M326 573 C346 584 358 593 362 601" fill="none" stroke="#4e8639" stroke-width="13" stroke-linecap="round"/>
+  <path d="M347 560 C378 559 405 563 421 571 M341 568 C368 574 388 582 397 590 M326 573 C346 584 358 593 362 601" fill="none" stroke="#2d582b" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
+
+  <!-- Far eye bulge -->
+  <ellipse cx="506" cy="218" rx="45" ry="40" fill="#7ead4f" stroke="#315c2d" stroke-width="3"/>
+  <ellipse cx="508" cy="218" rx="31" ry="28" fill="#c99c32"/>
+  <ellipse cx="512" cy="218" rx="19" ry="8" fill="#1d2921"/>
+
+  <!-- Prognathic mandible: the chin extends well beyond the upper snout -->
+  <path d="M367 363 C465 388 607 389 713 356 C748 345 779 349 802 367 C832 389 829 424 801 449 C758 487 667 514 560 511 C464 509 395 482 369 440 C351 411 348 383 367 363Z" fill="url(#jawSkin)" stroke="#2d572b" stroke-width="4"/>
+  <path d="M399 451 C452 487 542 496 632 486 C697 478 750 461 782 439" fill="none" stroke="#e0e6ae" stroke-width="9" stroke-linecap="round" opacity="0.42"/>
+  <path d="M793 377 C814 395 810 421 789 439" fill="none" stroke="#d8e4a1" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Mouth interior -->
+  <path d="M371 366 C470 392 608 390 714 356 C750 345 779 352 801 370 C742 409 641 439 526 437 C451 436 399 413 371 366Z" fill="#3b292b"/>
+  <path d="M398 382 C487 404 611 400 724 369 C749 363 770 366 783 373 C718 405 625 427 528 426 C465 425 423 409 398 382Z" fill="#5a3539" opacity="0.7"/>
+  <path d="M456 412 C520 422 602 418 672 397 C646 423 550 440 482 428Z" fill="#bd6f6d" opacity="0.78"/>
+
+  <!-- Upper head and maxilla -->
+  <path d="M331 286 C367 230 448 199 540 204 C625 209 691 241 716 288 C726 306 729 320 726 334 C724 345 720 351 713 356 C631 385 509 395 416 380 C374 373 347 358 332 335 C320 316 320 302 331 286Z" fill="url(#headSkin)" stroke="#2d572b" stroke-width="4"/>
+  <path d="M351 283 C397 234 471 217 547 221 C615 224 668 247 697 282" fill="none" stroke="#c3df8c" stroke-width="10" stroke-linecap="round" opacity="0.32"/>
+  <path d="M352 350 C438 383 603 382 710 351" fill="none" stroke="#a6c96f" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
+  <path d="M375 369 C473 394 609 389 714 356 C747 347 775 353 797 369" fill="none" stroke="#263f27" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Maxillary teeth and lip detail -->
+  <g fill="#e8e3bd" opacity="0.85">
+    <path d="M656 367 L661 375 L666 366Z"/>
+    <path d="M672 364 L677 372 L682 363Z"/>
+    <path d="M688 360 L693 368 L698 358Z"/>
+  </g>
+
+  <!-- Head markings and tympanum -->
+  <g fill="#4d8035" opacity="0.5">
+    <ellipse cx="398" cy="282" rx="18" ry="10" transform="rotate(-22 398 282)"/>
+    <ellipse cx="431" cy="260" rx="12" ry="8"/>
+    <ellipse cx="372" cy="314" rx="11" ry="8"/>
+    <ellipse cx="644" cy="280" rx="12" ry="7" transform="rotate(24 644 280)"/>
+    <circle cx="664" cy="303" r="5"/>
+    <circle cx="651" cy="320" r="4"/>
+  </g>
+  <circle cx="472" cy="314" r="31" fill="#6d9e45" stroke="#3f7131" stroke-width="4"/>
+  <circle cx="472" cy="314" r="22" fill="none" stroke="#9ac468" stroke-width="3" opacity="0.6"/>
+  <path d="M459 300 C469 293 482 296 488 305" fill="none" stroke="#c1dc8b" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <ellipse cx="694" cy="299" rx="8" ry="5" transform="rotate(22 694 299)" fill="#263e28"/>
+  <ellipse cx="696" cy="297" rx="3" ry="1.5" fill="#b8d77f" opacity="0.6"/>
+
+  <!-- Chin texture -->
+  <g fill="#6f9b48" opacity="0.38">
+    <ellipse cx="541" cy="465" rx="16" ry="8"/>
+    <ellipse cx="586" cy="474" rx="10" ry="6"/>
+    <ellipse cx="632" cy="464" rx="14" ry="7" transform="rotate(-12 632 464)"/>
+    <ellipse cx="680" cy="453" rx="9" ry="6"/>
+    <circle cx="730" cy="437" r="6"/>
+    <circle cx="751" cy="420" r="4"/>
+    <ellipse cx="460" cy="454" rx="11" ry="6"/>
+  </g>
+
+  <!-- Main eye -->
+  <ellipse cx="584" cy="241" rx="56" ry="55" fill="#6da344" stroke="#2b542b" stroke-width="4"/>
+  <ellipse cx="587" cy="240" rx="44" ry="43" fill="#d6b43f" stroke="#49652b" stroke-width="3"/>
+  <ellipse cx="589" cy="240" rx="37" ry="36" fill="url(#iris)"/>
+  <g stroke="#8c651c" stroke-width="2" opacity="0.55">
+    <path d="M589 204 L589 220 M563 213 L575 225 M614 211 L604 225 M552 238 L571 239 M627 237 L608 239 M561 264 L575 252 M615 264 L604 253"/>
+  </g>
+  <ellipse cx="592" cy="241" rx="29" ry="11" fill="#17241d"/>
+  <ellipse cx="592" cy="243" rx="25" ry="6" fill="#0c1511"/>
+  <ellipse cx="574" cy="220" rx="12" ry="8" transform="rotate(-28 574 220)" fill="#fff" opacity="0.85"/>
+  <circle cx="608" cy="225" r="4" fill="#fff" opacity="0.65"/>
+  <path d="M541 221 C552 192 588 182 615 196" fill="none" stroke="#b9d97d" stroke-width="7" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Near foreleg -->
+  <path d="M433 394 C417 438 413 486 426 526 C432 545 444 555 462 558 C475 560 478 570 465 574 C452 577 440 573 432 572 C420 583 401 584 394 575 C389 568 401 561 414 558 C404 546 401 531 404 510 C408 468 408 429 418 400Z" fill="url(#limbSkin)" stroke="#2d572b" stroke-width="4"/>
+  <path d="M427 421 C420 460 421 500 432 529" fill="none" stroke="#b4d37b" stroke-width="7" stroke-linecap="round" opacity="0.4"/>
+  <path d="M423 560 C405 564 389 570 382 578 M434 564 C421 577 414 586 413 594 M446 564 C446 578 442 588 437 595 M459 562 C471 573 480 577 490 579" fill="none" stroke="#57903e" stroke-width="11" stroke-linecap="round"/>
+  <path d="M423 560 C405 564 389 570 382 578 M434 564 C421 577 414 586 413 594 M446 564 C446 578 442 588 437 595 M459 562 C471 573 480 577 490 579" fill="none" stroke="#2d572b" stroke-width="2" stroke-linecap="round" opacity="0.45"/>
+
+  <!-- Subtle emphasis on the jutting lower jaw silhouette -->
+  <path d="M716 490 C761 475 791 458 807 438" fill="none" stroke="#426f32" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+</svg>

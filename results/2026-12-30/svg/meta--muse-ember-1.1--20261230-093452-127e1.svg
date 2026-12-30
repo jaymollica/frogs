@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="A frog with a prominent Habsburg jaw">
+<title>Frog with a Habsburg jaw</title>
+<ellipse cx="405" cy="542" rx="288" ry="26" fill="#17300d" opacity="0.14"/>
+<path d="M185 252 C198 196 248 150 318 142 C392 134 472 162 544 212 C622 266 672 352 652 442 C637 508 562 540 458 540 C362 540 262 528 217 478 C184 441 176 343 185 252 Z" fill="#63b347" stroke="#2e5e1f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M240 400 C218 450 228 496 278 518 C330 540 410 535 442 502 C466 476 452 436 402 413 C344 387 264 378 240 400 Z" fill="#eef6c0"/>
+<path d="M555 485 C505 512 435 532 374 528 C345 526 333 512 350 500 C380 480 435 468 488 470 C522 471 548 477 555 485 Z" fill="#63b347" stroke="#2e5e1f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M355 503 C390 494 430 491 468 495 M360 518 C400 522 440 516 475 503" fill="none" stroke="#2e5e1f" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+<ellipse cx="552" cy="425" rx="118" ry="82" fill="#559e39" stroke="#2e5e1f" stroke-width="6" transform="rotate(-22 552 425)"/>
+<path d="M478 392 C525 365 590 380 615 425 C630 455 610 485 565 492" fill="none" stroke="#2e5e1f" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+<ellipse cx="505" cy="258" rx="24" ry="14" fill="#3e7e27" opacity="0.45" transform="rotate(-24 505 258)"/>
+<ellipse cx="585" cy="315" rx="18" ry="11" fill="#3e7e27" opacity="0.4" transform="rotate(20 585 315)"/>
+<ellipse cx="445" cy="215" rx="15" ry="9" fill="#3e7e27" opacity="0.35" transform="rotate(-18 445 215)"/>
+<circle cx="384" cy="252" r="21" fill="#559e39" stroke="#2e5e1f" stroke-width="4"/>
+<path d="M370 242 C380 235 394 240 398 252 C394 264 380 268 370 262" fill="none" stroke="#2e5e1f" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+<path d="M257 396 C242 438 238 472 248 506 C254 519 290 520 300 508 C304 482 310 442 322 410 C306 394 272 386 257 396 Z" fill="#63b347" stroke="#2e5e1f" stroke-width="6" stroke-linejoin="round"/>
+<ellipse cx="240" cy="513" rx="17" ry="10" fill="#63b347" stroke="#2e5e1f" stroke-width="5" transform="rotate(-18 240 513)"/>
+<ellipse cx="263" cy="520" rx="18" ry="10" fill="#63b347" stroke="#2e5e1f" stroke-width="5"/>
+<ellipse cx="288" cy="516" rx="17" ry="10" fill="#63b347" stroke="#2e5e1f" stroke-width="5" transform="rotate(10 288 516)"/>
+<path d="M230 179 C235 120 275 92 315 98 C355 104 378 125 375 143 C345 158 280 168 230 179 Z" fill="#63b347"/>
+<path d="M230 179 C235 120 275 92 315 98 C355 104 378 125 375 143" fill="none" stroke="#2e5e1f" stroke-width="6" stroke-linecap="round"/>
+<circle cx="300" cy="162" r="42" fill="#fffdf0" stroke="#2e5e1f" stroke-width="5"/>
+<circle cx="282" cy="166" r="27" fill="#e7b93c" stroke="#2e5e1f" stroke-width="3"/>
+<ellipse cx="274" cy="168" rx="17" ry="11" fill="#17210f" transform="rotate(-12 274 168)"/>
+<circle cx="265" cy="157" r="6" fill="#ffffff"/>
+<circle cx="286" cy="178" r="3" fill="#ffffff" opacity="0.9"/>
+<path d="M256 142 C282 120 326 121 350 144" fill="none" stroke="#2e5e1f" stroke-width="7" stroke-linecap="round"/>
+<path d="M406 294 C336 309 218 306 128 300 C104 298 92 312 94 340 C96 368 116 389 156 397 C232 411 332 406 396 387 C412 360 416 324 406 294 Z" fill="#6dbe4d" stroke="#2e5e1f" stroke-width="6" stroke-linejoin="round"/>
+<path d="M99 338 C101 364 119 384 152 393 C133 377 123 350 125 317 C111 313 100 321 99 338 Z" fill="#8ed07a" opacity="0.7"/>
+<path d="M120 329 C160 341 216 344 266 337" fill="none" stroke="#2e5e1f" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+<path d="M393 316 C383 340 383 364 394 384" fill="none" stroke="#2e5e1f" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+<ellipse cx="145" cy="362" rx="10" ry="6" fill="#3e7e27" opacity="0.35" transform="rotate(-18 145 362)"/>
+<ellipse cx="210" cy="252" rx="11" ry="6" fill="#2e5e1f" transform="rotate(-24 210 252)"/>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#d4f0d4"/>
+  
+  <!-- Body -->
+  <ellipse cx="200" cy="280" rx="80" ry="60" fill="#2d8a2d"/>
+  <ellipse cx="200" cy="280" rx="65" ry="45" fill="#3aa63a"/>
+  
+  <!-- Back legs -->
+  <ellipse cx="130" cy="300" rx="40" ry="20" fill="#2d8a2d" transform="rotate(-20, 130, 300)"/>
+  <ellipse cx="270" cy="300" rx="40" ry="20" fill="#2d8a2d" transform="rotate(20, 270, 300)"/>
+  
+  <!-- Feet -->
+  <ellipse cx="100" cy="315" rx="25" ry="10" fill="#1f6b1f" transform="rotate(-10, 100, 315)"/>
+  <ellipse cx="300" cy="315" rx="25" ry="10" fill="#1f6b1f" transform="rotate(10, 300, 315)"/>
+  
+  <!-- Front legs -->
+  <ellipse cx="145" cy="250" rx="15" ry="30" fill="#2d8a2d" transform="rotate(25, 145, 250)"/>
+  <ellipse cx="255" cy="250" rx="15" ry="30" fill="#2d8a2d" transform="rotate(-25, 255, 250)"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="200" rx="70" ry="55" fill="#3aa63a"/>
+  
+  <!-- Eye bumps -->
+  <ellipse cx="165" cy="165" rx="22" ry="22" fill="#3aa63a"/>
+  <ellipse cx="235" cy="165" rx="22" ry="22" fill="#3aa63a"/>
+  
+  <!-- Eyes - white -->
+  <ellipse cx="165" cy="163" rx="16" ry="16" fill="white"/>
+  <ellipse cx="235" cy="163" rx="16" ry="16" fill="white"/>
+  
+  <!-- Eyes - pupils -->
+  <ellipse cx="163" cy="161" rx="8" ry="10" fill="#1a1a1a"/>
+  <ellipse cx="233" cy="161" rx="8" ry="10" fill="#1a1a1a"/>
+  
+  <!-- Eye shine -->
+  <circle cx="160" cy="157" r="3" fill="white"/>
+  <circle cx="230" cy="157" r="3" fill="white"/>
+  
+  <!-- Nostrils -->
+  <circle cx="190" cy="195" r="3" fill="#1f6b1f"/>
+  <circle cx="210" cy="195" r="3" fill="#1f6b1f"/>
+  
+  <!-- Habsburg Jaw - dramatically protruding lower jaw -->
+  <!-- Main jaw shape protruding far forward -->
+  <path d="M 155 215 Q 150 260 200 285 Q 250 260 245 215 Z" fill="#2d8a2d" stroke="#1f6b1f" stroke-width="2"/>
+  
+  <!-- Extended lower lip/jawline - the prominent Habsburg underbite -->
+  <path d="M 145 218 Q 130 250 140 270 Q 160 310 200 320 Q 240 310 260 270 Q 270 250 255 218 Z" fill="#268a26" stroke="#1b5e1b" stroke-width="2"/>
+  
+  <!-- Lower jaw protruding forward -->
+  <path d="M 150 260 Q 170 315 200 330 Q 230 315 250 260 Z" fill="#278c27" stroke="#1b5e1b" stroke-width="1.5"/>
+  
+  <!-- Underbite detail - further extension of lower jaw -->
+  <path d="M 160 270 Q 180 325 200 340 Q 220 325 240 270 Z" fill="#298f29" stroke="#1b5e1b" stroke-width="1"/>
+  
+  <!-- Lip line showing the overbite/underbite relationship -->
+  <path d="M 155 215 Q 175 230 200 235 Q 225 230 245 215" fill="none" stroke="#1b5e1b" stroke-width="2.5"/>
+  
+  <!-- The characteristic Habsburg protruding lower lip -->
+  <path d="M 165 250 Q 175 290 200 305 Q 225 290 235 250" fill="#34a834" stroke="#1b5e1b" stroke-width="1.5"/>
+  
+  <!-- Additional jaw folds typical of Habsburg chin -->
+  <path d="M 155 235 Q 170 245 200 248 Q 230 245 245 235" fill="none" stroke="#1b5e1b" stroke-width="1.5"/>
+  
+  <!-- Mouth line - narrow upper lip with wide gap to lower -->
+  <path d="M 170 218 Q 185 225 200 226 Q 215 225 230 218" fill="none" stroke="#1a3a1a" stroke-width="2"/>
+  
+  <!-- Cheek/jaw transition lines -->
+  <path d="M 140 210 Q 135 230 140 250" fill="none" stroke="#1f6b1f" stroke-width="1.5"/>
+  <path d="M 260 210 Q 265 230 260 250" fill="none" stroke="#1f6b1f" stroke-width="1.5"/>
+  
+  <!-- Spots on head -->
+  <circle cx="175" cy="180" r="4" fill="#2d8a2d"/>
+  <circle cx="225" cy="180" r="4" fill="#2d8a2d"/>
+  <circle cx="185" cy="175" r="3" fill="#2d8a2d"/>
+  <circle cx="215" cy="175" r="3" fill="#2d8a2d"/>
+  
+  <!-- Darker spots on body -->
+  <circle cx="170" cy="275" r="5" fill="#1f6b1f"/>
+  <circle cx="210" cy="290" r="4" fill="#1f6b1f"/>
+  <circle cx="240" cy="272" r="5" fill="#1f6b1f"/>
+  
+  <!-- Belly highlight -->
+  <ellipse cx="200" cy="295" rx="40" ry="20" fill="#4cb84c" opacity="0.4"/>
+</svg>

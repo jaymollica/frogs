@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#c8e6c9" rx="20"/>
+  
+  <!-- Body -->
+  <ellipse cx="200" cy="270" rx="95" ry="70" fill="#4caf50" stroke="#2e7d32" stroke-width="2.5"/>
+  
+  <!-- Left leg -->
+  <ellipse cx="120" cy="310" rx="40" ry="18" fill="#4caf50" stroke="#2e7d32" stroke-width="2" transform="rotate(-15 120 310)"/>
+  
+  <!-- Right leg -->
+  <ellipse cx="280" cy="310" rx="40" ry="18" fill="#4caf50" stroke="#2e7d32" stroke-width="2" transform="rotate(15 280 310)"/>
+  
+  <!-- Left foot -->
+  <ellipse cx="85" cy="325" rx="30" ry="12" fill="#66bb6a" stroke="#2e7d32" stroke-width="2" transform="rotate(-10 85 325)"/>
+  
+  <!-- Right foot -->
+  <ellipse cx="315" cy="325" rx="30" ry="12" fill="#66bb6a" stroke="#2e7d32" stroke-width="2" transform="rotate(10 315 325)"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="195" rx="70" ry="55" fill="#4caf50" stroke="#2e7d32" stroke-width="2.5"/>
+  
+  <!-- Left eye bump -->
+  <ellipse cx="165" cy="175" rx="30" ry="28" fill="#66bb6a" stroke="#2e7d32" stroke-width="2"/>
+  
+  <!-- Right eye bump -->
+  <ellipse cx="235" cy="175" rx="30" ry="28" fill="#66bb6a" stroke="#2e7d32" stroke-width="2"/>
+  
+  <!-- Left eye white -->
+  <ellipse cx="165" cy="175" rx="18" ry="20" fill="white"/>
+  
+  <!-- Right eye white -->
+  <ellipse cx="235" cy="175" rx="18" ry="20" fill="white"/>
+  
+  <!-- Left pupil -->
+  <ellipse cx="165" cy="175" rx="10" ry="13" fill="#1b5e20"/>
+  
+  <!-- Right pupil -->
+  <ellipse cx="235" cy="175" rx="10" ry="13" fill="#1b5e20"/>
+  
+  <!-- Left eye highlight -->
+  <ellipse cx="160" cy="169" rx="4" ry="5" fill="white" opacity="0.8"/>
+  
+  <!-- Right eye highlight -->
+  <ellipse cx="230" cy="169" rx="4" ry="5" fill="white" opacity="0.8"/>
+  
+  <!-- Nostrils -->
+  <ellipse cx="185" cy="200" rx="4" ry="5" fill="#2e7d32"/>
+  <ellipse cx="215" cy="200" rx="4" ry="5" fill="#2e7d32"/>
+  
+  <!-- Mouth opening -->
+  <path d="M155 218 Q200 210 245 218" fill="none" stroke="#2e7d32" stroke-width="2.5"/>
+  
+  <!-- MANDIBULAR PROGNATHISM - protruding lower jaw -->
+  <!-- Lower jaw extending beyond upper jaw -->
+  <path d="M145 220 Q150 240 160 255 Q180 275 200 278 Q220 275 240 255 Q250 240 255 220" 
+        fill="#4caf50" stroke="#2e7d32" stroke-width="2.5"/>
+  
+  <!-- Lower lip/bottom of mouth -->
+  <path d="M150 220 Q155 235 165 250 Q185 270 200 273 Q215 270 235 250 Q245 235 250 220" 
+        fill="#5cbf60" stroke="#2e7d32" stroke-width="2"/>
+  
+  <!-- Teeth on lower jaw (prognathic) -->
+  <rect x="162" y="222" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  <rect x="171" y="220" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  <rect x="180" y="219" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  <rect x="189" y="218" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  <rect x="198" y="218" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  <rect x="207" y="219" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  <rect x="216" y="220" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  <rect x="225" y="222" width="7" height="9" rx="1.5" fill="white" stroke="#ccc" stroke-width="0.8"/>
+  
+  <!-- Upper teeth (behind lower due to prognathism) -->
+  <rect x="167" y="215" width="6" height="7" rx="1.5" fill="#f5f5f5" stroke="#ccc" stroke-width="0.6" opacity="0.5"/>
+  <rect x="176" y="214" width="6" height="7" rx="1.5" fill="#f5f5f5" stroke="#ccc" stroke-width="0.6" opacity="0.5"/>
+  <rect x="185" y="213" width="6" height="7" rx="1.5" fill="#f5f5f5" stroke="#ccc" stroke-width="0.6" opacity="0.5"/>
+  <rect x="194" y="213" width="6" height="7" rx="1.5" fill="#f5f5f5" stroke="#ccc" stroke-width="0.6" opacity="0.5"/>
+  <rect x="203" y="213" width="6" height="7" rx="1.5" fill="#f5f5f5" stroke="#ccc" stroke-width="0.6" opacity="0.5"/>
+  <rect x="212" y="214" width="6" height="7" rx="1.5" fill="#f5f5f5" stroke="#ccc" stroke-width="0.6" opacity="0.5"/>
+  
+  <!-- Chin/jaw highlight showing forward position -->
+  <ellipse cx="200" cy="270" rx="30" ry="8" fill="#5cbf60" opacity="0.6"/>
+  
+  <!-- Belly -->
+  <ellipse cx="200" cy="280" rx="55" ry="40" fill="#a5d6a7" opacity="0.6"/>
+</svg>

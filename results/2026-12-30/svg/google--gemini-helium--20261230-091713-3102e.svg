@@ -1,0 +1,278 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 480" width="600" height="480" role="img" aria-label="Illustration of a green frog with a prominent Habsburg jaw sitting on a lily pad">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#e8efe3"/>
+      <stop offset="65%" stop-color="#cad8c8"/>
+      <stop offset="100%" stop-color="#9cb2a6"/>
+    </radialGradient>
+    <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8bb1b0" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#4e797e" stop-opacity="0.55"/>
+    </linearGradient>
+    <radialGradient id="padGrad" cx="42%" cy="45%" r="58%">
+      <stop offset="0%" stop-color="#5d9448"/>
+      <stop offset="72%" stop-color="#3c6e34"/>
+      <stop offset="100%" stop-color="#295224"/>
+    </radialGradient>
+    <linearGradient id="frogBodyGrad" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#8bc455"/>
+      <stop offset="48%" stop-color="#5c993c"/>
+      <stop offset="100%" stop-color="#3b6e29"/>
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0.1" y1="0" x2="0.85" y2="0.95">
+      <stop offset="0%" stop-color="#89c254"/>
+      <stop offset="52%" stop-color="#5c993c"/>
+      <stop offset="100%" stop-color="#3f732c"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0.3" y1="0" x2="0.5" y2="1">
+      <stop offset="0%" stop-color="#f2ebc4"/>
+      <stop offset="65%" stop-color="#dfd394"/>
+      <stop offset="100%" stop-color="#bfb06c"/>
+    </linearGradient>
+    <linearGradient id="throatGrad" x1="0.2" y1="0" x2="0.7" y2="1">
+      <stop offset="0%" stop-color="#ebe4b5"/>
+      <stop offset="55%" stop-color="#d7c986"/>
+      <stop offset="100%" stop-color="#a89e5a"/>
+    </linearGradient>
+    <linearGradient id="mouthGrad" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#693439"/>
+      <stop offset="55%" stop-color="#9e5358"/>
+      <stop offset="100%" stop-color="#c4787a"/>
+    </linearGradient>
+    <radialGradient id="eyeIris" cx="45%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#f7d863"/>
+      <stop offset="65%" stop-color="#d1982c"/>
+      <stop offset="100%" stop-color="#8a5a14"/>
+    </radialGradient>
+    <linearGradient id="legShade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6fa847"/>
+      <stop offset="100%" stop-color="#396928"/>
+    </linearGradient>
+    <radialGradient id="chinSheen" cx="65%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#d9f0a8" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#d9f0a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="480" fill="url(#bgGrad)"/>
+  <ellipse cx="300" cy="408" rx="330" ry="96" fill="url(#waterGrad)"/>
+
+  <!-- Water ripples -->
+  <g fill="none" stroke="#e4f0ea" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round">
+    <path d="M72 406 C115 446, 445 456, 514 405"/>
+    <path d="M116 436 C192 464, 388 465, 468 432" stroke-opacity="0.38"/>
+    <path d="M46 392 C66 376, 98 370, 128 368" stroke-opacity="0.35"/>
+    <path d="M482 372 C516 376, 538 386, 548 396" stroke-opacity="0.35"/>
+  </g>
+
+  <!-- Lily pad -->
+  <g>
+    <ellipse cx="290" cy="402" rx="206" ry="44" fill="#234224" opacity="0.28"/>
+    <path d="M292 392 L494 388 C478 352, 392 340, 290 340 C174 340, 86 361, 86 388 C86 416, 174 436, 290 436 C380 436, 460 422, 486 399 Z" fill="url(#padGrad)" stroke="#1d3818" stroke-width="3" stroke-linejoin="round"/>
+    <g stroke="#79b359" stroke-opacity="0.35" stroke-width="2" stroke-linecap="round" fill="none">
+      <path d="M292 392 L120 385"/>
+      <path d="M292 392 L162 356"/>
+      <path d="M292 392 L245 347"/>
+      <path d="M292 392 L352 348"/>
+      <path d="M292 392 L426 362"/>
+      <path d="M292 392 L164 416"/>
+      <path d="M292 392 L262 428"/>
+      <path d="M292 392 L378 424"/>
+      <path d="M292 392 L442 406"/>
+    </g>
+    <!-- Soft shadow beneath frog -->
+    <ellipse cx="258" cy="382" rx="126" ry="18" fill="#183014" opacity="0.38"/>
+  </g>
+
+  <!-- Far front leg -->
+  <g stroke="#1f3314" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M312 288 C332 308, 344 334, 346 364 L371 372 C376 374, 375 381, 368 381 L344 378 L358 388 C362 392, 356 396, 350 393 L328 381 C322 377, 322 368, 322 360 C318 340, 306 318, 294 304 Z" fill="#3a6b29"/>
+  </g>
+
+  <!-- Far eye ridge -->
+  <g stroke="#1f3314" stroke-width="3" stroke-linejoin="round">
+    <path d="M300 156 C298 132, 314 116, 331 120 C347 124, 350 144, 344 162 Z" fill="#4f8835"/>
+    <ellipse cx="332" cy="138" rx="9" ry="10" fill="url(#eyeIris)" stroke-width="2"/>
+    <ellipse cx="334" cy="138" rx="5" ry="2.2" fill="#161b12" stroke="none"/>
+    <circle cx="330" cy="134" r="2.2" fill="#fffdf0" stroke="none"/>
+    <!-- Heavy regal eyelid -->
+    <path d="M322 135 C327 128, 337 128, 341 136 C336 134, 327 134, 322 135 Z" fill="#487c31" stroke="#1f3314" stroke-width="1.8"/>
+  </g>
+
+  <!-- Main frog body + upper head -->
+  <g stroke="#1f3314" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M132 346
+             C126 286, 152 216, 206 180
+             C220 170, 232 162, 246 154
+             C272 146, 306 152, 336 160
+             C364 168, 384 176, 394 191
+             C398 198, 393 206, 383 209
+             C352 218, 318 224, 282 225
+             C292 254, 306 278, 314 306
+             C322 332, 302 372, 250 377
+             C198 382, 140 374, 132 346 Z" fill="url(#frogBodyGrad)"/>
+
+    <!-- Cream chest/belly -->
+    <path d="M276 248
+             C292 276, 305 304, 308 328
+             C310 352, 289 370, 252 374
+             C230 376, 208 372, 198 362
+             C222 350, 246 312, 242 264 Z" fill="url(#bellyGrad)" stroke="none"/>
+    <path d="M278 248 C296 278, 308 308, 308 332 C308 354, 290 368, 254 373" fill="none" stroke="#1f3314" stroke-width="2" stroke-opacity="0.25"/>
+  </g>
+
+  <!-- Subtle dorsal spots & warts -->
+  <g fill="#356124" opacity="0.62">
+    <ellipse cx="176" cy="242" rx="16" ry="10" transform="rotate(-32 176 242)"/>
+    <ellipse cx="204" cy="212" rx="11" ry="7" transform="rotate(-24 204 212)"/>
+    <ellipse cx="155" cy="278" rx="12" ry="8" transform="rotate(-18 155 278)"/>
+    <ellipse cx="206" cy="256" rx="9" ry="6" transform="rotate(-20 206 256)"/>
+    <ellipse cx="322" cy="176" rx="8" ry="4.5" transform="rotate(14 322 176)"/>
+    <ellipse cx="350" cy="183" rx="6" ry="3.5" transform="rotate(18 350 183)"/>
+    <circle cx="192" cy="236" r="3.2"/>
+    <circle cx="222" cy="226" r="2.8"/>
+    <circle cx="172" cy="264" r="3.5"/>
+  </g>
+
+  <!-- Tympanum (ear drum) -->
+  <g>
+    <circle cx="235" cy="196" r="18" fill="#467a30" stroke="#1f3314" stroke-width="2.5"/>
+    <circle cx="235" cy="196" r="12" fill="#3a6627" stroke="#2a4a1c" stroke-width="1.5" opacity="0.8"/>
+    <path d="M227 190 A 10 10 0 0 1 241 189" fill="none" stroke="#85bd59" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Back / inside mouth floor visible in the dramatic underbite -->
+  <path d="M280 223
+           C314 222, 352 216, 384 208
+           C412 199, 444 186, 465 178
+           C478 173, 488 180, 484 196
+           C452 222, 378 242, 272 246 Z" fill="url(#mouthGrad)" stroke="#1f3314" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- Hint of lower inner lip / tongue -->
+  <path d="M356 218 C394 210, 434 195, 462 183 C467 188, 460 198, 446 206 C418 220, 382 228, 346 230 Z" fill="#d4888a" opacity="0.7"/>
+
+  <!-- The magnificent Habsburg jaw -->
+  <g>
+    <!-- Main protruding lower jaw silhouette -->
+    <path d="M242 228
+             C252 238, 266 244, 286 242
+             C346 238, 408 222, 448 202
+             C461 195, 468 182, 470 171
+             C472 162, 484 162, 490 172
+             C500 190, 502 224, 486 250
+             C468 278, 424 300, 366 308
+             C318 314, 276 304, 248 286
+             C228 273, 218 250, 224 234 Z" fill="url(#jawGrad)" stroke="#1f3314" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Pale creamy throat & underside of the chin -->
+    <path d="M244 268
+             C272 288, 316 304, 366 303
+             C418 302, 456 280, 475 256
+             C446 270, 398 278, 352 277
+             C302 276, 264 262, 238 246 Z" fill="url(#throatGrad)" stroke="none"/>
+
+    <!-- Jaw ridge shading to accentuate jutting chin volume -->
+    <path d="M254 252
+             C302 268, 376 266, 442 240
+             C464 231, 480 218, 486 200
+             C489 220, 480 242, 462 258
+             C430 284, 366 296, 304 286
+             C274 281, 250 268, 240 256 Z" fill="#2f5721" opacity="0.22"/>
+
+    <!-- Glossy bulbous chin highlight -->
+    <ellipse cx="470" cy="214" rx="22" ry="32" transform="rotate(14 470 214)" fill="url(#chinSheen)"/>
+    <path d="M481 181 C487 192, 487 208, 482 220" fill="none" stroke="#e4f5be" stroke-width="3" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Royal pout lower-lip ridge -->
+    <path d="M470 172 C474 176, 476 186, 470 196 C458 212, 412 232, 344 242 C314 246, 286 247, 264 244" fill="none" stroke="#2f5721" stroke-width="2.4" stroke-linecap="round" opacity="0.65"/>
+
+    <!-- Subtle chin dimple / cleft crease -->
+    <path d="M454 244 C462 248, 469 246, 474 240" fill="none" stroke="#1f3314" stroke-width="2.2" stroke-linecap="round" opacity="0.55"/>
+    <!-- Throat folds -->
+    <g fill="none" stroke="#7d7240" stroke-width="1.8" stroke-linecap="round" opacity="0.5">
+      <path d="M268 278 C296 292, 340 299, 384 295"/>
+      <path d="M286 268 C312 280, 348 286, 382 283"/>
+    </g>
+
+    <!-- Jaw outline cleanly joining throat/cheek -->
+    <path d="M248 286 C276 304, 318 314, 366 308 C424 300, 468 278, 486 250 C502 224, 500 190, 490 172 C484 162, 472 162, 470 171 C468 182, 461 195, 448 202 C408 222, 346 238, 286 242" fill="none" stroke="#1f3314" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Upper lip overlap crease & nostril for clean perspective -->
+  <g stroke="#1f3314" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M350 166 C372 173, 388 182, 394 191 C398 198, 393 206, 383 209 C352 218, 318 224, 282 225 C276 225, 270 227, 266 232" fill="none" stroke-width="3"/>
+    <!-- Highlight on upper snout -->
+    <path d="M322 162 C348 168, 370 177, 382 186" fill="none" stroke="#c9ec91" stroke-width="3" opacity="0.65"/>
+    <!-- Nostril -->
+    <ellipse cx="372" cy="186" rx="4.2" ry="2.6" transform="rotate(20 372 186)" fill="#1f3314" stroke="none"/>
+    <!-- Slight aristocratic mouth-corner crease -->
+    <path d="M276 218 C272 224, 267 230, 260 232" fill="none" stroke-width="2.4"/>
+  </g>
+
+  <!-- Tiny warts on the jaw for realism -->
+  <g fill="#3c6e29" opacity="0.55">
+    <circle cx="436" cy="236" r="3.4"/>
+    <circle cx="449" cy="222" r="2.3"/>
+    <circle cx="394" cy="250" r="2.8"/>
+    <circle cx="344" cy="258" r="2.4"/>
+    <circle cx="466" cy="254" r="2.6"/>
+  </g>
+
+  <!-- Near eye (aristocratically heavy-lidded) -->
+  <g stroke="#1f3314" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="272" cy="144" rx="28" ry="26" fill="#5e9c3d"/>
+    <path d="M245 148 C246 125, 266 116, 285 123 C298 128, 302 145, 294 160" fill="#77b54c" stroke="none"/>
+    <ellipse cx="277" cy="144" rx="18" ry="17" fill="url(#eyeIris)" stroke-width="2.4"/>
+    <!-- Horizontal frog pupil -->
+    <path d="M266 144 C269 138, 285 138, 288 144 C285 150, 269 150, 266 144 Z" fill="#141911" stroke="none"/>
+    <!-- Eye specular highlights -->
+    <circle cx="271" cy="136" r="4.2" fill="#fffdf0" stroke="none"/>
+    <circle cx="283" cy="138" r="1.8" fill="#fffdf0" stroke="none"/>
+    <!-- Aristocratic drooping upper eyelid -->
+    <path d="M259 140 C261 128, 284 124, 294 138 C286 135, 269 136, 259 140 Z" fill="#4f8835" stroke="#1f3314" stroke-width="2.4"/>
+    <!-- Subtle brow shadow -->
+    <path d="M253 160 C266 170, 288 168, 298 156" fill="none" stroke="#2d541e" stroke-width="2.2" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- Near front leg -->
+  <g stroke="#1f3314" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M268 278
+             C270 302, 276 322, 286 346
+             C292 362, 294 374, 296 382
+             L280 390 C273 394, 276 401, 284 399
+             L304 392 L308 402 C310 407, 319 406, 318 399
+             L316 389 L334 394 C341 396, 344 388, 336 384
+             L316 376 C312 360, 310 344, 304 322
+             C300 306, 296 290, 294 276 Z" fill="url(#legShade)"/>
+    <!-- Front leg toe pads -->
+    <circle cx="281" cy="395" r="3" fill="#89c454" stroke="none"/>
+    <circle cx="313" cy="401" r="3" fill="#89c454" stroke="none"/>
+    <circle cx="337" cy="390" r="3" fill="#89c454" stroke="none"/>
+    <!-- Highlight down forearm -->
+    <path d="M292 292 C296 312, 301 334, 305 356" fill="none" stroke="#b3df7c" stroke-width="3" opacity="0.5"/>
+  </g>
+
+  <!-- Near hind leg (folded muscular haunch) -->
+  <g stroke="#1f3314" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Lower calf tucked behind thigh -->
+    <path d="M132 346
+             C124 360, 128 378, 152 384
+             L216 388
+             L238 398 C246 401, 250 393, 242 388
+             L226 379 L250 383 C257 384, 259 376, 251 373
+             L216 364 C188 358, 162 348, 132 346 Z" fill="#447a2f"/>
+    <!-- Upper folded thigh -->
+    <path d="M126 336
+             C120 300, 146 270, 186 266
+             C222 262, 250 282, 246 312
+             C242 340, 210 356, 168 358
+             C144 360, 129 352, 126 336 Z" fill="url(#legShade)"/>
+    <!-- Hind thigh spots & highlight -->
+    <path d="M148 292 C168 276, 200 272, 224 282" fill="none" stroke="#c3e887" stroke-width="3.5" opacity="0.45"/>
+    <ellipse cx="174" cy="316" rx="14" ry="8" transform="rotate(-14 174 316)" fill="#356124" stroke="none" opacity="0.62"/>
+    <ellipse cx="208" cy="306" rx="10" ry="6" transform="rotate(8 208 306)" fill="#356124" stroke="none" opacity="0.58"/>
+    <ellipse cx="164" cy="338" rx="9" ry="5" transform="rotate(-8 164 338)" fill="#356124" stroke="none" opacity="0.55"/>
+    <circle cx="243" cy="393" r="3" fill="#89c454" stroke="none"/>
+    <circle cx="252" cy="378" r="3" fill="#89c454" stroke="none"/>
+  </g>
+</svg>

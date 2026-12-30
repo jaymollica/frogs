@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520" role="img" aria-labelledby="title desc">
+  <title id="title">Frog with an enormous protruding lower jaw</title>
+  <desc id="desc">A cheerful green cartoon frog in profile, with bulging golden eyes, spotted skin, and an exceptionally large lower jaw jutting far beyond its snout.</desc>
+  <defs>
+    <linearGradient id="skin" x1="0" y1="0" x2=".25" y2="1">
+      <stop offset="0" stop-color="#b5e969"/>
+      <stop offset="1" stop-color="#55b568"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5f1aa"/>
+      <stop offset="1" stop-color="#c9dd83"/>
+    </linearGradient>
+    <linearGradient id="jaw" x1="0" y1="0" x2=".15" y2="1">
+      <stop offset="0" stop-color="#b9e875"/>
+      <stop offset=".35" stop-color="#d7eb91"/>
+      <stop offset="1" stop-color="#f0edaa"/>
+    </linearGradient>
+    <radialGradient id="iris" cx=".35" cy=".3" r=".8">
+      <stop offset="0" stop-color="#fff29b"/>
+      <stop offset="1" stop-color="#e8ab38"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="306" cy="457" rx="257" ry="25" fill="#234c3b" opacity=".12"/>
+  <g stroke="#204b38" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Far hind foot -->
+    <path d="M239 358Q292 359 317 411L367 423Q390 426 389 437Q387 448 364 446L303 446Q263 443 246 416Z" fill="#55a65e"/>
+    <!-- Far foreleg -->
+    <path d="M356 317Q386 324 393 365L407 409Q412 418 437 418Q459 418 459 429Q459 440 439 440L394 438Q375 435 369 419L337 349Z" fill="#65b864"/>
+    <path d="M411 428Q430 426 443 433" fill="none" stroke-width="4"/>
+    <!-- Body -->
+    <path d="M111 352Q97 298 130 246Q155 205 209 190Q260 172 305 202Q351 230 367 293Q388 368 346 408Q316 436 249 431Q161 429 111 352Z" fill="url(#skin)"/>
+    <path d="M241 259Q295 238 348 274Q387 308 370 369Q354 424 298 431Q250 435 221 403Q247 363 241 259Z" fill="url(#belly)" stroke="none"/>
+    <!-- Back markings -->
+    <g fill="#419a59" stroke="none">
+      <ellipse cx="158" cy="255" rx="19" ry="12" transform="rotate(-36 158 255)"/>
+      <ellipse cx="187" cy="231" rx="12" ry="8" transform="rotate(-23 187 231)"/>
+      <ellipse cx="142" cy="282" rx="9" ry="7"/>
+      <ellipse cx="210" cy="259" rx="13" ry="9"/>
+    </g>
+    <!-- Far eye -->
+    <path d="M307 166Q303 109 343 87Q379 66 408 96Q433 121 419 164L402 193Z" fill="#80ca5c"/>
+    <ellipse cx="373" cy="133" rx="38" ry="43" fill="#fffce5"/>
+    <ellipse cx="383" cy="135" rx="24" ry="29" fill="url(#iris)" stroke-width="4"/>
+    <ellipse cx="391" cy="137" rx="11" ry="21" fill="#183c30" stroke="none"/>
+    <circle cx="394" cy="124" r="5.5" fill="#fff" stroke="none"/>
+    <!-- Head and upper snout -->
+    <path d="M176 258Q165 213 191 177Q207 155 232 145Q224 95 259 69Q297 43 332 69Q359 89 358 130Q398 137 426 158Q450 175 463 201Q470 218 458 228Q443 239 416 239L334 236Q299 235 270 254Q225 282 176 258Z" fill="url(#skin)"/>
+    <!-- Head highlights -->
+    <path d="M194 207Q203 179 227 169" fill="none" stroke="#d7f49a" stroke-width="9"/>
+    <path d="M365 150Q397 155 415 171" fill="none" stroke="#d7f49a" stroke-width="7"/>
+    <g fill="#52a85b" stroke="none">
+      <ellipse cx="219" cy="202" rx="13" ry="10" transform="rotate(-30 219 202)"/>
+      <ellipse cx="206" cy="224" rx="8" ry="6"/>
+      <ellipse cx="238" cy="181" rx="7" ry="5"/>
+      <ellipse cx="364" cy="177" rx="9" ry="6"/>
+    </g>
+    <!-- Near eye -->
+    <ellipse cx="293" cy="124" rx="53" ry="57" fill="#fffce5"/>
+    <ellipse cx="307" cy="126" rx="34" ry="40" fill="url(#iris)" stroke-width="4.5"/>
+    <ellipse cx="318" cy="129" rx="16" ry="29" fill="#183c30" stroke="none"/>
+    <ellipse cx="323" cy="112" rx="8" ry="10" fill="#fff" stroke="none"/>
+    <circle cx="313" cy="139" r="3.5" fill="#fff" stroke="none" opacity=".7"/>
+    <path d="M247 90Q267 62 297 64Q326 65 341 87" fill="none" stroke="#204b38" stroke-width="7"/>
+    <!-- Nostril and cheek -->
+    <ellipse cx="432" cy="195" rx="8" ry="5" transform="rotate(22 432 195)" fill="#285a3d" stroke="none"/>
+    <path d="M420 184Q430 178 440 186" fill="none" stroke="#579e50" stroke-width="4"/>
+    <ellipse cx="265" cy="213" rx="24" ry="13" fill="#ef9d80" opacity=".58" stroke="none"/>
+    <!-- Open mouth, with the lower lip extending well past the upper snout -->
+    <path d="M267 239Q292 224 326 225Q378 233 421 228Q447 225 460 215Q463 237 445 251Q428 265 408 271Q462 269 513 248Q546 234 565 243Q580 251 570 269Q551 300 505 314Q444 335 370 314Q308 297 267 239Z" fill="#552e38"/>
+    <path d="M321 278Q349 253 386 260Q416 265 439 282Q470 275 495 277Q485 303 438 309Q369 314 321 278Z" fill="#ed8580" stroke="#9e4851" stroke-width="4"/>
+    <path d="M357 272Q376 265 395 274" fill="none" stroke="#fbb0a0" stroke-width="5"/>
+    <!-- Dramatically oversized underslung lower jaw -->
+    <path d="M264 239Q281 253 304 265Q362 291 429 286Q490 282 533 257Q551 246 560 237Q572 224 586 231Q601 240 598 260Q594 295 561 322Q526 352 472 365Q415 379 358 366Q313 355 285 326Q263 303 251 276Q244 258 250 247Q255 240 264 239Z" fill="url(#jaw)"/>
+    <!-- Rolled lower lip -->
+    <path d="M264 239Q285 254 307 263Q364 286 426 281Q494 276 531 253Q549 242 561 232Q574 220 588 230Q600 239 594 252Q589 265 573 274Q520 308 452 315Q382 323 322 299Q279 283 260 261Q251 251 255 244Q258 239 264 239Z" fill="#91d364"/>
+    <path d="M296 268Q351 297 423 294Q500 290 548 260" fill="none" stroke="#c6ee83" stroke-width="7"/>
+    <path d="M561 250Q574 237 581 242" fill="none" stroke="#e0f8a7" stroke-width="6"/>
+    <path d="M347 341Q409 361 468 348Q512 339 538 320" fill="none" stroke="#a9c66d" stroke-width="5"/>
+    <path d="M254 239Q245 234 237 242" fill="none" stroke-width="5"/>
+    <!-- Near hind leg -->
+    <path d="M217 398Q184 426 130 421Q80 415 70 373Q59 330 90 298Q121 267 169 281Q208 292 226 330Q240 360 217 398Z" fill="url(#skin)"/>
+    <path d="M90 338Q105 306 139 306Q163 305 180 322" fill="none" stroke="#c0e87b" stroke-width="8"/>
+    <g fill="#419a59" stroke="none">
+      <ellipse cx="104" cy="366" rx="15" ry="11" transform="rotate(23 104 366)"/>
+      <ellipse cx="129" cy="385" rx="10" ry="7"/>
+      <ellipse cx="114" cy="340" rx="8" ry="6"/>
+    </g>
+    <!-- Folded shin and webbed foot -->
+    <path d="M200 359Q215 372 203 392Q193 408 166 417L220 427Q244 426 257 432Q270 441 260 449Q251 454 231 451Q239 461 229 466Q215 471 194 461Q199 471 183 472Q166 472 145 457L111 437Q94 426 101 413Q107 403 130 400Q163 396 176 376" fill="#77c760"/>
+    <path d="M166 417Q148 420 133 418M194 461L170 444M231 451L202 440" fill="none" stroke-width="4.5"/>
+    <!-- Near foreleg -->
+    <path d="M271 317Q258 344 270 373L289 418Q294 429 283 437Q276 444 283 451Q291 458 309 451Q307 463 320 465Q334 467 345 453Q353 465 367 461Q381 457 373 446Q393 448 397 437Q401 424 379 421L346 418Q333 415 329 400L317 359Q314 343 321 333" fill="url(#skin)"/>
+    <path d="M286 345Q282 367 296 392L307 414" fill="none" stroke="#b9e777" stroke-width="7"/>
+    <path d="M309 451L321 439M345 453L347 438M373 446L365 435" fill="none" stroke-width="4.5"/>
+  </g>
+</svg>

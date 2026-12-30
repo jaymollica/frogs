@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="skin" cx="40%" cy="30%">
+      <stop offset="0%" stop-color="#8ac96b"/>
+      <stop offset="100%" stop-color="#4f8f3d"/>
+    </radialGradient>
+    <radialGradient id="jawg" cx="50%" cy="20%">
+      <stop offset="0%" stop-color="#7cc05e"/>
+      <stop offset="100%" stop-color="#3f7a31"/>
+    </radialGradient>
+  </defs>
+
+  <!-- background -->
+  <rect width="400" height="400" fill="#eaf3e3"/>
+
+  <!-- body hint -->
+  <ellipse cx="200" cy="360" rx="165" ry="70" fill="#3f7a31"/>
+
+  <!-- head -->
+  <ellipse cx="200" cy="175" rx="132" ry="92" fill="url(#skin)"/>
+
+  <!-- eye bulges -->
+  <circle cx="137" cy="92" r="45" fill="url(#skin)"/>
+  <circle cx="263" cy="92" r="45" fill="url(#skin)"/>
+  <circle cx="137" cy="88" r="31" fill="#f7f3df"/>
+  <circle cx="263" cy="88" r="31" fill="#f7f3df"/>
+  <ellipse cx="139" cy="90" rx="13" ry="18" fill="#1a1a1a"/>
+  <ellipse cx="261" cy="90" rx="13" ry="18" fill="#1a1a1a"/>
+  <circle cx="133" cy="81" r="5" fill="#ffffff" opacity="0.9"/>
+  <circle cx="255" cy="81" r="5" fill="#ffffff" opacity="0.9"/>
+
+  <!-- spots -->
+  <ellipse cx="95" cy="150" rx="18" ry="12" fill="#3f7a31" opacity="0.5"/>
+  <ellipse cx="305" cy="150" rx="18" ry="12" fill="#3f7a31" opacity="0.5"/>
+  <ellipse cx="200" cy="112" rx="14" ry="9" fill="#3f7a31" opacity="0.4"/>
+
+  <!-- nostrils -->
+  <ellipse cx="176" cy="140" rx="5" ry="4" fill="#2d5c22"/>
+  <ellipse cx="224" cy="140" rx="5" ry="4" fill="#2d5c22"/>
+
+  <!-- receded upper lip / dark mouth gap -->
+  <path d="M 70 176 Q 200 206 330 176 L 330 196 Q 200 226 70 196 Z" fill="#2b1b1b"/>
+
+  <!-- HABSBURG JAW: enormous protruding mandible -->
+  <path d="M 66 182
+           Q 60 196 74 202
+           Q 46 252 72 306
+           Q 110 364 200 366
+           Q 290 364 328 306
+           Q 354 252 326 202
+           Q 340 196 334 182
+           Q 200 214 66 182 Z"
+        fill="url(#jawg)"/>
+  <!-- chin crease -->
+  <path d="M 200 300 Q 200 336 200 350" stroke="#2d5c22" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M 160 318 Q 200 344 240 318" stroke="#2d5c22" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.6"/>
+  <ellipse cx="200" cy="268" rx="88" ry="44" fill="#8ac96b" opacity="0.35"/>
+
+  <!-- protruding lower teeth (underbite) -->
+  <g fill="#fdfbf0" stroke="#d8d2bb" stroke-width="2">
+    <rect x="136" y="172" width="22" height="30" rx="6"/>
+    <rect x="162" y="166" width="24" height="36" rx="6"/>
+    <rect x="190" y="163" width="24" height="39" rx="6"/>
+    <rect x="218" y="166" width="24" height="36" rx="6"/>
+    <rect x="246" y="172" width="22" height="30" rx="6"/>
+  </g>
+
+  <!-- lower lip highlight -->
+  <path d="M 78 200 Q 200 234 322 200" stroke="#2d5c22" stroke-width="4" fill="none" opacity="0.5"/>
+</svg>

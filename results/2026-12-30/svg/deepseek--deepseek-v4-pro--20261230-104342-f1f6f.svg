@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8F5E9" />
+      <stop offset="100%" stop-color="#C8E6C9" />
+    </linearGradient>
+    <linearGradient id="frogGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#66BB6A" />
+      <stop offset="100%" stop-color="#58B947" />
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#43A047" />
+      <stop offset="100%" stop-color="#3A8C2D" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <circle cx="250" cy="260" r="230" fill="url(#bgGrad)" />
+
+  <!-- Frog Group -->
+  <g>
+    <!-- Hind Legs -->
+    <g>
+      <!-- Thigh -->
+      <ellipse cx="100" cy="380" rx="35" ry="55" transform="rotate(-25 100 380)" fill="#3A8C2D" />
+      <!-- Calf -->
+      <ellipse cx="70" cy="440" rx="20" ry="35" transform="rotate(25 70 440)" fill="#3A8C2D" />
+      <!-- Foot Webbing -->
+      <path d="M 60 470 L 80 485 M 60 470 L 95 480 M 60 470 L 100 465 M 60 470 L 95 450" stroke="#3A8C2D" stroke-width="8" stroke-linecap="round" />
+      <!-- Foot Outline -->
+      <path d="M 60 470 L 80 485 M 60 470 L 95 480 M 60 470 L 100 465 M 60 470 L 95 450" stroke="#2E7D32" stroke-width="3" stroke-linecap="round" opacity="0.5" />
+    </g>
+
+    <!-- Front Leg -->
+    <g>
+      <path d="M 200 350 C 220 380, 240 400, 270 420" fill="none" stroke="url(#frogGrad)" stroke-width="18" stroke-linecap="round" />
+      <!-- Front Toes -->
+      <path d="M 270 420 L 280 440 M 270 420 L 290 435 M 270 420 L 295 425" stroke="#58B947" stroke-width="6" stroke-linecap="round" />
+      <path d="M 270 420 L 280 440 M 270 420 L 290 435 M 270 420 L 295 425" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+    </g>
+
+    <!-- Main Body and Upper Head -->
+    <path d="M 200 120 
+             C 280 110, 300 170, 300 210 
+             C 300 240, 290 260, 280 280 
+             C 270 320, 240 380, 180 400 
+             C 100 420, 60 340, 80 240 
+             C 100 150, 130 120, 200 120 Z" fill="url(#frogGrad)" />
+
+    <!-- Protruding Lower Jaw (Mandibular Prognathism) -->
+    <path d="M 270 290 
+             C 320 285, 345 290, 355 310 
+             C 365 340, 340 370, 300 390 
+             C 260 410, 200 410, 180 400 
+             C 240 380, 270 320, 270 290 Z" fill="url(#jawGrad)" />
+
+    <!-- Belly Highlight -->
+    <path d="M 110 320 C 140 400, 250 420, 290 370 C 270 430, 140 430, 110 320 Z" fill="#93D97B" opacity="0.8" />
+
+    <!-- Spots / Texture on Back -->
+    <circle cx="140" cy="190" r="8" fill="#2E7D32" opacity="0.6" />
+    <circle cx="120" cy="220" r="12" fill="#2E7D32" opacity="0.6" />
+    <circle cx="100" cy="250" r="9" fill="#2E7D32" opacity="0.6" />
+    <circle cx="90" cy="280" r="14" fill="#2E7D32" opacity="0.6" />
+    <circle cx="110" cy="330" r="18" fill="#2E7D32" opacity="0.6" />
+    <circle cx="160" cy="170" r="6" fill="#2E7D32" opacity="0.6" />
+    <circle cx="180" cy="200" r="10" fill="#2E7D32" opacity="0.6" />
+
+    <!-- Tympanum -->
+    <circle cx="170" cy="150" r="22" fill="#93D97B" stroke="#2E7D32" stroke-width="3" />
+    <circle cx="170" cy="150" r="15" fill="#3A8C2D" opacity="0.4" />
+
+    <!-- Eye -->
+    <ellipse cx="220" cy="120" rx="38" ry="32" fill="white" stroke="#2E7D32" stroke-width="4" />
+    <ellipse cx="230" cy="120" rx="16" ry="16" fill="black" />
+    <circle cx="236" cy="114" r="5" fill="white" />
+    <circle cx="226" cy="126" r="2" fill="white" opacity="0.8" />
+    <!-- Upper Eyelid -->
+    <path d="M 185 105 Q 220 90 258 110" fill="none" stroke="#2E7D32" stroke-width="6" stroke-linecap="round" />
+    <path d="M 185 105 Q 220 95 258 110" fill="#58B947" opacity="0.3" stroke="none" />
+
+    <!-- Nostril -->
+    <ellipse cx="288" cy="205" rx="5" ry="7" fill="#2E7D32" transform="rotate(-20 288 205)" />
+
+    <!-- Mouth Details / Separation Line -->
+    <!-- Corner of mouth -->
+    <path d="M 285 280 Q 275 290 270 290" fill="none" stroke="#2E7D32" stroke-width="4" stroke-linecap="round" />
+    <!-- Gum shadow inside mouth -->
+    <path d="M 280 280 Q 300 300 270 290" fill="#1B5E20" opacity="0.4" />
+
+    <!-- Jutting Lower Lip Highlight & Contour -->
+    <!-- Dark outline for the prognathic lip -->
+    <path d="M 270 290 C 320 285, 345 290, 355 310 C 365 340, 340 370, 300 390" fill="none" stroke="#1B5E20" stroke-width="5" opacity="0.8" stroke-linecap="round" />
+    <!-- 3D Lip Pout Curve -->
+    <path d="M 340 315 C 345 320, 350 330, 355 335" fill="none" stroke="#1B5E20" stroke-width="3" stroke-linecap="round" opacity="0.6" />
+    <!-- Highlight on the jutting lip -->
+    <path d="M 280 295 C 320 292, 340 298, 348 312" fill="none" stroke="#A5D6A7" stroke-width="6" stroke-linecap="round" opacity="0.9" />
+
+    <!-- Head Highlight -->
+    <path d="M 200 120 C 260 115, 290 160, 295 200" fill="none" stroke="#A5D6A7" stroke-width="12" stroke-linecap="round" opacity="0.6" />
+
+    <!-- Cute Leaf Accessory on Head -->
+    <g transform="translate(200, 110) rotate(-15)">
+      <path d="M 0 0 Q 15 -20 30 -10 Q 35 5 0 0" fill="#81C784" stroke="#2E7D32" stroke-width="2" />
+      <path d="M 0 0 Q 15 -20 30 -10" fill="none" stroke="#2E7D32" stroke-width="2" />
+    </g>
+  </g>
+</svg>

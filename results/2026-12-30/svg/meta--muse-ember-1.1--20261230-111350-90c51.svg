@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500" role="img" aria-label="Frog with a heavily protruding lower jaw">
+<title>Frog with a heavily protruding lower jaw</title>
+<ellipse cx="300" cy="469" rx="245" ry="18" fill="#000000" opacity="0.12"/>
+<path d="M455 315 Q540 335 555 410 Q562 452 522 460 L455 460 Q438 385 455 315 Z" fill="#43802c" stroke="#1d4a13" stroke-width="6" stroke-linejoin="round"/>
+<path d="M118 214 Q130 146 208 116 Q285 86 368 118 Q494 156 530 254 Q550 312 524 378 Q498 438 406 450 Q308 462 232 431 Q170 406 158 332 Q151 284 129 238 Q122 224 118 214 Z" fill="#6cbb45" stroke="#1d4a13" stroke-width="7" stroke-linejoin="round"/>
+<g fill="#3f8629" opacity="0.5">
+<ellipse cx="395" cy="175" rx="27" ry="13" transform="rotate(-14 395 175)"/>
+<ellipse cx="455" cy="220" rx="20" ry="11" transform="rotate(18 455 220)"/>
+<ellipse cx="350" cy="215" rx="16" ry="9" transform="rotate(-8 350 215)"/>
+<ellipse cx="292" cy="158" rx="14" ry="8" transform="rotate(-18 292 158)"/>
+</g>
+<path d="M205 355 Q245 435 345 447 Q415 452 445 425 Q420 350 325 330 Q250 320 205 355 Z" fill="#eef7c8"/>
+<path d="M350 295 Q450 275 495 335 Q530 385 495 425 Q450 460 385 440 Q340 415 340 360 Q340 320 350 295 Z" fill="#5da93e" stroke="#1d4a13" stroke-width="6" stroke-linejoin="round"/>
+<path d="M384 330 Q455 325 478 375 Q490 410 455 428 Q410 442 378 405 Q358 365 384 330 Z" fill="none" stroke="#2f6d1f" stroke-width="5" stroke-linecap="round"/>
+<path d="M330 448 Q400 432 478 446 Q498 450 496 460 Q494 470 470 471 L338 471 Q318 468 324 456 Q326 450 330 448 Z" fill="#6cbb45" stroke="#1d4a13" stroke-width="6" stroke-linejoin="round"/>
+<path d="M356 457 L356 470 M386 455 L386 470" stroke="#1d4a13" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M204 328 Q194 385 198 438 Q172 444 168 455 Q166 467 185 468 L282 468 Q298 468 296 455 Q294 443 268 440 Q264 385 252 330 Q228 318 204 328 Z" fill="#79c153" stroke="#1d4a13" stroke-width="6" stroke-linejoin="round"/>
+<path d="M205 454 L205 468 M235 455 L235 468" stroke="#1d4a13" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="184" cy="108" r="33" fill="#4e9a35" stroke="#1d4a13" stroke-width="6"/>
+<circle cx="184" cy="104" r="19" fill="#f9f3d9"/>
+<circle cx="178" cy="102" r="10" fill="#16240f"/>
+<circle cx="240" cy="116" r="47" fill="#77c24f" stroke="#1d4a13" stroke-width="7"/>
+<circle cx="240" cy="110" r="30" fill="#fffbe9"/>
+<circle cx="228" cy="112" r="16" fill="#14210f"/>
+<circle cx="222" cy="104" r="5.5" fill="#ffffff"/>
+<circle cx="235" cy="120" r="2.5" fill="#ffffff"/>
+<path d="M212 92 Q240 78 268 94" fill="none" stroke="#2f6d1f" stroke-width="4" stroke-linecap="round"/>
+<ellipse cx="143" cy="196" rx="7" ry="5" fill="#1d4a13" transform="rotate(-18 143 196)"/>
+<path d="M118 220 Q155 240 200 246" fill="none" stroke="#1d4a13" stroke-width="6" stroke-linecap="round"/>
+<path d="M202 240 Q125 252 64 262 Q30 268 29 298 Q30 334 74 354 Q132 384 198 369 Q231 361 231 321 Q231 274 202 240 Z" fill="#b5d97c" stroke="#1d4a13" stroke-width="7" stroke-linejoin="round"/>
+<path d="M52 312 Q110 358 195 352 Q125 378 70 350 Q48 335 52 312 Z" fill="#e3f2bb" opacity="0.9"/>
+<path d="M185 270 Q205 300 200 340" fill="none" stroke="#6f9f4d" stroke-width="5" stroke-linecap="round"/>
+<g fill="#ffffff" stroke="#1d4a13" stroke-width="3.5" stroke-linejoin="round">
+<path d="M66 262 L77 234 L93 259 Z"/>
+<path d="M100 256 L112 227 L126 252 Z"/>
+<path d="M134 250 L146 224 L160 247 Z"/>
+</g>
+</svg>

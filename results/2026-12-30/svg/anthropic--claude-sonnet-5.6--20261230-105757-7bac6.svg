@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#cfeaf5"/>
+  <ellipse cx="200" cy="362" rx="175" ry="28" fill="#3f8f4a"/>
+  <!-- hind legs -->
+  <ellipse cx="90" cy="300" rx="52" ry="62" fill="#4e9a32" stroke="#24521a" stroke-width="4"/>
+  <ellipse cx="310" cy="300" rx="52" ry="62" fill="#4e9a32" stroke="#24521a" stroke-width="4"/>
+  <!-- body -->
+  <ellipse cx="200" cy="285" rx="110" ry="80" fill="#62b53e" stroke="#24521a" stroke-width="4"/>
+  <!-- front feet -->
+  <path d="M135 320 L125 360 L100 370 M125 360 L128 376 M125 360 L150 372" fill="none" stroke="#4e9a32" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M265 320 L275 360 L300 370 M275 360 L272 376 M275 360 L250 372" fill="none" stroke="#4e9a32" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- eyes bumps -->
+  <circle cx="135" cy="105" r="45" fill="#62b53e" stroke="#24521a" stroke-width="4"/>
+  <circle cx="265" cy="105" r="45" fill="#62b53e" stroke="#24521a" stroke-width="4"/>
+  <!-- upper head -->
+  <ellipse cx="200" cy="170" rx="115" ry="75" fill="#62b53e" stroke="#24521a" stroke-width="4"/>
+  <!-- eyes -->
+  <circle cx="135" cy="102" r="30" fill="#fff8c4" stroke="#24521a" stroke-width="3"/>
+  <circle cx="265" cy="102" r="30" fill="#fff8c4" stroke="#24521a" stroke-width="3"/>
+  <ellipse cx="141" cy="106" rx="14" ry="17" fill="#111"/>
+  <ellipse cx="259" cy="106" rx="14" ry="17" fill="#111"/>
+  <circle cx="146" cy="99" r="5" fill="#fff"/>
+  <circle cx="264" cy="99" r="5" fill="#fff"/>
+  <!-- nostrils -->
+  <ellipse cx="183" cy="155" rx="4" ry="6" fill="#24521a"/>
+  <ellipse cx="217" cy="155" rx="4" ry="6" fill="#24521a"/>
+  <!-- shadow under jaw -->
+  <ellipse cx="200" cy="278" rx="130" ry="22" fill="#24521a" opacity="0.35"/>
+  <!-- massive protruding lower jaw -->
+  <path d="M82 195 C35 190 22 248 62 273 C105 303 295 303 338 273 C378 248 365 190 318 195 C280 215 120 215 82 195 Z" fill="#8fd15a" stroke="#24521a" stroke-width="5" stroke-linejoin="round"/>
+  <!-- lower lip -->
+  <path d="M75 202 C45 204 45 227 80 232 C140 243 260 243 320 232 C355 227 355 204 325 202 C280 222 120 222 75 202 Z" fill="#b4e47c" stroke="#24521a" stroke-width="4"/>
+  <!-- underbite teeth -->
+  <path d="M112 213 L122 188 L134 216 Z M266 216 L278 188 L288 213 Z" fill="#fffdf0" stroke="#24521a" stroke-width="3" stroke-linejoin="round"/>
+  <!-- chin details -->
+  <path d="M175 270 Q200 280 225 270" fill="none" stroke="#4e9a32" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="92" cy="255" r="6" fill="#62b53e"/>
+  <circle cx="110" cy="268" r="4" fill="#62b53e"/>
+  <circle cx="305" cy="257" r="7" fill="#62b53e"/>
+  <!-- brows -->
+  <path d="M105 72 Q135 62 165 82 M295 72 Q265 62 235 82" fill="none" stroke="#24521a" stroke-width="6" stroke-linecap="round"/>
+</svg>

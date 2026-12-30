@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Frog with a Habsburg jaw</title>
+  <defs>
+    <clipPath id="bodyClip">
+      <path d="M66 190 C56 152 88 126 122 118 C164 108 214 112 252 132 C308 158 340 212 338 262 C336 312 308 336 268 344 C218 354 142 352 110 326 C84 306 74 272 76 236 C77 216 73 200 66 190 Z"/>
+    </clipPath>
+  </defs>
+
+  <rect width="400" height="400" fill="#eef5e4"/>
+  <ellipse cx="195" cy="352" rx="155" ry="17" fill="#000000" opacity="0.10"/>
+
+  <!-- body and head -->
+  <path d="M66 190 C56 152 88 126 122 118 C164 108 214 112 252 132 C308 158 340 212 338 262 C336 312 308 336 268 344 C218 354 142 352 110 326 C84 306 74 272 76 236 C77 216 73 200 66 190 Z" fill="#58ad4b" stroke="#2c5e21" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- belly -->
+  <ellipse cx="196" cy="312" rx="100" ry="52" fill="#cbe8ad" clip-path="url(#bodyClip)"/>
+
+  <!-- warts -->
+  <circle cx="250" cy="160" r="5" fill="#4f9f42"/>
+  <circle cx="280" cy="185" r="4" fill="#4f9f42"/>
+  <circle cx="222" cy="146" r="4" fill="#4f9f42"/>
+
+  <!-- rear foot -->
+  <ellipse cx="318" cy="342" rx="34" ry="10" fill="#4f9f42" stroke="#2c5e21" stroke-width="4"/>
+  <circle cx="350" cy="336" r="7" fill="#4f9f42" stroke="#2c5e21" stroke-width="3"/>
+  <circle cx="357" cy="345" r="6" fill="#4f9f42" stroke="#2c5e21" stroke-width="3"/>
+
+  <!-- hind haunch -->
+  <circle cx="288" cy="272" r="70" fill="#54a445" stroke="#2c5e21" stroke-width="5"/>
+  <path d="M250 236 Q226 268 244 306" fill="none" stroke="#2c5e21" stroke-width="3" opacity="0.5"/>
+
+  <!-- eye -->
+  <circle cx="150" cy="112" r="32" fill="#58ad4b" stroke="#2c5e21" stroke-width="5"/>
+  <circle cx="150" cy="114" r="25" fill="#ffffff" stroke="#2c5e21" stroke-width="3"/>
+  <circle cx="146" cy="127" r="9" fill="#1c261c"/>
+  <circle cx="149" cy="123" r="2.5" fill="#ffffff"/>
+  <path d="M125.7 120 A25 25 0 0 1 174.3 120 Z" fill="#58ad4b" stroke="#2c5e21" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- nostril -->
+  <circle cx="80" cy="172" r="4" fill="#234d1c"/>
+
+  <!-- the Habsburg jaw: lower lip jutting well past the snout -->
+  <path d="M140 206 C108 200 72 198 50 208 C36 215 32 228 42 240 C52 252 78 258 104 256 C130 254 152 244 158 228 C161 216 155 210 140 206 Z" fill="#4f9f42" stroke="#2c5e21" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- mouth line where the upper lip retreats behind the lower lip -->
+  <path d="M146 204 C112 196 82 194 58 200" fill="none" stroke="#234d1c" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- chin crease -->
+  <path d="M52 252 Q80 266 112 258" fill="none" stroke="#3f7a35" stroke-width="3.5" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- front leg -->
+  <path d="M104 280 C96 306 92 324 90 340" fill="none" stroke="#2c5e21" stroke-width="20" stroke-linecap="round"/>
+  <path d="M104 280 C96 306 92 324 90 340" fill="none" stroke="#58ad4b" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="80" cy="346" rx="16" ry="6" fill="#58ad4b" stroke="#2c5e21" stroke-width="3"/>
+  <ellipse cx="100" cy="348" rx="16" ry="6" fill="#58ad4b" stroke="#2c5e21" stroke-width="3"/>
+</svg>

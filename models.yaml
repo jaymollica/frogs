@@ -108,9 +108,11 @@ models:
     superseded_by: mistralai/mistral-large-4-0
   - slug: anthropic/claude-opus-5.5
     provider: Anthropic
-    status: current
+    status: retired
     added: 2026-09-27
     source: "auto: score+successor (AA 57.6, usage #29)"
+    retired: 2026-12-30
+    superseded_by: anthropic/claude-opus-5.6
   - slug: anthropic/claude-fable-5.1
     provider: Anthropic
     status: retired
@@ -144,9 +146,11 @@ models:
     source: "auto: score (AA 46.3, usage #28)"
   - slug: z-ai/glm-5.3
     provider: Z.ai
-    status: current
+    status: retired
     added: 2026-09-27
     source: "auto: score+successor (AA 44.8, usage #11)"
+    retired: 2026-12-30
+    superseded_by: z-ai/glm-5.4
   - slug: z-ai/glm-5.3-flash
     provider: Z.ai
     status: current
@@ -186,9 +190,11 @@ models:
     superseded_by: tencent/hy4
   - slug: anthropic/claude-sonnet-5.5
     provider: Anthropic
-    status: current
+    status: retired
     added: 2026-10-15
     source: "auto: score+successor (AA 56, usage #15)"
+    retired: 2026-12-30
+    superseded_by: anthropic/claude-sonnet-5.6
   - slug: google/gemini-4-argon
     provider: Google
     status: current
@@ -208,9 +214,11 @@ models:
     source: "auto: score (AA 48.1, usage #40)"
   - slug: stepfun/step-5-preview
     provider: StepFun
-    status: current
+    status: retired
     added: 2026-10-15
     source: "auto: score (AA 43.7, usage #2)"
+    retired: 2026-12-30
+    superseded_by: stepfun/step-5
   - slug: anthropic/claude-haiku-5.5
     provider: Anthropic
     status: current
@@ -253,9 +261,11 @@ models:
     source: "auto: score+successor (AA 64.8, usage #41)"
   - slug: openai/gpt-6.2-astra
     provider: OpenAI
-    status: current
+    status: retired
     added: 2026-11-26
     source: "auto: score+successor (AA 62.2, usage #56)"
+    retired: 2026-12-30
+    superseded_by: openai/gpt-6.3-astra
   - slug: google/gemini-4-neon
     provider: Google
     status: current
@@ -283,11 +293,65 @@ models:
     source: "auto: score+successor (AA 42.8, usage #28)"
   - slug: meta/muse-ember
     provider: Meta
-    status: current
+    status: retired
     added: 2026-11-26
     source: "auto: score (AA 36.1, usage #32)"
+    retired: 2026-12-30
+    superseded_by: meta/muse-ember-1.1
   - slug: tencent/hy4-flash
     provider: Tencent
-    status: current
+    status: retired
     added: 2026-11-26
     source: "auto: usage (usage #2)"
+    retired: 2026-12-30
+    superseded_by: tencent/hy4.1-flash
+  - slug: anthropic/claude-opus-5.6
+    provider: Anthropic
+    status: current
+    added: 2026-12-30
+    source: "auto: score+successor (AA 65, usage #24)"
+  - slug: openai/gpt-6.3-astra
+    provider: OpenAI
+    status: current
+    added: 2026-12-30
+    source: "auto: score+successor (AA 61, usage #31)"
+  - slug: anthropic/claude-sonnet-5.6
+    provider: Anthropic
+    status: current
+    added: 2026-12-30
+    source: "auto: score+successor (AA 59, usage #32)"
+  - slug: google/gemini-helium
+    provider: Google
+    status: current
+    added: 2026-12-30
+    source: "auto: score (AA 55, usage #41)"
+  - slug: moonshotai/kimi-k3.2-flash
+    provider: Moonshot
+    status: current
+    added: 2026-12-30
+    source: "auto: score (AA 44, usage #20)"
+  - slug: minimax/minimax-m4
+    provider: MiniMax
+    status: current
+    added: 2026-12-30
+    source: "auto: score (AA 43, usage #10)"
+  - slug: meta/muse-ember-1.1
+    provider: Meta
+    status: current
+    added: 2026-12-30
+    source: "auto: successor (AA 37, usage #7)"
+  - slug: z-ai/glm-5.4
+    provider: Z.ai
+    status: current
+    added: 2026-12-30
+    source: "auto: successor (AA 37, usage #34)"
+  - slug: stepfun/step-5
+    provider: StepFun
+    status: current
+    added: 2026-12-30
+    source: "auto: successor (AA 37, usage #139)"
+  - slug: tencent/hy4.1-flash
+    provider: Tencent
+    status: current
+    added: 2026-12-30
+    source: "auto: usage+successor (usage #3)"

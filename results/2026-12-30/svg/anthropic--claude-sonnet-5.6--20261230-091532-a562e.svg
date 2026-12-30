@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500">
+  <title>Frog with a Habsburg jaw</title>
+  <rect width="500" height="500" fill="#5a1f2b"/>
+  <rect x="15" y="15" width="470" height="470" fill="none" stroke="#c9a227" stroke-width="14"/>
+  <rect x="29" y="29" width="442" height="442" fill="none" stroke="#8a6d14" stroke-width="3"/>
+
+  <!-- body in royal robe -->
+  <path d="M90 478 Q110 330 220 310 Q340 320 400 478 Z" fill="#1d1d33"/>
+  <path d="M150 340 Q230 420 340 335 L360 370 Q240 480 130 375 Z" fill="#f4f0e6"/>
+  <g fill="#222">
+    <path d="M160 378l5 14h-10zM200 405l5 14h-10zM250 413l5 14h-10zM300 395l5 14h-10zM335 370l5 14h-10z"/>
+  </g>
+
+  <!-- head, profile facing right -->
+  <path d="M120 290 C100 200 150 140 230 140 C300 140 370 180 385 225 C390 245 370 255 340 258 L250 265 L260 300 C230 345 140 345 120 290 Z" fill="#6fa843" stroke="#2f5220" stroke-width="4"/>
+
+  <!-- the Habsburg jaw: long, jutting far forward -->
+  <path d="M170 270 C230 285 300 280 370 272 C415 262 455 255 462 285 C470 325 435 355 390 350 C330 355 230 360 175 325 C150 305 150 275 170 270 Z" fill="#a9c966" stroke="#2f5220" stroke-width="4"/>
+  <path d="M430 300 Q440 320 425 340" fill="none" stroke="#2f5220" stroke-width="3"/>
+
+  <!-- mouth and drooping lower lip -->
+  <path d="M175 263 Q270 275 385 253" fill="none" stroke="#2f5220" stroke-width="5" stroke-linecap="round"/>
+  <path d="M320 272 C370 270 420 250 455 263 C470 275 450 288 425 283 C390 282 350 287 320 272 Z" fill="#c4626a" stroke="#7a2e38" stroke-width="3"/>
+
+  <!-- eyes -->
+  <circle cx="200" cy="155" r="42" fill="#6fa843" stroke="#2f5220" stroke-width="4"/>
+  <circle cx="283" cy="163" r="38" fill="#6fa843" stroke="#2f5220" stroke-width="4"/>
+  <circle cx="208" cy="153" r="27" fill="#f3e27a"/>
+  <circle cx="291" cy="161" r="25" fill="#f3e27a"/>
+  <ellipse cx="217" cy="156" rx="13" ry="10" fill="#111"/>
+  <ellipse cx="299" cy="164" rx="12" ry="9" fill="#111"/>
+  <path d="M179 147 Q208 133 237 151 M265 155 Q291 142 318 160" fill="none" stroke="#2f5220" stroke-width="9"/>
+
+  <!-- nostril and spots -->
+  <circle cx="360" cy="215" r="4" fill="#2f5220"/>
+  <g fill="#4f822f">
+    <circle cx="150" cy="235" r="12"/>
+    <circle cx="170" cy="205" r="7"/>
+    <circle cx="140" cy="270" r="6"/>
+  </g>
+
+  <!-- crown -->
+  <path d="M195 112 L185 55 L215 82 L240 42 L265 82 L297 57 L285 114 Q240 100 195 112 Z" fill="#e0b72e" stroke="#8a6d14" stroke-width="4"/>
+  <g fill="#b3202e">
+    <circle cx="240" cy="90" r="7"/>
+    <circle cx="185" cy="55" r="5"/>
+    <circle cx="240" cy="42" r="5"/>
+    <circle cx="297" cy="57" r="5"/>
+  </g>
+</svg>

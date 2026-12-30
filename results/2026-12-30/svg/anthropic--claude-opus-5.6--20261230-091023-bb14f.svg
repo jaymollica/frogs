@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" width="600" height="640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#7a4a3a"/>
+      <stop offset="1" stop-color="#24110f"/>
+    </radialGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8cc751"/>
+      <stop offset="1" stop-color="#4c8a35"/>
+    </linearGradient>
+    <linearGradient id="jaw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9dc7c"/>
+      <stop offset="1" stop-color="#7fb04c"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe58a"/>
+      <stop offset="1" stop-color="#c08a1e"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8e1f2f"/>
+      <stop offset="1" stop-color="#4a0d1a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="640" fill="url(#bg)"/>
+
+  <!-- body -->
+  <path d="M70 640 C75 520 150 465 290 465 C430 465 510 520 525 640 Z" fill="url(#coat)" stroke="#2c0810" stroke-width="5"/>
+  <path d="M235 480 L300 640 L365 480 Z" fill="#f0e3c4" stroke="#b99a5a" stroke-width="3"/>
+  <path d="M165 500 L215 640 M435 500 L385 640" stroke="url(#gold)" stroke-width="12" fill="none"/>
+
+  <!-- ruff -->
+  <g fill="#fbf7ea" stroke="#c9bfa5" stroke-width="3">
+    <ellipse cx="290" cy="465" rx="195" ry="48"/>
+    <circle cx="105" cy="462" r="27"/>
+    <circle cx="140" cy="485" r="28"/>
+    <circle cx="182" cy="501" r="29"/>
+    <circle cx="228" cy="511" r="30"/>
+    <circle cx="278" cy="515" r="30"/>
+    <circle cx="328" cy="513" r="30"/>
+    <circle cx="376" cy="505" r="29"/>
+    <circle cx="420" cy="490" r="28"/>
+    <circle cx="462" cy="467" r="27"/>
+  </g>
+
+  <!-- head, three-quarter view facing right -->
+  <path d="M125 350 C95 260 135 185 230 172 C325 160 405 190 432 255 C445 288 438 320 420 338 L400 420 C340 470 200 465 150 415 C135 398 130 375 125 350 Z" fill="url(#skin)" stroke="#2c5520" stroke-width="5"/>
+
+  <!-- eyes -->
+  <circle cx="205" cy="180" r="56" fill="url(#skin)" stroke="#2c5520" stroke-width="5"/>
+  <circle cx="358" cy="180" r="52" fill="url(#skin)" stroke="#2c5520" stroke-width="5"/>
+  <circle cx="212" cy="184" r="38" fill="#f7e9a0" stroke="#2c5520" stroke-width="3"/>
+  <circle cx="365" cy="184" r="35" fill="#f7e9a0" stroke="#2c5520" stroke-width="3"/>
+  <ellipse cx="222" cy="190" rx="20" ry="13" fill="#17170f"/>
+  <ellipse cx="375" cy="190" rx="19" ry="12" fill="#17170f"/>
+  <circle cx="229" cy="185" r="5" fill="#fff"/>
+  <circle cx="381" cy="185" r="5" fill="#fff"/>
+  <!-- heavy aristocratic lids -->
+  <path d="M172 182 A40 40 0 0 1 252 182 Q212 168 172 182 Z" fill="#6da543" stroke="#2c5520" stroke-width="4"/>
+  <path d="M328 182 A37 37 0 0 1 402 182 Q365 168 328 182 Z" fill="#6da543" stroke="#2c5520" stroke-width="4"/>
+
+  <!-- enormous protruding jaw -->
+  <path d="M165 342 C240 365 330 352 405 325 C440 306 492 304 508 334 C522 362 512 390 509 417 C506 463 467 491 420 484 C335 478 215 462 172 407 C155 385 153 360 165 342 Z" fill="url(#jaw)" stroke="#2c5520" stroke-width="5"/>
+  <path d="M445 452 Q466 462 484 442" fill="none" stroke="#4f7d30" stroke-width="5" stroke-linecap="round"/>
+  <path d="M225 425 Q310 460 395 458" fill="none" stroke="#6b9a40" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- mouth and drooping lower lip -->
+  <path d="M165 340 C240 362 330 348 402 322 C440 300 494 302 508 332 C510 352 490 360 462 354 C410 348 330 382 245 372 C208 367 180 356 165 340 Z" fill="#d98583" stroke="#7c3a3c" stroke-width="4"/>
+  <path d="M410 336 Q455 317 488 332" fill="none" stroke="#f4b9b2" stroke-width="6" stroke-linecap="round"/>
+  <!-- upper lip -->
+  <path d="M158 334 C240 356 340 344 430 304" fill="none" stroke="#2c5520" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- nostrils, cheek, spots -->
+  <ellipse cx="350" cy="267" rx="7" ry="4" fill="#2c5520" transform="rotate(-20 350 267)"/>
+  <ellipse cx="398" cy="260" rx="6" ry="4" fill="#2c5520" transform="rotate(20 398 260)"/>
+  <ellipse cx="195" cy="300" rx="30" ry="17" fill="#e58f7b" opacity=".45"/>
+  <g fill="#3f7a2c" opacity=".6">
+    <circle cx="148" cy="258" r="10"/>
+    <circle cx="168" cy="239" r="6"/>
+    <circle cx="280" cy="222" r="9"/>
+    <circle cx="298" cy="240" r="5"/>
+    <circle cx="148" cy="285" r="6"/>
+  </g>
+
+  <!-- crown -->
+  <g stroke="#7a5310" stroke-width="4" stroke-linejoin="round">
+    <path d="M205 134 L190 52 L236 92 L280 30 L324 92 L370 52 L355 134 Q280 152 205 134 Z" fill="url(#gold)"/>
+    <path d="M205 118 Q280 136 355 118 L355 138 Q280 157 205 138 Z" fill="#e0ae3a"/>
+    <circle cx="190" cy="50" r="9" fill="#fff4d0"/>
+    <circle cx="280" cy="28" r="10" fill="#fff4d0"/>
+    <circle cx="370" cy="50" r="9" fill="#fff4d0"/>
+    <circle cx="280" cy="102" r="11" fill="#c3213c"/>
+    <circle cx="235" cy="110" r="7" fill="#2f69b5"/>
+    <circle cx="325" cy="110" r="7" fill="#2f69b5"/>
+  </g>
+
+  <!-- medallion -->
+  <circle cx="300" cy="582" r="25" fill="url(#gold)" stroke="#7a5310" stroke-width="4"/>
+  <path d="M300 565 L305 577 L318 578 L308 586 L311 599 L300 592 L289 599 L292 586 L282 578 L295 577 Z" fill="#8e1f2f"/>
+</svg>

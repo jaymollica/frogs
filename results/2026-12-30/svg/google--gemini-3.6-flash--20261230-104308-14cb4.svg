@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <!-- Skin Gradients -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f0f7f4"/>
+      <stop offset="100%" stop-color="#d3e2d7"/>
+    </radialGradient>
+
+    <linearGradient id="frogSkin" x1="30%" y1="10%" x2="70%" y2="90%">
+      <stop offset="0%" stop-color="#76c843"/>
+      <stop offset="50%" stop-color="#54ab2b"/>
+      <stop offset="100%" stop-color="#367c19"/>
+    </linearGradient>
+
+    <linearGradient id="frogJaw" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#80d64d"/>
+      <stop offset="60%" stop-color="#54ab2b"/>
+      <stop offset="100%" stop-color="#2c6813"/>
+    </linearGradient>
+
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#edf9a2"/>
+      <stop offset="70%" stop-color="#d7eb75"/>
+      <stop offset="100%" stop-color="#a8c842"/>
+    </linearGradient>
+
+    <radialGradient id="eyeGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffea61"/>
+      <stop offset="70%" stop-color="#ffb703"/>
+      <stop offset="100%" stop-color="#d47a00"/>
+    </radialGradient>
+
+    <radialGradient id="highlightGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Drop Shadows & Filters -->
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="8" flood-color="#1b380e" flood-opacity="0.25"/>
+    </filter>
+
+    <filter id="innerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feComponentTransfer in="SourceAlpha">
+        <feFuncA type="linear" slope="0.7"/>
+      </feComponentTransfer>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feOffset dx="-3" dy="-5"/>
+      <feComposite operator="out" in2="SourceAlpha" result="inverse"/>
+      <feFlood flood-color="#000" flood-opacity="0.4" result="color"/>
+      <feComposite operator="in" in2="inverse" result="shadow"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="600" fill="url(#bgGrad)"/>
+
+  <!-- Pond Leaf / Ground Shadow -->
+  <ellipse cx="300" cy="510" rx="210" ry="45" fill="#204017" opacity="0.15"/>
+  <path d="M 110,490 C 130,460 470,460 490,490 C 500,505 450,535 300,535 C 150,535 100,505 110,490 Z" fill="#3a6629" opacity="0.8"/>
+  <path d="M 120,490 C 140,468 460,468 480,490 C 470,515 350,528 300,528 C 250,528 130,515 120,490 Z" fill="#4c8237"/>
+
+  <!-- Main Frog Group -->
+  <g filter="url(#shadow)">
+
+    <!-- Back Left Leg (Background) -->
+    <path d="M 160,360 C 100,340 80,410 120,470 C 140,500 180,490 190,460 C 200,430 170,380 160,360 Z" fill="#367c19"/>
+    <path d="M 105,465 Q 70,475 50,490 Q 80,495 115,480 Z" fill="#367c19"/>
+
+    <!-- Back Right Leg (Background) -->
+    <path d="M 380,360 C 450,330 490,390 460,450 C 440,490 390,490 375,460 C 360,420 370,380 380,360 Z" fill="#2d6814"/>
+    <path d="M 445,455 Q 490,470 520,485 Q 480,495 435,475 Z" fill="#2d6814"/>
+
+    <!-- Body / Torso -->
+    <path d="M 160,330 C 150,260 210,230 250,230 C 330,230 400,270 390,360 C 380,440 340,470 270,470 C 190,470 170,410 160,330 Z" fill="url(#frogSkin)"/>
+
+    <!-- Soft Belly -->
+    <path d="M 200,340 C 200,270 260,250 310,260 C 360,270 375,330 365,390 C 350,460 270,475 220,450 C 195,420 200,370 200,340 Z" fill="url(#bellyGrad)"/>
+
+    <!-- Left Front Leg -->
+    <g>
+      <path d="M 210,380 C 190,400 170,440 175,480 C 177,495 190,495 195,480 C 200,440 225,410 235,390 Z" fill="url(#frogSkin)"/>
+      <!-- Webbed Foot -->
+      <path d="M 175,480 C 160,485 140,485 130,495 C 150,498 170,493 180,490 C 190,495 205,498 215,492 C 200,487 188,485 185,480 Z" fill="#54ab2b"/>
+    </g>
+
+    <!-- Right Front Leg -->
+    <g>
+      <path d="M 340,375 C 360,395 375,435 370,475 C 368,490 355,490 350,475 C 345,435 320,405 310,385 Z" fill="#439322"/>
+      <!-- Webbed Foot -->
+      <path d="M 370,475 C 385,480 405,480 415,490 C 395,493 375,488 365,485 C 355,490 340,493 330,487 C 345,482 357,480 360,475 Z" fill="#367c19"/>
+    </g>
+
+    <!-- MAIN HEAD STRUCTURE -->
+    <!-- Recessed Upper Head & Snout (Smaller/Retracted) -->
+    <path d="M 180,210 C 170,160 210,130 240,140 C 260,145 270,165 280,165 C 290,165 305,145 325,140 C 355,130 390,160 380,210 C 375,230 355,240 330,242 C 300,244 260,244 230,242 C 205,240 185,230 180,210 Z" fill="url(#frogSkin)"/>
+
+    <!-- Upper Lip (Short/Flatened, sitting behind lower jaw) -->
+    <path d="M 205,235 C 240,242 320,242 355,235 C 365,237 365,245 350,248 C 310,254 250,254 210,248 C 195,245 195,237 205,235 Z" fill="#3d851e"/>
+
+    <!-- Nostrils (On the small upper snout) -->
+    <ellipse cx="265" cy="222" rx="3" ry="5" transform="rotate(-10 265 222)" fill="#1e4011"/>
+    <ellipse cx="295" cy="222" rx="3" ry="5" transform="rotate(10 295 222)" fill="#1e4011"/>
+
+    <!-- EYES -->
+    <!-- Left Eye Specular/Socket -->
+    <circle cx="225" cy="145" r="38" fill="url(#frogSkin)"/>
+    <!-- Right Eye Specular/Socket -->
+    <circle cx="335" cy="145" r="38" fill="url(#frogSkin)"/>
+
+    <!-- Left Eyeball -->
+    <circle cx="230" cy="145" r="28" fill="url(#eyeGrad)"/>
+    <!-- Right Eyeball -->
+    <circle cx="330" cy="145" r="28" fill="url(#eyeGrad)"/>
+
+    <!-- Pupils (Horizontal Frog Slits) -->
+    <ellipse cx="232" cy="145" rx="16" ry="6" transform="rotate(-5 232 145)" fill="#150d00"/>
+    <ellipse cx="328" cy="145" rx="16" ry="6" transform="rotate(5 328 145)" fill="#150d00"/>
+
+    <!-- Eye Highlights -->
+    <circle cx="222" cy="133" r="7" fill="#ffffff" opacity="0.8"/>
+    <circle cx="217" cy="142" r="3" fill="#ffffff" opacity="0.6"/>
+    <circle cx="320" cy="133" r="7" fill="#ffffff" opacity="0.8"/>
+    <circle cx="315" cy="142" r="3" fill="#ffffff" opacity="0.6"/>
+
+    <!-- Eyelids / Brow (Gives expressive look) -->
+    <path d="M 190,135 C 200,110 250,110 265,135 C 250,125 205,125 190,135 Z" fill="#76c843"/>
+    <path d="M 295,135 C 310,110 360,110 370,135 C 355,125 310,125 295,135 Z" fill="#76c843"/>
+
+    <!-- PROTRUDING MANDIBLE (MANDIBULAR PROGNATHISM - MASSIVE UNDERBITE) -->
+    <!-- Lower Jaw Cavity / Dark Shadow Interior -->
+    <path d="M 180,245 C 210,240 350,240 380,245 C 415,265 410,315 360,330 C 310,340 250,340 200,330 C 150,315 145,265 180,245 Z" fill="#1b380e" opacity="0.9"/>
+    
+    <!-- Exposed Lower Mouth Interior / Tongue Base -->
+    <path d="M 195,255 C 230,250 330,250 365,255 C 390,275 375,305 340,315 C 290,325 270,325 220,315 C 185,305 170,275 195,255 Z" fill="#9e3b56"/>
+    <path d="M 230,275 C 250,265 310,265 330,275 C 345,290 320,310 280,312 C 240,310 215,290 230,275 Z" fill="#c4526e"/>
+
+    <!-- THE MASSIVE JUTTING MANDIBLE (OUTER STRUCTURE) -->
+    <!-- It extends far forward (downward/outward in 3/4 view) wrapping OVER the upper lip -->
+    <path d="M 155,245 
+             C 140,285 170,335 210,355 
+             C 240,370 320,370 350,355 
+             C 390,335 420,285 405,245 
+             C 425,295 400,360 355,380 
+             C 310,400 250,400 205,380 
+             C 160,360 135,295 155,245 Z" 
+          fill="#367c19"/>
+
+    <!-- Main Front Chin / Jaw Body -->
+    <path d="M 160,250 
+             C 170,235 200,245 280,248 
+             C 360,245 390,235 400,250 
+             C 420,300 385,375 345,385 
+             C 300,395 260,395 215,385 
+             C 175,375 140,300 160,250 Z" 
+          fill="url(#frogJaw)" 
+          filter="url(#innerShadow)"/>
+
+    <!-- Prominent Chin Lip/Ridge (Underbite Rim) -->
+    <path d="M 160,250 
+             C 185,242 230,250 280,252 
+             C 330,250 375,242 400,250 
+             C 412,265 400,285 375,285 
+             C 330,280 230,280 185,285 
+             C 160,285 148,265 160,250 Z" 
+          fill="#8ce653"/>
+
+    <!-- Deep Cut Jawline / Mental Protuberance (Strong Chin Highlight & Shadow) -->
+    <!-- Chin Highlight (Gigachad-style strong jaw curve) -->
+    <path d="M 230,350 C 260,360 300,360 330,350 C 350,370 320,385 280,387 C 240,385 210,370 230,350 Z" fill="#a2f269" opacity="0.6"/>
+    
+    <!-- Mandibular Flex Lines / Labial Sulcus (Emphasizing the forward thrust) -->
+    <path d="M 180,270 C 170,290 180,320 205,345" stroke="#255410" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path d="M 380,270 C 390,290 380,320 355,345" stroke="#255410" stroke-width="4" stroke-linecap="round" fill="none"/>
+    
+    <!-- Central Chin Crease -->
+    <path d="M 280,335 L 280,370" stroke="#2e6614" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Skin Spots / Details -->
+    <g fill="#2e6614" opacity="0.4">
+      <!-- Head Spots -->
+      <circle cx="210" cy="190" r="6"/>
+      <circle cx="195" cy="205" r="4"/>
+      <circle cx="350" cy="190" r="7"/>
+      <circle cx="365" cy="205" r="4"/>
+      
+      <!-- Giant Jaw Spots (Highlighting the huge surface area of the chin) -->
+      <circle cx="200" cy="300" r="8"/>
+      <circle cx="220" cy="325" r="5"/>
+      <circle cx="185" cy="320" r="6"/>
+      <circle cx="360" cy="300" r="9"/>
+      <circle cx="340" cy="325" r="5"/>
+      <circle cx="375" cy="320" r="6"/>
+
+      <circle cx="250" cy="365" r="5"/>
+      <circle cx="310" cy="365" r="5"/>
+    </g>
+
+    <!-- Jaw Highlights (Specular reflections along the jutting lip) -->
+    <path d="M 190,254 C 230,258 330,258 370,254" stroke="#ffffff" stroke-width="3" stroke-linecap="round" fill="none" opacity="0.6"/>
+    <path d="M 240,377 C 270,382 290,382 320,377" stroke="#ffffff" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.4"/>
+
+  </g>
+</svg>

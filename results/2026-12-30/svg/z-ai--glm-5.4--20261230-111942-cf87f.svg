@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <!-- ground -->
+  <ellipse cx="200" cy="270" rx="182" ry="15" fill="#47823d"/>
+
+  <!-- body -->
+  <ellipse cx="240" cy="185" rx="115" ry="88" fill="#58b043" stroke="#2f6b2f" stroke-width="3"/>
+  <ellipse cx="222" cy="214" rx="74" ry="50" fill="#a9d97e"/>
+
+  <!-- back leg -->
+  <ellipse cx="302" cy="206" rx="56" ry="46" fill="#4a9440" stroke="#2f6b2f" stroke-width="3"/>
+  <ellipse cx="248" cy="254" rx="50" ry="12" fill="#4a9440" stroke="#2f6b2f" stroke-width="3"/>
+
+  <!-- front leg -->
+  <rect x="142" y="204" width="17" height="56" rx="8" fill="#58b043" stroke="#2f6b2f" stroke-width="3"/>
+  <ellipse cx="136" cy="260" rx="26" ry="10" fill="#58b043" stroke="#2f6b2f" stroke-width="3"/>
+
+  <!-- warts -->
+  <circle cx="298" cy="150" r="6" fill="#3f8a35"/>
+  <circle cx="330" cy="182" r="5" fill="#3f8a35"/>
+  <circle cx="283" cy="170" r="4" fill="#3f8a35"/>
+  <circle cx="318" cy="132" r="4" fill="#3f8a35"/>
+
+  <!-- mouth interior -->
+  <path d="M 68 150 Q 132 176 196 150 Q 204 166 192 172 Q 130 184 70 170 Q 60 158 68 150 Z" fill="#1c3a1c"/>
+
+  <!-- lower teeth poking up from the jutting jaw -->
+  <path d="M 72 160 L 79 149 L 86 160 Z" fill="#ffffff"/>
+  <path d="M 188 162 L 195 152 L 202 162 Z" fill="#ffffff"/>
+
+  <!-- upper lip (shorter than the lower jaw) -->
+  <ellipse cx="130" cy="138" rx="72" ry="28" fill="#58b043" stroke="#2f6b2f" stroke-width="3"/>
+  <circle cx="96" cy="126" r="4" fill="#2f6b2f"/>
+
+  <!-- heavily protruding lower jaw -->
+  <path d="M 200 170 Q 205 214 175 220 Q 95 232 50 218 Q 6 206 6 184 Q 6 166 40 168 Q 125 160 200 170 Z" fill="#cfe36b" stroke="#2f6b2f" stroke-width="3"/>
+
+  <!-- eye -->
+  <circle cx="268" cy="94" r="34" fill="#58b043" stroke="#2f6b2f" stroke-width="3"/>
+  <circle cx="273" cy="90" r="21" fill="#ffffff"/>
+  <circle cx="265" cy="92" r="10" fill="#1c1c1c"/>
+  <circle cx="268" cy="88" r="3" fill="#ffffff"/>
+</svg>

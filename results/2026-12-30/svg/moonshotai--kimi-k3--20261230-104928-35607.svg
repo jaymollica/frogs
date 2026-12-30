@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 400" width="420" height="400">
+  <title>Frog with mandibular prognathism</title>
+  <ellipse cx="210" cy="364" rx="168" ry="26" fill="#3e8e41" stroke="#2e6b1f" stroke-width="4"/>
+  <ellipse cx="78" cy="298" rx="42" ry="48" fill="#5ba83d" stroke="#2e6b1f" stroke-width="5"/>
+  <ellipse cx="342" cy="298" rx="42" ry="48" fill="#5ba83d" stroke="#2e6b1f" stroke-width="5"/>
+  <path d="M 46 344 C 70 334 116 336 140 350 C 150 356 140 364 128 360 C 124 368 112 368 108 360 C 100 366 88 364 86 356 C 70 360 50 356 46 344 Z" fill="#66bb46" stroke="#2e6b1f" stroke-width="4"/>
+  <path d="M 374 344 C 350 334 304 336 280 350 C 270 356 280 364 292 360 C 296 368 308 368 312 360 C 320 366 332 364 334 356 C 350 360 370 356 374 344 Z" fill="#66bb46" stroke="#2e6b1f" stroke-width="4"/>
+  <path d="M 90 260 C 90 180 135 135 210 135 C 285 135 330 180 330 260 C 330 320 285 348 210 348 C 135 348 90 320 90 260 Z" fill="#66bb46" stroke="#2e6b1f" stroke-width="5"/>
+  <circle cx="110" cy="184" r="11" fill="#57a838" stroke="#2e6b1f" stroke-width="3"/>
+  <circle cx="310" cy="184" r="11" fill="#57a838" stroke="#2e6b1f" stroke-width="3"/>
+  <circle cx="124" cy="212" r="7" fill="#4c9a33"/>
+  <circle cx="296" cy="212" r="7" fill="#4c9a33"/>
+  <circle cx="106" cy="252" r="5" fill="#4c9a33"/>
+  <circle cx="314" cy="252" r="5" fill="#4c9a33"/>
+  <circle cx="150" cy="120" r="36" fill="#66bb46" stroke="#2e6b1f" stroke-width="5"/>
+  <circle cx="270" cy="120" r="36" fill="#66bb46" stroke="#2e6b1f" stroke-width="5"/>
+  <circle cx="150" cy="124" r="26" fill="#ffffff" stroke="#2e6b1f" stroke-width="4"/>
+  <circle cx="270" cy="124" r="26" fill="#ffffff" stroke="#2e6b1f" stroke-width="4"/>
+  <circle cx="150" cy="126" r="16" fill="#f5c542" stroke="#2e6b1f" stroke-width="2"/>
+  <circle cx="270" cy="126" r="16" fill="#f5c542" stroke="#2e6b1f" stroke-width="2"/>
+  <ellipse cx="150" cy="126" rx="10" ry="4.5" fill="#1a1a1a"/>
+  <ellipse cx="270" cy="126" rx="10" ry="4.5" fill="#1a1a1a"/>
+  <circle cx="145" cy="118" r="3" fill="#ffffff"/>
+  <circle cx="265" cy="118" r="3" fill="#ffffff"/>
+  <path d="M 126 114 A 26 26 0 0 1 174 114 Z" fill="#66bb46" stroke="#2e6b1f" stroke-width="3"/>
+  <path d="M 246 114 A 26 26 0 0 1 294 114 Z" fill="#66bb46" stroke="#2e6b1f" stroke-width="3"/>
+  <ellipse cx="198" cy="196" rx="3" ry="4" fill="#2e6b1f"/>
+  <ellipse cx="222" cy="196" rx="3" ry="4" fill="#2e6b1f"/>
+  <path d="M 128 268 C 112 292 110 320 124 344 L 142 344 C 130 320 132 294 146 274 Z" fill="#5ba83d" stroke="#2e6b1f" stroke-width="4"/>
+  <path d="M 292 268 C 308 292 310 320 296 344 L 278 344 C 290 320 288 294 274 274 Z" fill="#5ba83d" stroke="#2e6b1f" stroke-width="4"/>
+  <path d="M 112 344 Q 133 336 154 344 Q 158 354 148 353 Q 145 362 136 354 Q 130 363 122 354 Q 110 356 112 344 Z" fill="#66bb46" stroke="#2e6b1f" stroke-width="4"/>
+  <path d="M 308 344 Q 287 336 266 344 Q 262 354 272 353 Q 275 362 284 354 Q 290 363 298 354 Q 310 356 308 344 Z" fill="#66bb46" stroke="#2e6b1f" stroke-width="4"/>
+  <path d="M 112 234 Q 210 264 308 234 C 316 292 276 336 210 336 C 144 336 104 292 112 234 Z" fill="#7cc95e" stroke="#2e6b1f" stroke-width="5"/>
+  <ellipse cx="210" cy="314" rx="34" ry="10" fill="#9bdd7f" opacity="0.7"/>
+  <path d="M 128 239 L 136 223 L 144 240 Z" fill="#fffdf5" stroke="#2e6b1f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 148 243 L 161 219 L 174 245 Z" fill="#fffdf5" stroke="#2e6b1f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 197 249 L 210 223 L 223 249 Z" fill="#fffdf5" stroke="#2e6b1f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 246 245 L 259 219 L 272 243 Z" fill="#fffdf5" stroke="#2e6b1f" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M 276 240 L 284 223 L 292 239 Z" fill="#fffdf5" stroke="#2e6b1f" stroke-width="3" stroke-linejoin="round"/>
+</svg>

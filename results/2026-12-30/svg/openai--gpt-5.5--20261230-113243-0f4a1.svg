@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="frog with a heavily protruding lower jaw">
+  <defs>
+    <radialGradient id="skin" cx="45%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#8ee66b"/>
+      <stop offset="70%" stop-color="#44b649"/>
+      <stop offset="100%" stop-color="#2f9137"/>
+    </radialGradient>
+    <radialGradient id="jaw" cx="50%" cy="35%" r="75%">
+      <stop offset="0%" stop-color="#d6ff9a"/>
+      <stop offset="65%" stop-color="#9ddd5f"/>
+      <stop offset="100%" stop-color="#69b840"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#174d24" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="256" cy="392" rx="138" ry="72" fill="#3fae43" opacity="0.9"/>
+  <path d="M118 350c-38 18-63 48-76 90 38 8 84-2 117-29 22-18 29-42 16-58-11-14-32-15-57-3z" fill="#3fae43"/>
+  <path d="M394 350c38 18 63 48 76 90-38 8-84-2-117-29-22-18-29-42-16-58 11-14 32-15 57-3z" fill="#3fae43"/>
+
+  <g filter="url(#shadow)">
+    <ellipse cx="256" cy="204" rx="170" ry="116" fill="url(#skin)"/>
+    <circle cx="156" cy="111" r="55" fill="#5dc64e"/>
+    <circle cx="356" cy="111" r="55" fill="#5dc64e"/>
+    <circle cx="156" cy="111" r="38" fill="#f7ffe9"/>
+    <circle cx="356" cy="111" r="38" fill="#f7ffe9"/>
+    <circle cx="166" cy="116" r="16" fill="#1d2a1b"/>
+    <circle cx="346" cy="116" r="16" fill="#1d2a1b"/>
+    <circle cx="172" cy="109" r="5" fill="#ffffff"/>
+    <circle cx="352" cy="109" r="5" fill="#ffffff"/>
+
+    <path d="M52 240
+             C67 195 117 184 168 204
+             C205 218 225 235 256 235
+             C287 235 307 218 344 204
+             C395 184 445 195 460 240
+             C485 314 437 407 333 431
+             C300 439 212 439 179 431
+             C75 407 27 314 52 240Z"
+          fill="url(#jaw)"/>
+
+    <path d="M82 247
+             C127 286 193 301 256 299
+             C319 301 385 286 430 247"
+          fill="none" stroke="#226a2e" stroke-width="11" stroke-linecap="round"/>
+
+    <path d="M103 309
+             C145 366 204 387 256 388
+             C308 387 367 366 409 309"
+          fill="none" stroke="#c8f286" stroke-width="10" stroke-linecap="round" opacity="0.45"/>
+
+    <ellipse cx="207" cy="192" rx="10" ry="7" fill="#257633" opacity="0.55"/>
+    <ellipse cx="305" cy="192" rx="10" ry="7" fill="#257633" opacity="0.55"/>
+    <circle cx="112" cy="179" r="8" fill="#2c9438" opacity="0.55"/>
+    <circle cx="401" cy="181" r="7" fill="#2c9438" opacity="0.55"/>
+    <circle cx="135" cy="255" r="9" fill="#72bf45" opacity="0.55"/>
+    <circle cx="377" cy="260" r="8" fill="#72bf45" opacity="0.55"/>
+  </g>
+</svg>

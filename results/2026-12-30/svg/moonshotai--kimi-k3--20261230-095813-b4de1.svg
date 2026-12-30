@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 440">
+  <title>Frog with a Habsburg jaw</title>
+  <defs>
+    <clipPath id="bodyClip"><ellipse cx="210" cy="255" rx="115" ry="130"/></clipPath>
+  </defs>
+
+  <!-- feet -->
+  <g fill="#7EC850" stroke="#3E7A26" stroke-width="5" stroke-linecap="round">
+    <ellipse cx="98" cy="402" rx="46" ry="18" transform="rotate(-10 98 402)"/>
+    <circle cx="56" cy="394" r="8"/><circle cx="48" cy="405" r="8"/><circle cx="58" cy="415" r="8"/>
+    <ellipse cx="322" cy="402" rx="46" ry="18" transform="rotate(10 322 402)"/>
+    <circle cx="364" cy="394" r="8"/><circle cx="372" cy="405" r="8"/><circle cx="362" cy="415" r="8"/>
+  </g>
+
+  <!-- body -->
+  <ellipse cx="210" cy="255" rx="115" ry="130" fill="#7EC850" stroke="#3E7A26" stroke-width="5"/>
+
+  <!-- belly -->
+  <g clip-path="url(#bodyClip)">
+    <ellipse cx="210" cy="382" rx="66" ry="36" fill="#DCEFC4"/>
+  </g>
+
+  <!-- speckles -->
+  <g fill="#4E8C2E" opacity="0.35">
+    <circle cx="128" cy="245" r="4"/><circle cx="118" cy="282" r="3.5"/>
+    <circle cx="300" cy="245" r="4"/><circle cx="312" cy="285" r="3.5"/>
+  </g>
+
+  <!-- Habsburg jaw: jutting chin -->
+  <path d="M150,262 C136,312 158,360 210,366 C262,360 284,312 270,262 Q210,284 150,262 Z"
+        fill="#6FBE45" stroke="#3E7A26" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M168,348 Q210,362 252,348" fill="none" stroke="#4E8C2E" stroke-width="4" opacity="0.5" stroke-linecap="round"/>
+  <ellipse cx="182" cy="312" rx="26" ry="18" fill="#8BD45B" opacity="0.55" transform="rotate(-14 182 312)"/>
+
+  <!-- protruding lower lip -->
+  <path d="M144,240 Q210,260 276,240 Q272,278 210,282 Q148,278 144,240 Z"
+        fill="#95DC63" stroke="#3E7A26" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M160,252 Q210,266 260,252" fill="none" stroke="#5DA23A" stroke-width="3" opacity="0.6" stroke-linecap="round"/>
+
+  <!-- mouth corners -->
+  <path d="M128,234 Q136,242 146,241" fill="none" stroke="#3E7A26" stroke-width="5" stroke-linecap="round"/>
+  <path d="M274,241 Q284,242 292,234" fill="none" stroke="#3E7A26" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- little arms hugging the chin -->
+  <path d="M148,318 Q134,352 148,370" fill="none" stroke="#3E7A26" stroke-width="7" stroke-linecap="round"/>
+  <path d="M272,318 Q286,352 272,370" fill="none" stroke="#3E7A26" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#7EC850" stroke="#3E7A26" stroke-width="3">
+    <circle cx="140" cy="370" r="5"/><circle cx="149" cy="374" r="5"/><circle cx="158" cy="370" r="5"/>
+    <circle cx="262" cy="370" r="5"/><circle cx="271" cy="374" r="5"/><circle cx="280" cy="370" r="5"/>
+  </g>
+
+  <!-- eyes -->
+  <circle cx="148" cy="126" r="45" fill="#7EC850" stroke="#3E7A26" stroke-width="5"/>
+  <circle cx="272" cy="126" r="45" fill="#7EC850" stroke="#3E7A26" stroke-width="5"/>
+  <circle cx="148" cy="126" r="30" fill="#FFFFFF" stroke="#3E7A26" stroke-width="4"/>
+  <circle cx="272" cy="126" r="30" fill="#FFFFFF" stroke="#3E7A26" stroke-width="4"/>
+  <circle cx="150" cy="122" r="14" fill="#1E1E1E"/>
+  <circle cx="270" cy="122" r="14" fill="#1E1E1E"/>
+  <circle cx="145" cy="116" r="4.5" fill="#FFFFFF"/>
+  <circle cx="265" cy="116" r="4.5" fill="#FFFFFF"/>
+
+  <!-- nostrils -->
+  <circle cx="192" cy="204" r="3.5" fill="#3E7A26"/>
+  <circle cx="228" cy="204" r="3.5" fill="#3E7A26"/>
+</svg>

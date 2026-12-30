@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Frog with mandibular prognathism</title>
+  <rect width="400" height="400" fill="#dff1f7"/>
+  <ellipse cx="200" cy="360" rx="170" ry="28" fill="#4f9a45"/>
+  <!-- hind legs -->
+  <ellipse cx="90" cy="300" rx="55" ry="45" fill="#5cab3c" stroke="#2e6320" stroke-width="3"/>
+  <ellipse cx="310" cy="300" rx="55" ry="45" fill="#5cab3c" stroke="#2e6320" stroke-width="3"/>
+  <!-- body -->
+  <ellipse cx="200" cy="270" rx="105" ry="85" fill="#6cc24a" stroke="#2e6320" stroke-width="3"/>
+  <ellipse cx="200" cy="295" rx="70" ry="55" fill="#cfe89a"/>
+  <!-- front legs -->
+  <path d="M135 280 Q115 330 125 350 L100 362 Q105 370 125 362 L130 374 Q140 375 143 362 L165 368 Q172 360 155 350 Q160 320 170 300Z" fill="#6cc24a" stroke="#2e6320" stroke-width="3"/>
+  <path d="M265 280 Q285 330 275 350 L300 362 Q295 370 275 362 L270 374 Q260 375 257 362 L235 368 Q228 360 245 350 Q240 320 230 300Z" fill="#6cc24a" stroke="#2e6320" stroke-width="3"/>
+  <!-- eyes bulges -->
+  <circle cx="135" cy="85" r="42" fill="#6cc24a" stroke="#2e6320" stroke-width="3"/>
+  <circle cx="265" cy="85" r="42" fill="#6cc24a" stroke="#2e6320" stroke-width="3"/>
+  <!-- upper head, narrower and recessed -->
+  <path d="M90 160 C85 100 135 90 200 100 C265 90 315 100 310 160 C308 195 265 208 200 208 C135 208 92 195 90 160Z" fill="#6cc24a" stroke="#2e6320" stroke-width="3"/>
+  <circle cx="135" cy="85" r="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <circle cx="265" cy="85" r="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <circle cx="139" cy="88" r="13" fill="#111"/>
+  <circle cx="261" cy="88" r="13" fill="#111"/>
+  <circle cx="144" cy="82" r="4" fill="#fff"/>
+  <circle cx="266" cy="82" r="4" fill="#fff"/>
+  <ellipse cx="185" cy="145" rx="4" ry="6" fill="#2e6320"/>
+  <ellipse cx="215" cy="145" rx="4" ry="6" fill="#2e6320"/>
+  <!-- protruding lower jaw, wider and jutting past upper lip -->
+  <path d="M68 188 Q100 180 130 190 Q200 202 270 190 Q300 180 332 188 C345 250 280 278 200 278 C120 278 55 250 68 188Z" fill="#8fd465" stroke="#2e6320" stroke-width="4"/>
+  <path d="M82 196 Q200 222 318 196" fill="none" stroke="#2e6320" stroke-width="3"/>
+  <!-- lower teeth overlapping upper lip -->
+  <g fill="#fffdf0" stroke="#777" stroke-width="1.5" stroke-linejoin="round">
+    <path d="M112 201 L120 176 L131 204Z"/>
+    <path d="M145 206 L153 190 L163 208Z"/>
+    <path d="M175 209 L182 195 L191 210Z"/>
+    <path d="M209 210 L218 195 L225 209Z"/>
+    <path d="M237 208 L247 190 L255 206Z"/>
+    <path d="M269 204 L280 176 L288 201Z"/>
+  </g>
+  <path d="M170 255 Q200 265 230 255" fill="none" stroke="#5a9c3d" stroke-width="3" stroke-linecap="round"/>
+  <ellipse cx="103" cy="165" rx="12" ry="7" fill="#f59a9a" opacity="0.7"/>
+  <ellipse cx="297" cy="165" rx="12" ry="7" fill="#f59a9a" opacity="0.7"/>
+</svg>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#e8f5e9"/>
+  
+  <!-- Body -->
+  <ellipse cx="200" cy="280" rx="80" ry="70" fill="#4caf50"/>
+  
+  <!-- Left leg -->
+  <ellipse cx="130" cy="310" rx="45" ry="25" fill="#388e3c" transform="rotate(-20, 130, 310)"/>
+  <ellipse cx="100" cy="340" rx="30" ry="12" fill="#2e7d32" transform="rotate(-10, 100, 340)"/>
+  <!-- Left foot -->
+  <ellipse cx="80" cy="350" rx="25" ry="8" fill="#1b5e20" transform="rotate(-30, 80, 350)"/>
+  
+  <!-- Right leg -->
+  <ellipse cx="270" cy="310" rx="45" ry="25" fill="#388e3c" transform="rotate(20, 270, 310)"/>
+  <ellipse cx="300" cy="340" rx="30" ry="12" fill="#2e7d32" transform="rotate(10, 300, 340)"/>
+  <!-- Right foot -->
+  <ellipse cx="320" cy="350" rx="25" ry="8" fill="#1b5e20" transform="rotate(30, 320, 350)"/>
+  
+  <!-- Left arm -->
+  <ellipse cx="135" cy="260" rx="35" ry="15" fill="#43a047" transform="rotate(-40, 135, 260)"/>
+  
+  <!-- Right arm -->
+  <ellipse cx="265" cy="260" rx="35" ry="15" fill="#43a047" transform="rotate(40, 265, 260)"/>
+  
+  <!-- Head -->
+  <ellipse cx="200" cy="200" rx="70" ry="55" fill="#66bb6a"/>
+  
+  <!-- Left eye bump -->
+  <ellipse cx="165" cy="170" rx="28" ry="25" fill="#66bb6a"/>
+  <!-- Left eye white -->
+  <ellipse cx="165" cy="168" rx="20" ry="22" fill="white"/>
+  <!-- Left iris -->
+  <ellipse cx="168" cy="168" rx="12" ry="14" fill="#1b5e20"/>
+  <!-- Left pupil -->
+  <ellipse cx="170" cy="168" rx="6" ry="8" fill="black"/>
+  <!-- Left eye shine -->
+  <circle cx="173" cy="163" r="3" fill="white"/>
+  
+  <!-- Right eye bump -->
+  <ellipse cx="235" cy="170" rx="28" ry="25" fill="#66bb6a"/>
+  <!-- Right eye white -->
+  <ellipse cx="235" cy="168" rx="20" ry="22" fill="white"/>
+  <!-- Right iris -->
+  <ellipse cx="232" cy="168" rx="12" ry="14" fill="#1b5e20"/>
+  <!-- Right pupil -->
+  <ellipse cx="230" cy="168" rx="6" ry="8" fill="black"/>
+  <!-- Right eye shine -->
+  <circle cx="227" cy="163" r="3" fill="white"/>
+  
+  <!-- Nostrils -->
+  <circle cx="188" cy="190" r="3" fill="#2e7d32"/>
+  <circle cx="212" cy="190" r="3" fill="#2e7d32"/>
+  
+  <!-- Normal mouth line -->
+  <path d="M 170 210 Q 200 225 230 210" stroke="#2e7d32" stroke-width="2.5" fill="none"/>
+  
+  <!-- Mandibular prognathism - protruding lower jaw -->
+  <!-- Lower jaw protruding forward significantly -->
+  <path d="M 150 215 Q 145 230 155 235 Q 185 255 200 258 Q 215 255 245 235 Q 255 230 250 215" 
+        fill="#4caf50" stroke="#388e3c" stroke-width="2"/>
+  
+  <!-- Lower jaw teeth showing (prognathic trait) -->
+  <rect x="170" y="233" width="6" height="7" rx="1" fill="white" stroke="#ccc" stroke-width="0.5"/>
+  <rect x="179" y="234" width="6" height="7" rx="1" fill="white" stroke="#ccc" stroke-width="0.5"/>
+  <rect x="188" y="235" width="6" height="7" rx="1" fill="white" stroke="#ccc" stroke-width="0.5"/>
+  <rect x="197" y="235" width="6" height="7" rx="1" fill="white" stroke="#ccc" stroke-width="0.5"/>
+  <rect x="206" y="235" width="6" height="7" rx="1" fill="white" stroke="#ccc" stroke-width="0.5"/>
+  <rect x="215" y="234" width="6" height="7" rx="1" fill="white" stroke="#ccc" stroke-width="0.5"/>
+  <rect x="224" y="233" width="6" height="7" rx="1" fill="white" stroke="#ccc" stroke-width="0.5"/>
+  
+  <!-- Protruding lower lip/mandible over bite -->
+  <ellipse cx="200" cy="240" rx="50" ry="12" fill="#5cb860" stroke="#388e3c" stroke-width="1.5"/>
+  
+  <!-- Underbite lower jaw extended forward -->
+  <path d="M 140 220 Q 135 235 145 242 Q 175 262 200 265 Q 225 262 255 242 Q 265 235 260 220" 
+        fill="#4caf50" fill-opacity="0.6" stroke="#388e3c" stroke-width="1.5"/>
+  
+  <!-- Spots on body -->
+  <circle cx="175" cy="290" r="8" fill="#388e3c" opacity="0.4"/>
+  <circle cx="220" cy="295" r="6" fill="#388e3c" opacity="0.4"/>
+  <circle cx="195" cy="305" r="7" fill="#388e3c" opacity="0.3"/>
+  
+  <!-- Belly highlight -->
+  <ellipse cx="195" cy="275" rx="40" ry="30" fill="#81c784" opacity="0.5"/>
+</svg>

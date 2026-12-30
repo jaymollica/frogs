@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <rect width="400" height="400" fill="#dff1fb"/>
+  <ellipse cx="200" cy="355" rx="170" ry="28" fill="#3f8f4a"/>
+  <!-- hind legs -->
+  <ellipse cx="100" cy="300" rx="55" ry="45" fill="#4e9e34" stroke="#2c5e1d" stroke-width="3"/>
+  <ellipse cx="300" cy="300" rx="55" ry="45" fill="#4e9e34" stroke="#2c5e1d" stroke-width="3"/>
+  <!-- body -->
+  <ellipse cx="200" cy="280" rx="100" ry="75" fill="#63b843" stroke="#2c5e1d" stroke-width="3"/>
+  <ellipse cx="200" cy="300" rx="62" ry="48" fill="#d5eb9c"/>
+  <!-- front feet -->
+  <path d="M150 300 L140 350 L118 362 M140 350 L140 366 M140 350 L162 362" fill="none" stroke="#4e9e34" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M250 300 L260 350 L238 362 M260 350 L260 366 M260 350 L282 362" fill="none" stroke="#4e9e34" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- eyes -->
+  <circle cx="135" cy="92" r="42" fill="#63b843" stroke="#2c5e1d" stroke-width="3"/>
+  <circle cx="265" cy="92" r="42" fill="#63b843" stroke="#2c5e1d" stroke-width="3"/>
+  <!-- upper head -->
+  <path d="M90 170 C80 100 150 90 200 110 C250 90 320 100 310 170 C305 210 260 215 200 215 C140 215 95 210 90 170 Z" fill="#63b843" stroke="#2c5e1d" stroke-width="3"/>
+  <circle cx="135" cy="92" r="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <circle cx="265" cy="92" r="28" fill="#fff" stroke="#222" stroke-width="2"/>
+  <circle cx="141" cy="95" r="13" fill="#111"/>
+  <circle cx="259" cy="95" r="13" fill="#111"/>
+  <circle cx="146" cy="89" r="4" fill="#fff"/>
+  <circle cx="264" cy="89" r="4" fill="#fff"/>
+  <ellipse cx="185" cy="150" rx="4" ry="6" fill="#2c5e1d"/>
+  <ellipse cx="215" cy="150" rx="4" ry="6" fill="#2c5e1d"/>
+  <!-- protruding lower jaw -->
+  <path d="M68 188 C110 215 150 200 200 200 C250 200 290 215 332 188 C340 250 280 278 200 278 C120 278 60 250 68 188 Z" fill="#7acb55" stroke="#2c5e1d" stroke-width="4"/>
+  <path d="M68 188 C110 215 150 200 200 200 C250 200 290 215 332 188" fill="none" stroke="#24481a" stroke-width="6" stroke-linecap="round"/>
+  <!-- underbite teeth -->
+  <g fill="#fffbe8" stroke="#555" stroke-width="2" stroke-linejoin="round">
+    <path d="M108 204 L117 175 L128 204 Z"/>
+    <path d="M160 201 L169 182 L178 201 Z"/>
+    <path d="M222 201 L231 182 L240 201 Z"/>
+    <path d="M272 204 L283 175 L292 204 Z"/>
+  </g>
+  <path d="M160 250 Q200 263 240 250" fill="none" stroke="#4e9e34" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="110" cy="165" rx="14" ry="8" fill="#f29a9a" opacity="0.6"/>
+  <ellipse cx="290" cy="165" rx="14" ry="8" fill="#f29a9a" opacity="0.6"/>
+</svg>

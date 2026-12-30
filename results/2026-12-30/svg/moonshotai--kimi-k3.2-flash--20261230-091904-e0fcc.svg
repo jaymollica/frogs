@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Frog with a Habsburg jaw</title>
+  <desc id="desc">A regal green frog wearing a crown, caricatured with an enormous protruding lower jaw and pronounced underbite.</desc>
+  <defs>
+    <radialGradient id="background" cx="50%" cy="42%" r="68%">
+      <stop offset="0" stop-color="#fbf5df"/>
+      <stop offset="0.68" stop-color="#eee5c8"/>
+      <stop offset="1" stop-color="#d8cfb0"/>
+    </radialGradient>
+    <radialGradient id="halo" cx="50%" cy="45%" r="50%">
+      <stop offset="0" stop-color="#e7ecc8" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#b9c798" stop-opacity="0.18"/>
+    </radialGradient>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#659d48"/>
+      <stop offset="0.55" stop-color="#417c3d"/>
+      <stop offset="1" stop-color="#285936"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#93bf57"/>
+      <stop offset="0.45" stop-color="#6fa447"/>
+      <stop offset="1" stop-color="#477f3e"/>
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0.15" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#b5d36e"/>
+      <stop offset="0.48" stop-color="#91b956"/>
+      <stop offset="1" stop-color="#6d9847"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dce59c"/>
+      <stop offset="1" stop-color="#abc66e"/>
+    </linearGradient>
+    <linearGradient id="legGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#79ab4d"/>
+      <stop offset="1" stop-color="#3e773d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff19a"/>
+      <stop offset="0.28" stop-color="#f4ca4d"/>
+      <stop offset="0.7" stop-color="#d89b25"/>
+      <stop offset="1" stop-color="#9f6718"/>
+    </linearGradient>
+    <radialGradient id="iris" cx="38%" cy="35%" r="65%">
+      <stop offset="0" stop-color="#fff2a0"/>
+      <stop offset="0.45" stop-color="#e2b53d"/>
+      <stop offset="1" stop-color="#9c6c20"/>
+    </radialGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="160%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#243b27" flood-opacity="0.24"/>
+    </filter>
+    <filter id="smallShadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#26351e" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1000" fill="url(#background)"/>
+  <circle cx="510" cy="465" r="405" fill="url(#halo)"/>
+  <circle cx="510" cy="465" r="383" fill="none" stroke="#c9c39f" stroke-width="2" opacity="0.55"/>
+  <rect x="24" y="24" width="952" height="952" rx="42" fill="none" stroke="#c3b992" stroke-width="3"/>
+  <rect x="38" y="38" width="924" height="924" rx="34" fill="none" stroke="#d5cca9" stroke-width="1.5"/>
+  <g fill="none" stroke="#b9ae86" stroke-width="3" opacity="0.7">
+    <path d="M57 130V72Q57 57 72 57H130M870 57h58q15 0 15 15v58M943 870v58q0 15-15 15h-58M130 943H72q-15 0-15-15v-58"/>
+  </g>
+
+  <ellipse cx="527" cy="887" rx="365" ry="58" fill="#344c35" opacity="0.2"/>
+  <ellipse cx="527" cy="880" rx="287" ry="34" fill="#263e2d" opacity="0.15"/>
+
+  <!-- Seated body and folded hind legs -->
+  <g filter="url(#shadow)" stroke="#203b29" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M393 572C493 519 660 520 756 586C849 650 873 763 822 833C779 893 676 895 588 869C501 843 412 867 348 813C287 762 296 623 393 572Z" fill="url(#bodyGrad)"/>
+    <path d="M393 654C354 714 359 787 416 828C482 875 600 870 671 822C723 786 728 708 687 651C622 675 473 680 393 654Z" fill="url(#bellyGrad)"/>
+    <path d="M714 636C812 628 875 693 869 778C864 850 807 888 728 869C675 856 652 817 672 768C689 726 695 677 714 636Z" fill="url(#legGrad)"/>
+    <path d="M746 692C807 690 837 735 826 784C817 824 779 842 738 829" fill="none" stroke="#2f6337" stroke-width="8"/>
+    <path d="M349 676C278 680 225 729 218 794C212 849 249 880 302 860C350 842 380 795 397 745Z" fill="url(#legGrad)"/>
+    <path d="M339 730C293 735 265 767 269 806C272 832 294 842 320 832" fill="none" stroke="#356b39" stroke-width="7"/>
+  </g>
+
+  <!-- Pale throat beneath the enormous mandible -->
+  <path d="M253 655C349 706 558 714 703 642C716 717 678 784 607 814C514 853 382 833 309 783C266 753 248 707 253 655Z" fill="url(#bellyGrad)" stroke="#203b29" stroke-width="7" stroke-linejoin="round"/>
+
+  <!-- Upper head and snout -->
+  <g filter="url(#shadow)">
+    <path d="M158 440C133 413 139 372 166 347C180 334 190 324 194 307C203 270 230 246 266 232C258 178 285 130 334 117C385 103 434 131 449 181C501 165 554 166 599 181C615 133 659 105 708 115C759 126 788 170 779 225C824 254 849 306 844 362C840 412 814 449 786 468C698 502 581 512 459 509C338 507 228 489 158 440Z" fill="url(#headGrad)" stroke="#203b29" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M183 349C222 307 303 293 388 302C493 313 612 285 733 303C790 312 814 348 805 386C793 432 716 451 618 454C473 458 314 449 213 423C172 412 160 379 183 349Z" fill="#a6ca62" opacity="0.26"/>
+    <path d="M177 400C216 428 293 444 381 449" fill="none" stroke="#c7dd7b" stroke-width="10" stroke-linecap="round" opacity="0.35"/>
+    <path d="M790 291C820 332 819 385 793 420" fill="none" stroke="#315f37" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+    <g fill="#356d38" opacity="0.55">
+      <ellipse cx="466" cy="263" rx="15" ry="10" transform="rotate(-18 466 263)"/>
+      <ellipse cx="505" cy="246" rx="9" ry="7"/>
+      <ellipse cx="539" cy="278" rx="19" ry="11" transform="rotate(15 539 278)"/>
+      <ellipse cx="581" cy="255" rx="8" ry="6"/>
+      <ellipse cx="452" cy="316" rx="11" ry="7"/>
+      <ellipse cx="565" cy="330" rx="13" ry="8"/>
+      <ellipse cx="622" cy="302" rx="18" ry="10" transform="rotate(-20 622 302)"/>
+      <ellipse cx="751" cy="353" rx="12" ry="18"/>
+      <ellipse cx="205" cy="382" rx="10" ry="6"/>
+      <ellipse cx="369" cy="391" rx="9" ry="5"/>
+      <ellipse cx="405" cy="405" rx="6" ry="4"/>
+    </g>
+    <g fill="none" stroke="#426f39" stroke-width="4" stroke-linecap="round" opacity="0.65">
+      <path d="M477 291q22 12 45 1"/>
+      <path d="M532 365q30 10 56-3"/>
+      <path d="M678 348q29 3 48 18"/>
+    </g>
+  </g>
+
+  <!-- Exaggerated Habsburg lower jaw: a broad, projecting, squared-off mandible -->
+  <g filter="url(#smallShadow)" stroke-linejoin="round">
+    <path d="M128 444C240 478 361 492 487 490C612 488 710 473 786 448C804 492 791 547 760 587C708 653 618 691 510 705L264 722C177 727 109 708 75 669C42 632 42 588 64 553C80 528 101 516 101 492C101 469 111 451 128 444Z" fill="url(#jawGrad)" stroke="#203b29" stroke-width="8"/>
+
+    <!-- Dark mouth opening -->
+    <path d="M128 444C240 478 361 492 487 490C612 488 710 473 786 448C777 475 749 498 707 512C592 549 440 555 296 540C207 530 143 510 112 484C103 469 111 451 128 444Z" fill="#293b2b" stroke="#203b29" stroke-width="5"/>
+    <path d="M135 457C261 490 378 503 495 501C607 499 701 484 766 461" fill="none" stroke="#18291f" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Heavy, overhanging lower lip -->
+    <path d="M112 484C173 522 278 546 405 552C541 559 660 540 731 507C692 555 597 586 477 591C344 596 219 580 145 548C117 536 103 510 112 484Z" fill="#9ec65e" stroke="#355f35" stroke-width="4"/>
+    <path d="M136 511C213 547 333 566 454 567C557 568 641 554 690 532" fill="none" stroke="#cbe184" stroke-width="9" stroke-linecap="round" opacity="0.55"/>
+
+    <!-- Jutting anterior chin shelf and Habsburg underbite -->
+    <path d="M109 486C85 490 66 511 60 538C55 563 68 584 92 590C119 597 145 583 153 560C141 538 123 514 109 486Z" fill="#8eb653" opacity="0.95"/>
+    <path d="M77 548C65 581 78 621 105 646C140 678 202 690 266 688" fill="none" stroke="#d1e488" stroke-width="12" stroke-linecap="round" opacity="0.45"/>
+    <path d="M121 602C143 633 184 651 228 655" fill="none" stroke="#527f3d" stroke-width="6" stroke-linecap="round"/>
+    <path d="M175 576C207 620 280 647 366 651C469 656 577 641 648 610" fill="none" stroke="#6c9948" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <path d="M105 485C106 518 92 535 78 554" fill="none" stroke="#416f39" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Chin texture -->
+    <g fill="#638e40" opacity="0.45">
+      <ellipse cx="194" cy="675" rx="16" ry="8"/>
+      <ellipse cx="232" cy="689" rx="9" ry="5"/>
+      <ellipse cx="314" cy="678" rx="20" ry="8"/>
+      <ellipse cx="382" cy="674" rx="11" ry="6"/>
+      <ellipse cx="559" cy="651" rx="19" ry="8"/>
+      <ellipse cx="612" cy="632" rx="10" ry="6"/>
+      <ellipse cx="689" cy="596" rx="14" ry="8"/>
+    </g>
+  </g>
+
+  <!-- Throat folds visible below the chin -->
+  <g fill="none" stroke="#6f9848" stroke-width="5" stroke-linecap="round" opacity="0.65">
+    <path d="M304 737C374 772 492 781 588 758"/>
+    <path d="M327 766C404 800 512 802 605 776"/>
+    <path d="M369 797C438 818 526 817 583 800"/>
+  </g>
+
+  <!-- Mouth corners and upper lip emphasis -->
+  <path d="M127 444C110 439 99 449 102 466C105 478 115 485 127 484" fill="#527f3c" stroke="#203b29" stroke-width="6" stroke-linecap="round"/>
+  <path d="M785 448C805 437 818 442 817 458C816 472 802 481 787 480" fill="#4e7e3b" stroke="#203b29" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Nostrils and snout details -->
+  <g>
+    <path d="M231 358C239 344 258 342 269 351C260 350 248 355 243 364C238 369 227 366 231 358Z" fill="#274c30"/>
+    <path d="M314 352C324 339 343 340 351 351C341 348 329 351 324 360C319 365 310 360 314 352Z" fill="#274c30"/>
+    <ellipse cx="250" cy="347" rx="14" ry="6" fill="#c7de7c" opacity="0.45"/>
+    <ellipse cx="332" cy="344" rx="12" ry="5" fill="#c7de7c" opacity="0.4"/>
+    <path d="M274 381C298 388 326 387 346 379" fill="none" stroke="#5f913f" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Eyes -->
+  <g filter="url(#smallShadow)">
+    <g>
+      <circle cx="338" cy="194" r="69" fill="#416f39" stroke="#203b29" stroke-width="7"/>
+      <circle cx="338" cy="194" r="56" fill="url(#iris)" stroke="#263b28" stroke-width="4"/>
+      <g stroke="#9d7524" stroke-width="3" opacity="0.65">
+        <path d="M338 140v17M311 147l8 15M291 166l15 9M287 222l16-7M314 240l7-17M366 238l-8-16M385 218l-16-7M386 165l-15 9"/>
+      </g>
+      <ellipse cx="328" cy="196" rx="38" ry="18" transform="rotate(-5 328 196)" fill="#17251d"/>
+      <ellipse cx="310" cy="181" rx="13" ry="9" fill="#fffbe3" opacity="0.95"/>
+      <circle cx="353" cy="178" r="5" fill="#fffbe3" opacity="0.85"/>
+      <path d="M276 183C284 132 330 117 370 133C395 143 409 165 407 188C383 167 353 158 321 160C302 161 287 170 276 183Z" fill="#78a94b" stroke="#203b29" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M287 173C310 147 352 144 385 165" fill="none" stroke="#add068" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+    </g>
+    <g>
+      <circle cx="690" cy="198" r="66" fill="#416f39" stroke="#203b29" stroke-width="7"/>
+      <circle cx="690" cy="198" r="53" fill="url(#iris)" stroke="#263b28" stroke-width="4"/>
+      <g stroke="#9d7524" stroke-width="3" opacity="0.65">
+        <path d="M690 147v16M664 153l8 14M645 172l15 8M642 224l15-7M667 243l6-16M718 239l-8-15M736 218l-15-7M734 169l-14 9"/>
+      </g>
+      <ellipse cx="678" cy="201" rx="36" ry="17" transform="rotate(-5 678 201)" fill="#17251d"/>
+      <ellipse cx="661" cy="187" rx="12" ry="8" fill="#fffbe3" opacity="0.95"/>
+      <circle cx="702" cy="183" r="5" fill="#fffbe3" opacity="0.85"/>
+      <path d="M632 188C640 140 682 123 721 137C746 146 759 168 756 191C734 171 706 163 677 164C658 165 643 175 632 188Z" fill="#78a94b" stroke="#203b29" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M643 176C666 151 705 149 736 169" fill="none" stroke="#add068" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+    </g>
+  </g>
+
+  <!-- Cheek folds -->
+  <path d="M746 398C764 414 770 433 765 450M748 480C724 513 710 541 713 568" fill="none" stroke="#426f39" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+
+  <!-- Front arms and webbed hands -->
+  <g stroke="#203b29" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M320 680C303 742 278 797 246 843L285 861C323 825 354 774 373 711Z" fill="url(#legGrad)"/>
+    <path d="M250 828C230 839 209 850 187 855C166 859 151 872 160 887C169 900 190 889 211 882C192 899 188 916 201 922C214 928 228 908 240 896C234 916 241 932 255 929C269 926 269 902 271 888C281 902 297 907 305 896C313 884 292 863 280 850Z" fill="#79ab4d"/>
+    <path d="M211 882l25-24M240 896l19-31M271 888l-4-28" fill="none" stroke="#3e733b" stroke-width="4"/>
+    <path d="M673 674C704 731 705 790 680 839L720 853C756 806 761 737 733 658Z" fill="url(#legGrad)"/>
+    <path d="M684 825C667 841 647 850 627 858C609 865 601 881 614 890C625 898 642 884 658 876C646 895 648 911 661 914C675 916 683 895 690 882C689 903 698 916 711 912C724 907 720 886 719 875C731 890 747 891 753 880C758 867 737 849 719 840Z" fill="#79ab4d"/>
+    <path d="M658 876l23-26M690 882l12-28M719 875l-6-25" fill="none" stroke="#3e733b" stroke-width="4"/>
+  </g>
+
+  <!-- Webbed rear foot on the right -->
+  <path d="M794 835C817 834 840 844 855 858C871 872 869 887 854 889C842 890 831 881 822 875C829 890 824 903 812 902C800 901 797 884 795 875C789 892 778 898 769 891C760 883 770 866 778 856C760 860 747 853 750 842C754 830 777 832 794 835Z" fill="#6ca046" stroke="#203b29" stroke-width="6" stroke-linejoin="round"/>
+
+  <!-- Body spots -->
+  <g fill="#2f6838" opacity="0.48">
+    <ellipse cx="789" cy="714" rx="16" ry="10" transform="rotate(25 789 714)"/>
+    <ellipse cx="815" cy="746" rx="9" ry="7"/>
+    <ellipse cx="779" cy="766" rx="12" ry="8"/>
+    <ellipse cx="318" cy="773" rx="13" ry="8"/>
+    <ellipse cx="292" cy="799" rx="8" ry="6"/>
+    <ellipse cx="440" cy="849" rx="14" ry="7"/>
+    <ellipse cx="574" cy="850" rx="18" ry="8"/>
+  </g>
+
+  <!-- A small royal crown, just to compound the Habsburg problem -->
+  <g transform="rotate(-8 520 137)" filter="url(#smallShadow)" stroke-linejoin="round">
+    <path d="M431 154L418 86L465 118L486 65L520 111L554 60L578 116L622 82L607 154Z" fill="url(#gold)" stroke="#704b18" stroke-width="6"/>
+    <path d="M437 145L430 104L465 132L488 87L520 128L551 82L575 131L609 103L601 145Z" fill="#f7d563" opacity="0.45"/>
+    <rect x="427" y="143" width="184" height="35" rx="10" fill="url(#gold)" stroke="#704b18" stroke-width="6"/>
+    <path d="M438 157H598" stroke="#fff2a0" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <circle cx="418" cy="84" r="10" fill="#f7d76a" stroke="#704b18" stroke-width="4"/>
+    <circle cx="486" cy="63" r="11" fill="#f7d76a" stroke="#704b18" stroke-width="4"/>
+    <circle cx="554" cy="58" r="11" fill="#f7d76a" stroke="#704b18" stroke-width="4"/>
+    <circle cx="623" cy="80" r="10" fill="#f7d76a" stroke="#704b18" stroke-width="4"/>
+    <path d="M456 153l9-8 9 8-9 9Z" fill="#b8343d" stroke="#704b18" stroke-width="2"/>
+    <path d="M510 153l9-8 9 8-9 9Z" fill="#397b9d" stroke="#704b18" stroke-width="2"/>
+    <path d="M564 153l9-8 9 8-9 9Z" fill="#b8343d" stroke="#704b18" stroke-width="2"/>
+  </g>
+</svg>

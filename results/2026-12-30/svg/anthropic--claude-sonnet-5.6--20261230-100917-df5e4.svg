@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <title>Frog with mandibular prognathism</title>
+  <rect width="400" height="400" fill="#dff3f7"/>
+  <ellipse cx="200" cy="358" rx="170" ry="26" fill="#3f8f4a"/>
+  <ellipse cx="102" cy="310" rx="58" ry="40" fill="#4c9a3a" stroke="#2c5e22" stroke-width="4"/>
+  <ellipse cx="298" cy="310" rx="58" ry="40" fill="#4c9a3a" stroke="#2c5e22" stroke-width="4"/>
+  <ellipse cx="200" cy="282" rx="96" ry="72" fill="#62b548" stroke="#2c5e22" stroke-width="4"/>
+  <ellipse cx="200" cy="300" rx="60" ry="46" fill="#cde89a"/>
+  <g fill="#62b548" stroke="#2c5e22" stroke-width="4" stroke-linejoin="round">
+    <path d="M135 280 Q125 320 130 345 L105 362 Q115 370 133 360 Q138 374 150 362 Q166 372 171 360 L155 344 Q158 315 165 290"/>
+    <path d="M265 280 Q275 320 270 345 L295 362 Q285 370 267 360 Q262 374 250 362 Q234 372 229 360 L245 344 Q242 315 235 290"/>
+  </g>
+  <circle cx="132" cy="93" r="42" fill="#62b548" stroke="#2c5e22" stroke-width="4"/>
+  <circle cx="268" cy="93" r="42" fill="#62b548" stroke="#2c5e22" stroke-width="4"/>
+  <path d="M80 165 C80 95 140 90 200 100 C260 90 320 95 320 165 C320 215 270 232 200 232 C130 232 80 215 80 165Z" fill="#62b548" stroke="#2c5e22" stroke-width="4"/>
+  <g fill="#fff" stroke="#222" stroke-width="3">
+    <circle cx="132" cy="91" r="28"/>
+    <circle cx="268" cy="91" r="28"/>
+  </g>
+  <circle cx="137" cy="94" r="13" fill="#111"/>
+  <circle cx="263" cy="94" r="13" fill="#111"/>
+  <circle cx="142" cy="88" r="4" fill="#fff"/>
+  <circle cx="268" cy="88" r="4" fill="#fff"/>
+  <ellipse cx="184" cy="138" rx="4" ry="3" fill="#2c5e22"/>
+  <ellipse cx="216" cy="138" rx="4" ry="3" fill="#2c5e22"/>
+  <!-- mouth interior -->
+  <path d="M95 182 Q200 155 305 182 Q200 215 95 182Z" fill="#6e2433"/>
+  <!-- protruding lower jaw, wider and forward of upper lip -->
+  <path d="M62 180 Q75 176 95 190 Q200 210 305 190 Q325 176 338 180 C345 235 290 272 200 272 C110 272 55 235 62 180Z" fill="#79c95a" stroke="#2c5e22" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M75 193 Q200 232 325 193" fill="none" stroke="#b9e59a" stroke-width="8" stroke-linecap="round"/>
+  <!-- upper lip, recessed -->
+  <path d="M95 182 Q200 155 305 182" fill="none" stroke="#2c5e22" stroke-width="5" stroke-linecap="round"/>
+  <!-- underbite teeth -->
+  <g fill="#fffdf0" stroke="#555" stroke-width="2" stroke-linejoin="round">
+    <path d="M112 196 L121 169 L132 201Z"/>
+    <path d="M146 202 L153 186 L163 204Z"/>
+    <path d="M237 204 L247 186 L254 202Z"/>
+    <path d="M268 201 L279 169 L288 196Z"/>
+  </g>
+  <path d="M175 253 Q200 260 225 253" fill="none" stroke="#2c5e22" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#f28c9b" opacity="0.6">
+    <ellipse cx="108" cy="155" rx="15" ry="9"/>
+    <ellipse cx="292" cy="155" rx="15" ry="9"/>
+  </g>
+</svg>

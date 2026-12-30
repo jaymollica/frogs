@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 560" width="640" height="560">
+  <title>Frog with mandibular prognathism</title>
+  <desc>A stylized green frog with a prominently protruding lower jaw.</desc>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#84ce7d"/>
+      <stop offset="0.55" stop-color="#59a965"/>
+      <stop offset="1" stop-color="#3f8d57"/>
+    </linearGradient>
+    <linearGradient id="head" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#8bd383"/>
+      <stop offset="0.6" stop-color="#62b16c"/>
+      <stop offset="1" stop-color="#469b5c"/>
+    </linearGradient>
+    <linearGradient id="jaw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a0dc8b"/>
+      <stop offset="0.6" stop-color="#75bd70"/>
+      <stop offset="1" stop-color="#4e9d60"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f0c8"/>
+      <stop offset="1" stop-color="#dfe5ad"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#fffef0"/>
+      <stop offset="1" stop-color="#eee9bd"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="7" stdDeviation="6" flood-color="#245c3b" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="560" rx="28" fill="#edf6ef"/>
+  <circle cx="320" cy="263" r="206" fill="#e1f0e5"/>
+  <circle cx="320" cy="263" r="206" fill="none" stroke="#d3e8d9" stroke-width="2"/>
+
+  <g fill="none" stroke="#c6dfcd" stroke-width="5" stroke-linecap="round">
+    <path d="M92 139c22-25 57-30 83-13"/>
+    <path d="M465 126c26-17 61-12 83 13"/>
+    <path d="M276 82c18-17 48-18 68 0"/>
+  </g>
+  <g fill="#c9e2d1">
+    <ellipse cx="137" cy="150" rx="10" ry="23" transform="rotate(-42 137 150)"/>
+    <ellipse cx="503" cy="137" rx="10" ry="23" transform="rotate(42 503 137)"/>
+  </g>
+
+  <ellipse cx="320" cy="487" rx="201" ry="25" fill="#285b3d" opacity="0.13"/>
+
+  <g stroke="#245c3b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" filter="url(#shadow)">
+    <!-- Hind legs -->
+    <path d="M231 303c-55-19-106 0-126 40-15 30-9 65 19 85 24 17 59 11 83-8l44-51z" fill="#3f8f57"/>
+    <path d="M111 405c-21 11-38 31-38 47 0 12 13 15 25 6l42-30 18 24c9 12 24 7 20-5l-13-34z" fill="#56a968"/>
+    <path d="M409 303c55-19 106 0 126 40 15 30 9 65-19 85-24 17-59 11-83-8l-44-51z" fill="#3f8f57"/>
+    <path d="M529 405c21 11 38 31 38 47 0 12-13 15-25 6l-42-30-18 24c-9 12-24 7-20-5l13-34z" fill="#56a968"/>
+
+    <!-- Toes -->
+    <g fill="none" stroke="#2c7248" stroke-width="3.5">
+      <path d="M91 441l34-23M111 452l29-24M462 441l34-23"/>
+      <path d="M549 441l-34-23M529 452l-29-24"/>
+    </g>
+
+    <!-- Body -->
+    <path d="M240 229c-42 15-64 68-58 137 5 64 49 116 138 116s133-52 138-116c6-69-16-122-58-137z" fill="url(#body)"/>
+    <ellipse cx="320" cy="407" rx="102" ry="73" fill="url(#belly)" stroke="#c8d59d" stroke-width="3"/>
+
+    <!-- Eye bulges -->
+    <circle cx="246" cy="164" r="61" fill="#70bf72"/>
+    <circle cx="394" cy="164" r="61" fill="#70bf72"/>
+
+    <!-- Head -->
+    <path d="M176 231c-12-49 18-89 76-102 24-5 46 3 68 19 22-16 44-24 68-19 58 13 88 53 76 102 9 30 5 64-17 85-34 23-81 28-127 28s-93-5-127-28c-22-21-26-55-17-85z" fill="url(#head)"/>
+
+    <!-- Eyes -->
+    <ellipse cx="246" cy="163" rx="35" ry="32" fill="url(#eye)" stroke="#2b6542" stroke-width="4"/>
+    <ellipse cx="394" cy="163" rx="35" ry="32" fill="url(#eye)" stroke="#2b6542" stroke-width="4"/>
+    <ellipse cx="255" cy="165" rx="14" ry="21" fill="#172d24"/>
+    <ellipse cx="385" cy="165" rx="14" ry="21" fill="#172d24"/>
+    <circle cx="260" cy="158" r="5" fill="#ffffff"/>
+    <circle cx="390" cy="158" r="5" fill="#ffffff"/>
+    <circle cx="250" cy="174" r="2.5" fill="#ffffff" opacity="0.7"/>
+    <circle cx="380" cy="174" r="2.5" fill="#ffffff" opacity="0.7"/>
+
+    <!-- Nostrils -->
+    <ellipse cx="305" cy="249" rx="6" ry="4.5" fill="#2e6844"/>
+    <ellipse cx="335" cy="249" rx="6" ry="4.5" fill="#2e6844"/>
+
+    <!-- Freckles -->
+    <g fill="#3c8e51" opacity="0.8">
+      <circle cx="211" cy="246" r="5"/>
+      <circle cx="226" cy="266" r="3.5"/>
+      <circle cx="239" cy="236" r="3"/>
+      <circle cx="429" cy="246" r="5"/>
+      <circle cx="414" cy="266" r="3.5"/>
+      <circle cx="401" cy="236" r="3"/>
+    </g>
+
+    <!-- Upper lip crease, partly covered by protruding jaw -->
+    <path d="M211 282q109 39 218 0" fill="none" stroke="#347c4b" stroke-width="5" opacity="0.65"/>
+
+    <!-- Mandibular prognathism: oversized forward-projecting lower jaw -->
+    <path d="M150 286c-8 30 4 82 37 112 39 36 86 50 133 50s94-14 133-50c33-30 45-82 37-112-31 23-92 40-170 40s-139-17-170-40z" fill="url(#jaw)"/>
+    <path d="M162 296c38 24 88 36 158 36s120-12 158-36" fill="none" stroke="#244d34" stroke-width="7"/>
+    <path d="M185 391c35 30 81 43 135 43s100-13 135-43" fill="none" stroke="#a8df98" stroke-width="5" opacity="0.65"/>
+    <path d="M263 395q8 15 0 28M377 395q-8 15 0 28" fill="none" stroke="#3d8953" stroke-width="4" opacity="0.75"/>
+
+    <!-- Forearms and hands -->
+    <path d="M235 324c-34 5-63 31-66 66-2 20 12 36 32 32l35-21 16-51z" fill="url(#head)"/>
+    <path d="M405 324c34 5 63 31 66 66 2 20-12 36-32 32l-35-21-16-51z" fill="url(#head)"/>
+    <path d="M207 409c-17 5-33 17-36 30-2 9 6 14 16 8l28-15 13 15c8 9 20 4 16-6l-10-28z" fill="#65b46d"/>
+    <path d="M433 409c17 5 33 17 36 30 2 9-6 14-16 8l-28-15-13 15c-8 9-20 4-16-6l10-28z" fill="#65b46d"/>
+    <g fill="none" stroke="#2c7248" stroke-width="3">
+      <path d="M187 430l24-14M200 442l20-13M453 430l-24-14M440 442l-20-13"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke="#9fc9ab" stroke-width="4" stroke-linecap="round" opacity="0.7">
+    <path d="M78 496q10-19 20 0M542 496q-10-19-20 0"/>
+    <path d="M300 522q20-16 40 0"/>
+  </g>
+</svg>

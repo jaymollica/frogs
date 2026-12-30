@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" width="600" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cdeff5"/>
+      <stop offset="1" stop-color="#eefbe6"/>
+    </linearGradient>
+    <linearGradient id="skin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7ccb4a"/>
+      <stop offset="1" stop-color="#3f9437"/>
+    </linearGradient>
+    <linearGradient id="jaw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a9dd6c"/>
+      <stop offset="1" stop-color="#e3efa6"/>
+    </linearGradient>
+    <radialGradient id="eye" cx="0.4" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ffe98a"/>
+      <stop offset="1" stop-color="#e8a21c"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="600" height="500" fill="url(#bg)"/>
+  <ellipse cx="290" cy="440" rx="270" ry="42" fill="#5fae5a"/>
+  <ellipse cx="290" cy="433" rx="250" ry="33" fill="#7cc870"/>
+
+  <g stroke="#24591f" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- body -->
+    <path d="M250 175 C160 195 80 290 82 375 C84 425 150 436 240 434 C330 434 385 410 390 335 C392 270 350 190 250 175 Z" fill="url(#skin)"/>
+    <!-- belly -->
+    <path d="M300 300 C265 340 265 405 290 432 C350 428 386 400 389 335 Z" fill="#e3efa6" stroke="none"/>
+
+    <!-- hind leg -->
+    <path d="M205 432 C245 385 225 305 160 302 C90 300 55 365 75 415 C85 438 130 440 205 432 Z" fill="#55a83f"/>
+    <path d="M110 422 C150 408 205 412 240 424 C262 428 268 446 248 446 L228 443 C236 458 214 462 200 448 C194 462 172 460 168 446 L112 444 C94 442 94 428 110 422 Z" fill="#6cbd45"/>
+
+    <!-- front leg -->
+    <path d="M318 320 C308 360 318 395 326 420 C312 430 306 448 326 448 L340 443 C342 460 364 460 368 445 C378 456 402 452 394 438 C388 428 374 424 364 418 C360 390 372 355 370 325 Z" fill="#6cbd45"/>
+
+    <!-- protruding lower jaw -->
+    <path d="M205 238 C215 315 290 352 385 348 C470 346 535 312 540 258 C542 228 518 214 494 224 C478 232 462 246 435 250 C360 258 280 252 205 238 Z" fill="url(#jaw)"/>
+    <!-- mouth interior -->
+    <path d="M250 236 C320 258 420 262 494 226 C470 218 440 214 415 214 Z" fill="#8c2f3c"/>
+
+    <!-- upper head -->
+    <path d="M200 238 C185 175 235 125 305 125 C365 125 425 165 436 205 C440 226 425 236 400 238 C330 246 260 246 200 238 Z" fill="url(#skin)"/>
+
+    <!-- lower lip -->
+    <path d="M300 250 C370 260 445 254 494 224 C518 212 542 228 539 254 C520 268 480 278 430 280" fill="#b9e47c"/>
+
+    <!-- lower teeth -->
+    <path d="M446 245 L453 212 L470 237 Z" fill="#fffdf0" stroke-width="3"/>
+    <path d="M482 231 L494 197 L506 221 Z" fill="#fffdf0" stroke-width="3"/>
+
+    <!-- eye -->
+    <circle cx="300" cy="125" r="45" fill="#6cbd45"/>
+    <circle cx="306" cy="122" r="31" fill="url(#eye)" stroke-width="4"/>
+  </g>
+
+  <ellipse cx="312" cy="123" rx="19" ry="11" fill="#1b1b1b"/>
+  <circle cx="319" cy="117" r="5" fill="#fff"/>
+  <path d="M262 108 C280 88 320 86 344 106" fill="none" stroke="#24591f" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- nostril and jaw creases -->
+  <ellipse cx="408" cy="190" rx="6" ry="4" fill="#24591f" transform="rotate(35 408 190)"/>
+  <g fill="none" stroke="#6f9f45" stroke-width="4" stroke-linecap="round">
+    <path d="M330 322 C390 334 450 324 490 302"/>
+    <path d="M270 290 C290 308 310 316 325 319"/>
+  </g>
+
+  <!-- eardrum and spots -->
+  <circle cx="238" cy="198" r="16" fill="#4a9a3a" stroke="#24591f" stroke-width="3"/>
+  <g fill="#357f2f" opacity="0.7">
+    <ellipse cx="180" cy="245" rx="16" ry="11"/>
+    <ellipse cx="140" cy="285" rx="12" ry="8"/>
+    <ellipse cx="225" cy="285" rx="11" ry="8"/>
+    <ellipse cx="130" cy="350" rx="15" ry="10"/>
+    <ellipse cx="175" cy="370" rx="10" ry="7"/>
+    <ellipse cx="365" cy="165" rx="9" ry="6"/>
+  </g>
+</svg>

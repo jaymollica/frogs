@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <!-- Background -->
+  <rect width="400" height="400" fill="#e8f5e9" rx="20"/>
+
+  <!-- Body -->
+  <ellipse cx="200" cy="280" rx="80" ry="60" fill="#4caf50"/>
+  <ellipse cx="200" cy="280" rx="60" ry="45" fill="#66bb6a"/>
+
+  <!-- Back legs -->
+  <ellipse cx="130" cy="310" rx="45" ry="25" fill="#388e3c" transform="rotate(-20,130,310)"/>
+  <ellipse cx="270" cy="310" rx="45" ry="25" fill="#388e3c" transform="rotate(20,270,310)"/>
+
+  <!-- Back feet -->
+  <ellipse cx="90" cy="325" rx="30" ry="12" fill="#2e7d32" transform="rotate(-15,90,325)"/>
+  <ellipse cx="310" cy="325" rx="30" ry="12" fill="#2e7d32" transform="rotate(15,310,325)"/>
+  <!-- Toes -->
+  <line x1="75" y1="318" x2="65" y2="310" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>
+  <line x1="85" y1="315" x2="80" y2="303" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>
+  <line x1="95" y1="315" x2="98" y2="303" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>
+  <line x1="305" y1="315" x2="302" y2="303" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>
+  <line x1="315" y1="315" x2="320" y2="303" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>
+  <line x1="325" y1="318" x2="335" y2="310" stroke="#2e7d32" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Front legs -->
+  <ellipse cx="160" cy="310" rx="15" ry="35" fill="#4caf50" transform="rotate(15,160,310)"/>
+  <ellipse cx="240" cy="310" rx="15" ry="35" fill="#4caf50" transform="rotate(-15,240,310)"/>
+
+  <!-- Head -->
+  <ellipse cx="200" cy="160" rx="70" ry="55" fill="#66bb6a"/>
+
+  <!-- Eyes (bulging frog eyes) -->
+  <circle cx="160" cy="120" r="28" fill="#66bb6a"/>
+  <circle cx="240" cy="120" r="28" fill="#66bb6a"/>
+  <circle cx="160" cy="120" r="18" fill="white"/>
+  <circle cx="240" cy="120" r="18" fill="white"/>
+  <circle cx="162" cy="117" r="10" fill="#1a1a1a"/>
+  <circle cx="242" cy="117" r="10" fill="#1a1a1a"/>
+  <circle cx="158" cy="114" r="4" fill="white"/>
+  <circle cx="238" cy="114" r="4" fill="white"/>
+
+  <!-- Nostrils -->
+  <circle cx="185" cy="150" r="3" fill="#2e7d32"/>
+  <circle cx="215" cy="150" r="3" fill="#2e7d32"/>
+
+  <!-- Habsburg jaw - prominent protruding lower jaw/chin -->
+  <!-- The Habsburg jaw (mandibular prognathism) -->
+  <path d="M 140 170 Q 135 180 130 195 Q 128 210 140 225 Q 155 240 175 248 Q 190 252 200 255 Q 210 252 225 248 Q 245 240 260 225 Q 272 210 270 195 Q 265 180 260 170" 
+        fill="#5d8a3c" stroke="#4a7a28" stroke-width="2"/>
+
+  <!-- Lower lip/jaw protrusion characteristic of Habsburg jaw -->
+  <path d="M 145 175 Q 140 190 145 205 Q 155 220 175 232 Q 190 238 200 240 Q 210 238 225 232 Q 245 220 255 205 Q 260 190 255 175" 
+        fill="#7cb342" stroke="#558b2f" stroke-width="1.5"/>
+
+  <!-- Chin prominence (the classic Habsburg protruding lower jaw) -->
+  <path d="M 155 195 Q 160 215 175 228 Q 190 236 200 238 Q 210 236 225 228 Q 240 215 245 195" 
+        fill="#8bc34a" stroke="#689f38" stroke-width="1.5"/>
+
+  <!-- Chin highlight/shadows to emphasize protrusion -->
+  <ellipse cx="200" cy="235" rx="20" ry="8" fill="#558b2f" opacity="0.5"/>
+
+  <!-- Mouth line -->
+  <path d="M 148 175 Q 170 168 200 170 Q 230 168 252 175" 
+        fill="none" stroke="#3e6b27" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Whimsical dots on body -->
+  <circle cx="180" cy="270" r="6" fill="#4a8f3c" opacity="0.6"/>
+  <circle cx="220" cy="275" r="5" fill="#4a8f3c" opacity="0.6"/>
+  <circle cx="200" cy="290" r="4" fill="#4a8f3c" opacity="0.6"/>
+  <circle cx="165" cy="285" r="3" fill="#4a8f3c" opacity="0.5"/>
+  <circle cx="235" cy="282" r="4" fill="#4a8f3c" opacity="0.5"/>
+
+  <!-- Crown (Habsburg reference) -->
+  <path d="M 175 140 L 180 110 L 190 125 L 200 105 L 210 125 L 220 110 L 225 140" 
+        fill="#ffd700" stroke="#cc9900" stroke-width="2"/>
+  <rect x="175" y="140" width="50" height="10" rx="3" fill="#ffd700" stroke="#cc9900" stroke-width="1"/>
+  <circle cx="188" cy="120" r="4" fill="#ff4444"/>
+  <circle cx="200" cy="108" r="5" fill="#4444ff"/>
+  <circle cx="212" cy="120" r="4" fill="#ff4444"/>
+</svg>

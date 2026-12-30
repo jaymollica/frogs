@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" width="420" height="300">
+  <title>Frog with mandibular prognathism</title>
+  <ellipse cx="200" cy="278" rx="160" ry="14" fill="#000000" opacity="0.12"/>
+  <ellipse cx="118" cy="216" rx="95" ry="60" fill="#4e9a35" stroke="#2e5c1e" stroke-width="4"/>
+  <circle cx="92" cy="212" r="46" fill="#3f8a2b" stroke="#2e5c1e" stroke-width="4"/>
+  <g fill="#4e9a35" stroke="#2e5c1e" stroke-width="4">
+    <ellipse cx="112" cy="256" rx="50" ry="13"/>
+    <circle cx="163" cy="250" r="9"/>
+    <circle cx="169" cy="260" r="9"/>
+    <circle cx="161" cy="269" r="9"/>
+  </g>
+  <path d="M140 172 C190 176 258 166 318 152 C336 147 352 150 353 161 C354 172 330 184 292 193 C240 205 182 206 152 197 C132 191 128 178 140 172 Z" fill="#8ed05f" stroke="#2e5c1e" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="252" cy="183" rx="60" ry="9" fill="#a9e37c" opacity="0.7"/>
+  <path d="M148 167 L284 153 L288 163 C240 172 192 177 150 174 Z" fill="#431320"/>
+  <path d="M60 185 C38 125 75 55 155 45 C225 38 278 70 292 128 C296 141 296 151 288 152 C243 159 196 163 150 166 C114 169 84 177 60 185 Z" fill="#5cb23c" stroke="#2e5c1e" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="192" cy="60" r="28" fill="#f6c445" stroke="#2e5c1e" stroke-width="4"/>
+  <circle cx="200" cy="56" r="11" fill="#1c1c1c"/>
+  <circle cx="205" cy="51" r="3.5" fill="#ffffff" opacity="0.85"/>
+  <circle cx="258" cy="112" r="4.5" fill="#2e5c1e"/>
+</svg>

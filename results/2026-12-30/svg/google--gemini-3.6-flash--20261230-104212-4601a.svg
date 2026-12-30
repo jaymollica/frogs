@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="100%" height="100%">
+  <defs>
+    <!-- Skin Gradients -->
+    <radialGradient id="bodyGrad" cx="50%" cy="40%" r="60%" fx="30%" fy="30%">
+      <stop offset="0%" stop-color="#86D052" />
+      <stop offset="50%" stop-color="#55A630" />
+      <stop offset="85%" stop-color="#2B7A11" />
+      <stop offset="100%" stop-color="#154D05" />
+    </radialGradient>
+    
+    <radialGradient id="jawGrad" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#AACC45" />
+      <stop offset="60%" stop-color="#649A21" />
+      <stop offset="100%" stop-color="#2B7A11" />
+    </radialGradient>
+
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E9F5AA" />
+      <stop offset="100%" stop-color="#B8DC6F" />
+    </linearGradient>
+
+    <radialGradient id="eyeGrad" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#FFEA00" />
+      <stop offset="70%" stop-color="#FF8F00" />
+      <stop offset="100%" stop-color="#C62828" />
+    </radialGradient>
+
+    <radialGradient id="shadowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="rgba(0,0,0,0.4)" />
+      <stop offset="100%" stop-color="rgba(0,0,0,0)" />
+    </radialGradient>
+
+    <!-- Drop Shadow Filter for Depth -->
+    <filter id="dropShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-color="#0A2D02" flood-opacity="0.4"/>
+    </filter>
+
+    <filter id="innerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feComponentTransfer in="SourceAlpha">
+        <feFuncA type="linear" slope="0.7"/>
+      </feComponentTransfer>
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feOffset dx="0" dy="4"/>
+      <feComposite operator="out" in2="SourceAlpha" result="inverse"/>
+      <feFlood flood-color="black" result="color"/>
+      <feComposite operator="in" in2="inverse" result="shadow"/>
+      <feComposite operator="over" in2="SourceGraphic"/>
+    </filter>
+  </defs>
+
+  <!-- Ground Shadow -->
+  <ellipse cx="320" cy="490" rx="210" ry="45" fill="url(#shadowGrad)" />
+
+  <!-- BACK RIGHT LEG -->
+  <g id="back-right-leg">
+    <path d="M 380 360 C 450 330, 500 380, 470 440 C 450 480, 390 480, 370 450" 
+          fill="#387C17" stroke="#154D05" stroke-width="4" stroke-linejoin="round"/>
+    <!-- Foot -->
+    <path d="M 450 460 L 520 470 M 455 465 L 510 490 M 450 460 L 480 500" 
+          stroke="#387C17" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- BACK LEFT LEG (Foreground Side) -->
+  <g id="back-left-leg" filter="url(#dropShadow)">
+    <path d="M 280 380 C 230 350, 160 380, 180 440 C 190 470, 230 480, 260 460" 
+          fill="url(#bodyGrad)" stroke="#154D05" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M 200 450 L 130 475 M 195 455 L 145 495 M 205 460 L 170 510" 
+          stroke="#55A630" stroke-width="10" stroke-linecap="round"/>
+    <path d="M 200 450 L 130 475 M 195 455 L 145 495 M 205 460 L 170 510" 
+          stroke="#154D05" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- MAIN BODY -->
+  <path id="body" d="M 230 280 C 220 340, 250 440, 330 450 C 410 460, 460 400, 440 330 C 420 270, 340 240, 280 250 Z" 
+        fill="url(#bodyGrad)" stroke="#154D05" stroke-width="4" filter="url(#dropShadow)"/>
+
+  <!-- BELLY -->
+  <path id="belly" d="M 250 310 C 240 360, 270 435, 330 440 C 390 445, 420 390, 400 340 C 360 310, 290 290, 250 310 Z" 
+        fill="url(#bellyGrad)" opacity="0.9"/>
+
+  <!-- FRONT RIGHT LEG -->
+  <g id="front-right-leg">
+    <path d="M 390 340 L 420 440 L 400 450" 
+          fill="none" stroke="#2B7A11" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 420 440 L 450 460 M 420 440 L 430 470 M 420 440 L 405 470" 
+          stroke="#2B7A11" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- FRONT LEFT LEG -->
+  <g id="front-left-leg" filter="url(#dropShadow)">
+    <path d="M 310 350 L 315 450 L 295 460" 
+          fill="none" stroke="#55A630" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 310 350 L 315 450 L 295 460" 
+          fill="none" stroke="#154D05" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- Webbed Toes -->
+    <path d="M 315 450 L 335 475 M 315 450 L 310 485 M 315 450 L 285 480" 
+          stroke="#55A630" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 315 450 L 335 475 M 315 450 L 310 485 M 315 450 L 285 480" 
+          stroke="#154D05" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- SPOTS / WARTS ON BACK -->
+  <g id="spots" fill="#1C5E07" opacity="0.6">
+    <ellipse cx="370" cy="290" rx="12" ry="7" transform="rotate(-20 370 290)"/>
+    <ellipse cx="400" cy="320" rx="8" ry="15" transform="rotate(15 400 320)"/>
+    <ellipse cx="350" cy="330" rx="10" ry="6" />
+    <ellipse cx="420" cy="360" rx="7" ry="10" transform="rotate(-30 420 360)"/>
+    <ellipse cx="300" cy="280" rx="8" ry="5" transform="rotate(10 300 280)"/>
+  </g>
+
+  <!-- HEAD STRUCTURE -->
+
+  <!-- RIGHT EYE (Background) -->
+  <g id="right-eye">
+    <circle cx="320" cy="140" r="30" fill="url(#bodyGrad)" stroke="#154D05" stroke-width="3"/>
+    <circle cx="315" cy="140" r="20" fill="url(#eyeGrad)"/>
+    <ellipse cx="315" cy="140" rx="14" ry="4" fill="#0D0000" transform="rotate(-10 315 140)"/>
+    <circle cx="310" cy="132" r="3" fill="#FFFFFF" opacity="0.8"/>
+  </g>
+
+  <!-- UPPER HEAD & RECEDED UPPER JAW -->
+  <!-- The upper snout stops significantly short (around x=210), creating the underbite base -->
+  <path id="upper-head" d="M 340 200 C 330 160, 260 150, 230 180 C 210 200, 200 220, 215 235 C 225 245, 250 245, 280 240 C 320 235, 350 250, 360 270 Z" 
+        fill="url(#bodyGrad)" stroke="#154D05" stroke-width="4" filter="url(#dropShadow)"/>
+
+  <!-- Nostril -->
+  <ellipse cx="222" cy="222" rx="3" ry="1.5" fill="#0A2D02" transform="rotate(-20 222 222)"/>
+
+  <!-- LEFT EYE (Foreground) -->
+  <g id="left-eye" filter="url(#dropShadow)">
+    <circle cx="255" cy="165" r="38" fill="url(#bodyGrad)" stroke="#154D05" stroke-width="4"/>
+    <circle cx="248" cy="165" r="26" fill="url(#eyeGrad)"/>
+    <!-- Iris details -->
+    <ellipse cx="248" cy="165" rx="18" ry="5" fill="#0D0000" transform="rotate(-15 248 165)"/>
+    <!-- Highlights -->
+    <circle cx="240" cy="153" r="5" fill="#FFFFFF" opacity="0.9"/>
+    <circle cx="230" cy="165" r="2" fill="#FFFFFF" opacity="0.6"/>
+    <!-- Eyelid fold -->
+    <path d="M 220 150 C 235 130, 275 135, 290 155" fill="none" stroke="#154D05" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- MOUTH CAVITY (Dark space inside underbite) -->
+  <path d="M 205 235 C 180 240, 145 250, 135 260 C 150 268, 180 270, 220 265 C 250 260, 270 255, 280 250 C 250 240, 220 235, 205 235 Z" 
+        fill="#2A0808" />
+
+  <!-- TONGUE TIP VISIBLE -->
+  <path d="M 170 258 C 180 252, 200 252, 210 258 C 195 264, 180 264, 170 258 Z" fill="#D81B60" opacity="0.8"/>
+
+  <!-- EXAGGERATED PROTRUDING LOWER JAW (MANDIBULAR PROGNATHISM) -->
+  <!-- This path extends far forward to x=115, completely overshadowing the upper jaw at x=215 -->
+  <g id="prognathic-jaw" filter="url(#dropShadow)">
+    <!-- Main Jaw Mass -->
+    <path d="M 285 245 
+             C 240 245, 170 240, 125 250 
+             C 105 255, 100 270, 115 285 
+             C 135 305, 175 325, 235 325 
+             C 285 325, 310 300, 335 280 
+             C 310 260, 295 245, 285 245 Z" 
+          fill="url(#jawGrad)" stroke="#154D05" stroke-width="4.5" stroke-linejoin="round"/>
+
+    <!-- Lower Lip Highlight / Rim -->
+    <path d="M 280 248 
+             C 235 248, 165 243, 123 253 
+             C 112 256, 110 265, 120 273 
+             C 140 288, 180 300, 230 300" 
+          fill="none" stroke="#B8DC6F" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Chin Contour & Heavy Mental Protuberance (Bulldog Chin) -->
+    <path d="M 115 285 C 130 300, 155 315, 195 320" 
+          fill="none" stroke="#154D05" stroke-width="3" stroke-linecap="round" opacity="0.7"/>
+    
+    <path d="M 135 275 C 145 285, 165 295, 190 295" 
+          fill="none" stroke="#2B7A11" stroke-width="4" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- PROTRUDING BOTTOM TEETH / FANGS (Highlighting the underbite) -->
+    <!-- Tooth 1 -->
+    <path d="M 135 253 L 140 240 L 147 252 Z" fill="#FFFDE7" stroke="#9E9D24" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Tooth 2 -->
+    <path d="M 155 248 L 162 233 L 169 247 Z" fill="#FFFDE7" stroke="#9E9D24" stroke-width="1.5" stroke-linejoin="round"/>
+    <!-- Tooth 3 (Smaller) -->
+    <path d="M 180 246 L 184 236 L 189 246 Z" fill="#FFFDE7" stroke="#9E9D24" stroke-width="1.5" stroke-linejoin="round"/>
+
+    <!-- Skin folds / Wrinkles from thrust-out jaw -->
+    <path d="M 245 280 C 230 295, 220 310, 225 320" fill="none" stroke="#154D05" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 270 270 C 260 285, 250 300, 255 315" fill="none" stroke="#154D05" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  </g>
+
+  <!-- CHEEK / TYMPANUM (Ear Drum Circle) -->
+  <circle cx="315" cy="225" r="16" fill="#55A630" stroke="#154D05" stroke-width="2.5" opacity="0.9"/>
+  <circle cx="315" cy="225" r="10" fill="#2B7A11" opacity="0.5"/>
+
+  <!-- DETAILS: Drool / Drool String (Enhancing the prognathic posture aesthetic) -->
+  <path d="M 140 260 C 138 275, 145 285, 143 295" fill="none" stroke="#E0F7FA" stroke-width="2" opacity="0.7" stroke-linecap="round"/>
+  <circle cx="143" cy="297" r="2.5" fill="#E0F7FA" opacity="0.8"/>
+
+  <!-- HIGHLIGHTS ON NOSE & JAW TIP -->
+  <ellipse cx="122" cy="263" rx="4" ry="7" fill="#FFFFFF" opacity="0.4" transform="rotate(-20 122 263)"/>
+  <ellipse cx="225" cy="195" rx="6" ry="3" fill="#FFFFFF" opacity="0.3" transform="rotate(15 225 195)"/>
+
+</svg>

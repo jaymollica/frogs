@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <ellipse cx="195" cy="303" rx="145" ry="12" fill="#1a4d0f" opacity="0.12"/>
+  <path d="M80 280 C60 240 72 185 115 155 C150 132 195 125 230 132 C256 137 274 148 282 162 C296 168 308 178 311 192 C314 206 306 218 290 224 C262 233 225 233 202 227 C172 247 150 268 128 281 C108 291 88 289 80 280 Z" fill="#7bc043" stroke="#3e7a24" stroke-width="4" stroke-linejoin="round"/>
+  <circle cx="140" cy="156" r="7" fill="#4f942f" opacity="0.5"/>
+  <circle cx="108" cy="182" r="5.5" fill="#4f942f" opacity="0.5"/>
+  <circle cx="172" cy="144" r="5" fill="#4f942f" opacity="0.5"/>
+  <circle cx="150" cy="196" r="4.5" fill="#4f942f" opacity="0.5"/>
+  <path d="M172 173 C210 168 250 165 283 162 C296 168 308 178 311 192 C314 206 306 218 290 224 C262 233 225 233 202 227 C188 214 176 194 172 173 Z" fill="#c9ecab"/>
+  <path d="M172 173 C210 168 250 165 283 162" fill="none" stroke="#2f5c1a" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M264 171 L270 155 L278 169 Z" fill="#ffffff" stroke="#3e7a24" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M289 176 L296 158 L305 174 Z" fill="#ffffff" stroke="#3e7a24" stroke-width="2.5" stroke-linejoin="round"/>
+  <ellipse cx="266" cy="149" rx="3.5" ry="2.5" fill="#2f5c1a"/>
+  <circle cx="158" cy="178" r="10" fill="none" stroke="#3e7a24" stroke-width="2.5" opacity="0.6"/>
+  <circle cx="200" cy="118" r="26" fill="#7bc043" stroke="#3e7a24" stroke-width="4"/>
+  <circle cx="200" cy="118" r="18" fill="#ffffff" stroke="#3e7a24" stroke-width="3"/>
+  <circle cx="206" cy="120" r="8.5" fill="#222222"/>
+  <circle cx="209" cy="116" r="3" fill="#ffffff"/>
+  <path d="M226 232 C216 254 212 274 214 294 L236 294 C234 274 238 254 248 238 Z" fill="#5da233" stroke="#3e7a24" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M214 293 L200 303 M225 294 L220 307 M234 294 L240 305" stroke="#3e7a24" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <path d="M84 278 C56 268 46 236 62 212 C76 192 108 188 130 206 C112 226 106 252 116 280 Z" fill="#5da233" stroke="#3e7a24" stroke-width="4" stroke-linejoin="round"/>
+  <ellipse cx="152" cy="293" rx="50" ry="9" fill="#5da233" stroke="#3e7a24" stroke-width="4"/>
+</svg>

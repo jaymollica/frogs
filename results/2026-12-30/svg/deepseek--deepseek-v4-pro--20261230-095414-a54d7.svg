@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <!-- Gradients for Frog Body -->
+    <linearGradient id="bodyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#81C784" />
+      <stop offset="100%" stop-color="#2E7D32" />
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#AED581" />
+      <stop offset="100%" stop-color="#7CB342" />
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F1F8E9" />
+      <stop offset="100%" stop-color="#AED581" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Water Ripples -->
+  <rect width="500" height="500" fill="#E8F5E9" />
+  <ellipse cx="250" cy="450" rx="180" ry="40" fill="none" stroke="#81C784" stroke-width="2" stroke-dasharray="8 8" />
+  <ellipse cx="250" cy="460" rx="140" ry="30" fill="none" stroke="#81C784" stroke-width="2" stroke-dasharray="5 5" />
+
+  <!-- Lily Pad -->
+  <g transform="translate(0, 5)">
+    <path d="M 280 440 C 380 440, 420 480, 370 490 C 320 500, 200 500, 160 490 C 110 480, 140 440, 280 440 Z" fill="#4CAF50" stroke="#2E7D32" stroke-width="4" />
+    <line x1="280" y1="440" x2="370" y2="490" stroke="#2E7D32" stroke-width="4" stroke-linecap="round" />
+    <!-- Lily pad veins -->
+    <line x1="280" y1="440" x2="180" y2="470" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+    <line x1="280" y1="440" x2="250" y2="485" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+    <line x1="280" y1="440" x2="220" y2="480" stroke="#2E7D32" stroke-width="2" stroke-linecap="round" opacity="0.5" />
+  </g>
+
+  <!-- Frog Shadow -->
+  <ellipse cx="250" cy="450" rx="90" ry="15" fill="rgba(0,0,0,0.15)" />
+
+  <!-- Hind Leg -->
+  <g>
+    <!-- Thigh -->
+    <path d="M 260 410 C 300 440, 350 430, 370 400 C 380 380, 360 370, 340 380 C 320 390, 310 420, 260 410 Z" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="4" stroke-linejoin="round" />
+    <!-- Calf -->
+    <path d="M 370 400 L 400 370 L 410 390 Z" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="4" stroke-linejoin="round" />
+    <!-- Foot/Toes -->
+    <path d="M 400 370 C 420 360, 430 370, 420 380" stroke="#1B5E20" stroke-width="5" fill="transparent" stroke-linecap="round" />
+    <path d="M 405 375 C 425 375, 435 385, 425 395" stroke="#1B5E20" stroke-width="5" fill="transparent" stroke-linecap="round" />
+    <path d="M 405 385 C 420 395, 425 405, 415 410" stroke="#1B5E20" stroke-width="5" fill="transparent" stroke-linecap="round" />
+    <!-- Toe pads -->
+    <circle cx="420" cy="380" r="4" fill="#AED581" />
+    <circle cx="425" cy="395" r="4" fill="#AED581" />
+    <circle cx="415" cy="410" r="4" fill="#AED581" />
+  </g>
+
+  <!-- Body -->
+  <ellipse cx="270" cy="350" rx="100" ry="80" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="4" />
+  
+  <!-- Belly -->
+  <ellipse cx="290" cy="365" rx="60" ry="45" fill="url(#bellyGrad)" />
+
+  <!-- Body Spots -->
+  <circle cx="230" cy="320" r="10" fill="#1B5E20" opacity="0.4" />
+  <circle cx="290" cy="310" r="8" fill="#1B5E20" opacity="0.4" />
+  <circle cx="330" cy="350" r="12" fill="#1B5E20" opacity="0.4" />
+  <circle cx="350" cy="380" r="6" fill="#1B5E20" opacity="0.4" />
+  <circle cx="280" cy="390" r="7" fill="#1B5E20" opacity="0.4" />
+  <circle cx="240" cy="370" r="5" fill="#1B5E20" opacity="0.4" />
+
+  <!-- Front Leg -->
+  <g>
+    <path d="M 190 330 Q 180 380 190 420" stroke="#1B5E20" stroke-width="16" fill="transparent" stroke-linecap="round" />
+    <path d="M 190 330 Q 180 380 190 420" stroke="url(#bodyGrad)" stroke-width="12" fill="transparent" stroke-linecap="round" />
+    <!-- Hand/Fingers -->
+    <path d="M 190 420 L 170 430 M 190 420 L 165 425 M 190 420 L 175 440" stroke="#1B5E20" stroke-width="5" fill="transparent" stroke-linecap="round" />
+    <circle cx="170" cy="430" r="4" fill="#AED581" />
+    <circle cx="165" cy="425" r="4" fill="#AED581" />
+    <circle cx="175" cy="440" r="4" fill="#AED581" />
+  </g>
+
+  <!-- Neck / Chest Connection -->
+  <path d="M 180 270 Q 220 330 250 320 L 240 350 Q 190 320 160 260 Z" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="4" stroke-linejoin="round" />
+
+  <!-- Head -->
+  <ellipse cx="180" cy="220" rx="65" ry="55" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="4" />
+
+  <!-- Eye Base -->
+  <circle cx="150" cy="160" r="28" fill="url(#bodyGrad)" stroke="#1B5E20" stroke-width="4" />
+  
+  <!-- Eye White -->
+  <circle cx="145" cy="155" r="20" fill="#FFFFFF" />
+  
+  <!-- Pupil -->
+  <ellipse cx="138" cy="155" rx="9" ry="13" fill="#1B1B1B" />
+  
+  <!-- Eye Highlights -->
+  <circle cx="135" cy="150" r="4" fill="white" />
+  
+  <!-- Eyelid -->
+  <path d="M 120 155 Q 145 130 170 155" stroke="#1B5E20" stroke-width="6" fill="transparent" stroke-linecap="round" />
+
+  <!-- Nostril -->
+  <circle cx="195" cy="195" r="4" fill="#1B5E20" />
+
+  <!-- Head Spots -->
+  <circle cx="210" cy="185" r="6" fill="#1B5E20" opacity="0.4" />
+  <circle cx="225" cy="205" r="5" fill="#1B5E20" opacity="0.4" />
+  <circle cx="160" cy="195" r="4" fill="#1B5E20" opacity="0.4" />
+
+  <!-- Highlight on Head -->
+  <path d="M 150 180 Q 180 160 210 180" stroke="rgba(255,255,255,0.4)" stroke-width="6" fill="transparent" stroke-linecap="round" />
+
+  <!-- ================= HABSBURG JAW ================= -->
+  <g>
+    <!-- Jaw Shadow (for depth) -->
+    <path d="M 140 230 C 100 240, 90 290, 150 290 C 190 290, 220 260, 230 230 Q 185 255 140 230 Z" fill="rgba(0,0,0,0.15)" transform="translate(4, 6)" />
+    
+    <!-- Massive Protruding Lower Jaw / Underbite -->
+    <path d="M 140 230 C 100 240, 90 290, 150 290 C 190 290, 220 260, 230 230 Q 185 255 140 230 Z" fill="url(#jawGrad)" stroke="#33691E" stroke-width="4" stroke-linejoin="round" />
+    
+    <!-- Upper Lip Line (Receding jaw structure) -->
+    <path d="M 140 230 Q 185 240 230 230" stroke="#1B5E20" stroke-width="5" fill="transparent" stroke-linecap="round" />
+    
+    <!-- Shadow under the upper lip (to show overlap) -->
+    <path d="M 145 230 Q 185 245 225 230 Q 185 255 145 230 Z" fill="rgba(0,0,0,0.25)" />
+    
+    <!-- Labiomental Groove (Chin Crease) -->
+    <path d="M 130 270 Q 155 285 175 275" stroke="#33691E" stroke-width="3" fill="transparent" stroke-linecap="round" />
+    
+    <!-- Protruding Chin Button -->
+    <ellipse cx="140" cy="280" rx="9" ry="13" fill="#8BC34A" stroke="#33691E" stroke-width="2.5" transform="rotate(-15 140 280)" />
+    
+    <!-- Chin Highlight -->
+    <path d="M 115 265 C 105 270, 105 285, 125 290" stroke="rgba(255,255,255,0.4)" stroke-width="5" fill="transparent" stroke-linecap="round" />
+    
+    <!-- Lower Jaw Warts/Texture -->
+    <circle cx="120" cy="260" r="3" fill="#33691E" opacity="0.6" />
+    <circle cx="135" cy="250" r="2.5" fill="#33691E" opacity="0.6" />
+    <circle cx="160" cy="285" r="3.5" fill="#33691E" opacity="0.6" />
+    <circle cx="200" cy="260" r="2" fill="#33691E" opacity="0.6" />
+    <circle cx="210" cy="245" r="2.5" fill="#33691E" opacity="0.6" />
+  </g>
+
+</svg>

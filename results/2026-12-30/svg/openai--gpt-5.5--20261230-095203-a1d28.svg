@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="A cartoon frog with a pronounced Habsburg jaw">
+  <defs>
+    <radialGradient id="skin" cx="38%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8be05d"/>
+      <stop offset="65%" stop-color="#46b847"/>
+      <stop offset="100%" stop-color="#23883b"/>
+    </radialGradient>
+    <linearGradient id="jaw" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7fd856"/>
+      <stop offset="100%" stop-color="#2f9b3f"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#174d24" flood-opacity=".28"/>
+    </filter>
+  </defs>
+
+  <ellipse cx="256" cy="286" rx="182" ry="155" fill="url(#skin)" filter="url(#shadow)"/>
+  <ellipse cx="144" cy="400" rx="83" ry="38" fill="#2d9a3b" transform="rotate(-12 144 400)"/>
+  <ellipse cx="368" cy="400" rx="83" ry="38" fill="#2d9a3b" transform="rotate(12 368 400)"/>
+  <ellipse cx="161" cy="389" rx="52" ry="22" fill="#73cf4e" opacity=".55"/>
+  <ellipse cx="351" cy="389" rx="52" ry="22" fill="#73cf4e" opacity=".55"/>
+
+  <circle cx="176" cy="137" r="60" fill="#4cbd48"/>
+  <circle cx="336" cy="137" r="60" fill="#4cbd48"/>
+  <circle cx="176" cy="137" r="42" fill="#f2ffe8"/>
+  <circle cx="336" cy="137" r="42" fill="#f2ffe8"/>
+  <circle cx="187" cy="145" r="17" fill="#151515"/>
+  <circle cx="325" cy="145" r="17" fill="#151515"/>
+  <circle cx="193" cy="137" r="6" fill="#fff"/>
+  <circle cx="331" cy="137" r="6" fill="#fff"/>
+
+  <path d="M93 246
+           C92 168 163 115 256 115
+           C349 115 420 168 419 246
+           C418 317 356 364 256 364
+           C156 364 94 317 93 246Z"
+        fill="url(#skin)"/>
+
+  <path d="M124 262
+           C150 317 204 344 256 344
+           C308 344 362 317 388 262
+           C376 355 326 415 256 415
+           C186 415 136 355 124 262Z"
+        fill="#b6e875" opacity=".38"/>
+
+  <path d="M151 272
+           C185 247 221 240 256 242
+           C291 240 327 247 361 272"
+        fill="none" stroke="#155823" stroke-width="9" stroke-linecap="round"/>
+
+  <path d="M147 286
+           C182 310 223 321 256 321
+           C289 321 330 310 365 286"
+        fill="none" stroke="#0e3f1a" stroke-width="5" stroke-linecap="round" opacity=".65"/>
+
+  <path d="M148 283
+           C172 325 211 346 256 346
+           C301 346 340 325 364 283
+           C367 309 370 339 361 369
+           C348 414 307 438 256 438
+           C205 438 164 414 151 369
+           C142 339 145 309 148 283Z"
+        fill="url(#jaw)" stroke="#1d742f" stroke-width="6"/>
+
+  <path d="M174 321
+           C197 352 222 365 256 365
+           C290 365 315 352 338 321
+           C337 373 306 404 256 404
+           C206 404 175 373 174 321Z"
+        fill="#9fda63" opacity=".48"/>
+
+  <path d="M172 290
+           C192 315 222 329 256 329
+           C290 329 320 315 340 290"
+        fill="none" stroke="#0b3615" stroke-width="8" stroke-linecap="round"/>
+
+  <path d="M195 292 L210 323 L225 292 Z" fill="#fff7df" stroke="#744d2d" stroke-width="2"/>
+  <path d="M287 292 L302 323 L317 292 Z" fill="#fff7df" stroke="#744d2d" stroke-width="2"/>
+
+  <ellipse cx="206" cy="229" rx="9" ry="6" fill="#195f28"/>
+  <ellipse cx="306" cy="229" rx="9" ry="6" fill="#195f28"/>
+
+  <circle cx="116" cy="231" r="12" fill="#267c36" opacity=".45"/>
+  <circle cx="395" cy="231" r="12" fill="#267c36" opacity=".45"/>
+  <circle cx="132" cy="196" r="8" fill="#267c36" opacity=".38"/>
+  <circle cx="380" cy="196" r="8" fill="#267c36" opacity=".38"/>
+  <circle cx="227" cy="190" r="7" fill="#267c36" opacity=".35"/>
+  <circle cx="286" cy="190" r="7" fill="#267c36" opacity=".35"/>
+  <circle cx="221" cy="378" r="9" fill="#247e35" opacity=".35"/>
+  <circle cx="294" cy="378" r="9" fill="#247e35" opacity=".35"/>
+
+  <path d="M109 423 C83 438 62 437 43 419" fill="none" stroke="#278c36" stroke-width="20" stroke-linecap="round"/>
+  <path d="M403 423 C429 438 450 437 469 419" fill="none" stroke="#278c36" stroke-width="20" stroke-linecap="round"/>
+  <circle cx="42" cy="418" r="12" fill="#65c848"/>
+  <circle cx="66" cy="430" r="12" fill="#65c848"/>
+  <circle cx="447" cy="430" r="12" fill="#65c848"/>
+  <circle cx="470" cy="418" r="12" fill="#65c848"/>
+</svg>

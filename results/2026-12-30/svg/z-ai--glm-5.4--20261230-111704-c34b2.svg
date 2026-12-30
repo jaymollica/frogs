@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 320" width="420" height="320">
+  <rect width="420" height="320" rx="16" fill="#e8f6ff"/>
+  <ellipse cx="210" cy="288" rx="160" ry="18" fill="#000000" opacity="0.12"/>
+  <path d="M 85 160 C 88 108, 135 70, 200 68 C 268 66, 332 108, 338 178 C 343 238, 296 268, 218 268 L 132 268 C 106 268, 90 240, 87 205 C 86 190, 84 172, 85 160 Z" fill="#5cb838" stroke="#2d6b1f" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 318 178 C 275 165, 238 192, 236 232 C 234 270, 275 290, 322 282 C 352 276, 366 250, 362 220 C 359 196, 344 185, 318 178 Z" fill="#4cae34" stroke="#2d6b1f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M 330 276 L 372 282 M 330 276 L 368 298 M 330 276 L 350 302" stroke="#3e8f2a" stroke-width="11" stroke-linecap="round" fill="none"/>
+  <circle cx="265" cy="115" r="5" fill="#3e8f2a"/>
+  <circle cx="300" cy="150" r="4.5" fill="#3e8f2a"/>
+  <circle cx="240" cy="130" r="4" fill="#3e8f2a"/>
+  <circle cx="320" cy="192" r="4" fill="#3e8f2a"/>
+  <circle cx="252" cy="84" r="24" fill="#5cb838" stroke="#2d6b1f" stroke-width="4"/>
+  <circle cx="249" cy="82" r="12" fill="#ffffff"/>
+  <circle cx="247" cy="82" r="6" fill="#1b1b1b"/>
+  <circle cx="186" cy="88" r="33" fill="#5cb838" stroke="#2d6b1f" stroke-width="4"/>
+  <circle cx="182" cy="80" r="17" fill="#ffffff"/>
+  <circle cx="179" cy="80" r="8" fill="#1b1b1b"/>
+  <circle cx="183" cy="75" r="3.5" fill="#ffffff"/>
+  <circle cx="110" cy="145" r="4" fill="#2d6b1f"/>
+  <path d="M 205 195 C 180 182, 130 176, 95 178 C 65 180, 42 190, 40 210 C 38 232, 60 252, 100 258 C 145 264, 190 258, 210 240 C 222 228, 224 210, 205 195 Z" fill="#c7e878" stroke="#2d6b1f" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="95" cy="225" rx="28" ry="13" fill="#e4f7b8" opacity="0.8"/>
+  <path d="M 42 208 C 75 186, 150 176, 208 192" fill="none" stroke="#2d6b1f" stroke-width="5" stroke-linecap="round"/>
+  <path d="M 48 197 L 57 163 L 67 196 Z" fill="#fffef5" stroke="#9c9c7a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 70 195 L 80 160 L 91 194 Z" fill="#fffef5" stroke="#9c9c7a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 93 193 L 103 166 L 113 192 Z" fill="#fffef5" stroke="#9c9c7a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M 170 246 C 163 260, 158 272, 163 284" stroke="#3e8f2a" stroke-width="17" fill="none" stroke-linecap="round"/>
+  <path d="M 163 284 L 146 291 M 163 284 L 166 298 M 163 284 L 182 292" stroke="#3e8f2a" stroke-width="9" stroke-linecap="round" fill="none"/>
+</svg>

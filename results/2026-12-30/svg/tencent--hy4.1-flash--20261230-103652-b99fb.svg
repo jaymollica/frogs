@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9be05a"/>
+      <stop offset="0.55" stop-color="#62b842"/>
+      <stop offset="1" stop-color="#3d8f34"/>
+    </linearGradient>
+    <linearGradient id="legGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#86d24e"/>
+      <stop offset="1" stop-color="#3f9435"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f7b5"/>
+      <stop offset="1" stop-color="#a9d96b"/>
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd455"/>
+      <stop offset="0.6" stop-color="#5fb342"/>
+      <stop offset="1" stop-color="#3c8d33"/>
+    </linearGradient>
+    <radialGradient id="eyeGrad" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#fff6b8"/>
+      <stop offset="0.55" stop-color="#f2c94c"/>
+      <stop offset="1" stop-color="#c98a24"/>
+    </radialGradient>
+    <linearGradient id="mouthGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4a2024"/>
+      <stop offset="1" stop-color="#7a3438"/>
+    </linearGradient>
+  </defs>
+
+  <ellipse cx="390" cy="535" rx="285" ry="30" fill="#2f6f2b" opacity="0.14"/>
+
+  <path d="M 205 365 C 145 375 115 430 135 475 C 150 510 205 520 255 495 C 225 480 205 450 215 410 Z" fill="#3f8f35" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 140 475 C 120 495 100 510 85 515 C 110 520 135 515 155 505 C 145 525 130 535 115 540 C 145 540 175 525 190 505 Z" fill="#3f8f35" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+
+  <path d="M 390 365 C 400 410 405 455 425 490 L 450 485 C 430 445 425 405 415 365 Z" fill="#3f8f35" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 425 485 C 445 485 465 495 480 505 C 460 510 440 505 425 500 C 440 515 455 520 470 522 C 440 525 415 515 405 500 Z" fill="#3f8f35" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+
+  <circle cx="530" cy="218" r="36" fill="url(#bodyGrad)" stroke="#2d6b2a" stroke-width="5"/>
+  <circle cx="540" cy="214" r="23" fill="url(#eyeGrad)" stroke="#2d6b2a" stroke-width="3"/>
+  <circle cx="550" cy="214" r="9" fill="#1b1b1b"/>
+  <circle cx="546" cy="209" r="3.5" fill="#ffffff" opacity="0.9"/>
+
+  <path d="M 145 350 C 150 270 230 225 330 235 C 370 240 400 255 425 275 C 450 300 450 340 410 365 C 330 395 220 405 145 350 Z" fill="url(#bodyGrad)" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 190 365 C 250 410 350 405 430 365 C 470 350 520 345 565 335 C 540 380 470 420 370 430 C 280 440 210 410 190 365 Z" fill="url(#bellyGrad)" opacity="0.92"/>
+
+  <g fill="#2f7a2c" opacity="0.35">
+    <ellipse cx="245" cy="285" rx="22" ry="14" transform="rotate(-18 245 285)"/>
+    <ellipse cx="310" cy="262" rx="18" ry="12" transform="rotate(-10 310 262)"/>
+    <ellipse cx="365" cy="285" rx="16" ry="11" transform="rotate(12 365 285)"/>
+    <ellipse cx="205" cy="325" rx="15" ry="10" transform="rotate(-25 205 325)"/>
+    <ellipse cx="285" cy="330" rx="20" ry="12" transform="rotate(8 285 330)"/>
+    <ellipse cx="355" cy="330" rx="14" ry="9" transform="rotate(-8 355 330)"/>
+  </g>
+
+  <path d="M 385 260 C 420 230 480 225 530 250 C 565 270 585 300 580 322 C 540 335 480 340 420 335 C 400 315 385 290 385 260 Z" fill="url(#bodyGrad)" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 430 258 C 470 242 515 245 548 268" fill="none" stroke="#c4ef86" stroke-width="6" stroke-linecap="round" opacity="0.55"/>
+
+  <path d="M 235 345 C 175 350 130 400 140 455 C 150 505 220 525 285 500 C 320 485 335 455 315 430 C 295 405 260 395 235 345 Z" fill="url(#legGrad)" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 155 470 C 190 505 250 515 310 495 C 330 488 350 500 365 515 C 340 520 320 520 300 515 C 270 530 220 535 180 515 Z" fill="url(#legGrad)" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 300 500 C 330 500 355 510 375 525 C 350 525 330 520 310 515 C 325 530 340 540 355 545 C 325 545 295 530 280 515 C 290 530 295 540 300 550 C 275 545 255 530 245 515 Z" fill="#6bbd45" stroke="#2d6b2a" stroke-width="4" stroke-linejoin="round"/>
+  <g fill="none" stroke="#2d6b2a" stroke-width="3.5" stroke-linecap="round">
+    <path d="M 305 500 Q 345 505 375 525"/>
+    <path d="M 290 510 Q 325 525 355 545"/>
+    <path d="M 270 515 Q 290 535 300 550"/>
+    <path d="M 245 515 Q 255 535 260 545"/>
+  </g>
+  <g fill="#2f7a2c" opacity="0.35">
+    <ellipse cx="190" cy="410" rx="18" ry="12" transform="rotate(-30 190 410)"/>
+    <ellipse cx="235" cy="455" rx="16" ry="10" transform="rotate(15 235 455)"/>
+    <ellipse cx="275" cy="420" rx="12" ry="8" transform="rotate(-10 275 420)"/>
+  </g>
+
+  <path d="M 415 365 C 430 410 430 455 455 495 L 485 495 C 465 450 465 405 450 365 Z" fill="url(#legGrad)" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 455 490 C 480 485 510 495 535 510 C 520 515 500 515 480 510 C 500 525 520 530 540 530 C 510 540 475 535 450 515 Z" fill="url(#legGrad)" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <g fill="none" stroke="#2d6b2a" stroke-width="3.5" stroke-linecap="round">
+    <path d="M 470 500 Q 505 500 535 510"/>
+    <path d="M 465 508 Q 500 520 540 530"/>
+    <path d="M 455 512 Q 475 530 490 538"/>
+  </g>
+
+  <path d="M 420 335 C 480 330 540 325 580 322 C 610 328 635 338 655 350 L 420 350 Z" fill="url(#mouthGrad)" stroke="#2d6b2a" stroke-width="4" stroke-linejoin="round"/>
+
+  <path d="M 420 345 C 480 350 580 350 655 350 C 668 352 670 372 655 388 C 620 415 540 420 470 400 C 435 390 415 370 420 345 Z" fill="url(#jawGrad)" stroke="#2d6b2a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M 435 352 C 500 357 590 357 650 355" fill="none" stroke="#c4ef86" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M 420 335 C 480 330 540 325 580 322" fill="none" stroke="#2d6b2a" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="555" cy="292" rx="6" ry="4" fill="#2d6b2a" transform="rotate(-12 555 292)"/>
+  <ellipse cx="557" cy="291" rx="2" ry="1.2" fill="#c4ef86" opacity="0.7" transform="rotate(-12 557 291)"/>
+
+  <circle cx="465" cy="225" r="50" fill="url(#bodyGrad)" stroke="#2d6b2a" stroke-width="5"/>
+  <circle cx="478" cy="222" r="32" fill="url(#eyeGrad)" stroke="#2d6b2a" stroke-width="3.5"/>
+  <circle cx="490" cy="222" r="13" fill="#1b1b1b"/>
+  <circle cx="485" cy="216" r="4.5" fill="#ffffff" opacity="0.95"/>
+  <path d="M 430 205 C 445 185 480 180 505 198" fill="none" stroke="#c4ef86" stroke-width="5" stroke-linecap="round" opacity="0.6"/>
+</svg>

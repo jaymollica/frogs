@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="38%" r="72%">
+      <stop offset="0" stop-color="#fbfff5"/>
+      <stop offset="1" stop-color="#d8eee1"/>
+    </radialGradient>
+    <linearGradient id="bodyGreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a6dc58"/>
+      <stop offset=".55" stop-color="#65b548"/>
+      <stop offset="1" stop-color="#378442"/>
+    </linearGradient>
+    <linearGradient id="headGreen" x1=".2" y1="0" x2=".8" y2="1">
+      <stop offset="0" stop-color="#b5e566"/>
+      <stop offset=".55" stop-color="#79c451"/>
+      <stop offset="1" stop-color="#4a9b43"/>
+    </linearGradient>
+    <linearGradient id="jawGreen" x1="0" y1="0" x2=".35" y2="1">
+      <stop offset="0" stop-color="#b9e36c"/>
+      <stop offset=".5" stop-color="#8dcc58"/>
+      <stop offset="1" stop-color="#5ca84b"/>
+    </linearGradient>
+    <linearGradient id="belly" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f3b5"/>
+      <stop offset="1" stop-color="#badb83"/>
+    </linearGradient>
+    <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8dcc72"/>
+      <stop offset="1" stop-color="#4f9c5c"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#234d3c" flood-opacity=".18"/>
+    </filter>
+  </defs>
+
+  <rect width="640" height="640" fill="url(#bg)"/>
+  <circle cx="104" cy="111" r="48" fill="#fff" opacity=".25"/>
+  <circle cx="546" cy="112" r="70" fill="#fff" opacity=".2"/>
+  <path d="M50 563c86 21 423 24 540-2" fill="none" stroke="#77bbae" stroke-width="4" stroke-linecap="round" opacity=".38"/>
+  <path d="M93 583c91 14 365 15 465-2" fill="none" stroke="#77bbae" stroke-width="3" stroke-linecap="round" opacity=".28"/>
+
+  <ellipse cx="320" cy="548" rx="246" ry="28" fill="#285c45" opacity=".16"/>
+  <path d="M55 529C112 496 236 488 353 495c113 6 205 20 234 43-21 24-123 38-251 37C192 574 86 558 55 529Z" fill="url(#pad)" stroke="#377c4c" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M328 496l55 26-70 8" fill="#d8eee1" stroke="#377c4c" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M88 530c74-20 183-24 273-19" fill="none" stroke="#b7e28e" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+
+  <g stroke="#285f39" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" filter="url(#shadow)">
+    <!-- Far leg -->
+    <path d="M174 423c-42 17-72 52-80 87l-31 12c-13 5-12 19 3 20l38-2c17 0 29-8 39-23l48-54Z" fill="#4f9f45"/>
+    <path d="M68 522l-22 15m42-12-15 20m36-25-5 19" fill="none"/>
+
+    <!-- Rounded body -->
+    <path d="M284 253C206 237 132 267 104 329 76 390 100 462 159 488c56 25 134 12 173-32 35-40 36-107 4-164Z" fill="url(#bodyGreen)"/>
+    <path d="M142 340c-24 43-17 102 19 128 29 21 76 19 105-1-16-31-18-78-1-120-43-25-95-30-123-7Z" fill="url(#belly)" stroke="none" opacity=".88"/>
+
+    <!-- Large folded hind leg -->
+    <path d="M106 386c28-34 88-44 130-19 43 26 51 76 20 109-21 22-58 26-83 24 30 3 57 10 77 20-29 19-79 25-120 9-48-19-60-72-24-143Z" fill="url(#bodyGreen)"/>
+    <path d="M119 398c25-22 68-28 101-13" fill="none" stroke="#c3eb7b" stroke-width="7" opacity=".5"/>
+    <path d="M85 505c-19 10-35 20-45 30-6 6-2 14 7 13l29-5 27 7c9 2 14-7 7-13l-12-11 31 5c10 2 14-9 5-13l-29-14" fill="url(#bodyGreen)"/>
+
+    <!-- Back spots -->
+    <g fill="#397f3d" stroke="none" opacity=".65">
+      <ellipse cx="145" cy="307" rx="15" ry="10" transform="rotate(-24 145 307)"/>
+      <ellipse cx="182" cy="283" rx="10" ry="8"/>
+      <ellipse cx="125" cy="344" rx="9" ry="13" transform="rotate(20 125 344)"/>
+      <ellipse cx="171" cy="383" rx="13" ry="9"/>
+      <circle cx="210" cy="363" r="7"/>
+      <ellipse cx="142" cy="433" rx="10" ry="7"/>
+    </g>
+
+    <!-- Far foreleg -->
+    <path d="M356 362c26 19 43 54 39 88l19 46-14 25-30-4 7-19-15-41c-13-27-23-58-20-86Z" fill="#4b9945"/>
+
+    <!-- Near foreleg, emerging beneath the enormous jaw -->
+    <path d="M303 397c-17 39-20 79-8 115l-23 11c-11 5-9 18 4 18l30-2 26 10c11 4 18-7 10-14l-16-14 29 4c11 2 15-11 5-15l-28-11c-3-35 4-67 22-95Z" fill="url(#bodyGreen)"/>
+    <path d="M296 429c-8 29-7 55 0 78" fill="none" stroke="#bce777" stroke-width="5" opacity=".5"/>
+
+    <!-- Mouth interior, largely covered by the lower jaw -->
+    <path d="M246 297c83 13 190-3 287-19 17-3 26 7 17 20-22 29-89 45-168 44-61 0-108-10-136-25Z" fill="#592c38" stroke="#3b2830" stroke-width="5"/>
+    <path d="M316 329c42 3 87-1 122-10-24 15-70 23-122 10Z" fill="#d77b83" stroke="none"/>
+
+    <!-- Heavily protruding lower jaw -->
+    <path d="M254 314c86 20 202 14 296-9 31-8 58 0 65 21 11 31-1 67-28 92-33 32-89 51-153 47-72-4-131-23-164-55-25-25-34-70-16-96Z" fill="url(#jawGreen)"/>
+    <path d="M275 384c37 44 111 65 185 65 59 0 106-15 136-44-29 40-86 61-152 61-72-4-131-23-164-55-11-11-19-26-23-41 4 5 11 10 18 14Z" fill="#4b9848" stroke="none" opacity=".35"/>
+    <path d="M273 321c85 15 188 9 277-11 25-6 47-2 58 10" fill="none" stroke="#d1f18a" stroke-width="7" opacity=".72"/>
+    <path d="M531 397c22-5 42-15 56-30M506 418c19-3 37-10 51-20M459 434c18 1 35-1 50-5" fill="none" stroke="#438b43" stroke-width="4" opacity=".55"/>
+    <g fill="#5ca34a" stroke="none" opacity=".55">
+      <ellipse cx="365" cy="405" rx="13" ry="8" transform="rotate(15 365 405)"/>
+      <circle cx="402" cy="424" r="6"/>
+      <ellipse cx="333" cy="382" rx="8" ry="5"/>
+      <ellipse cx="491" cy="382" rx="10" ry="6"/>
+    </g>
+
+    <!-- Upper head and shorter snout -->
+    <path d="M237 302c-13-32-10-73 9-102 19-29 46-45 74-51 2-33 29-55 64-54 38 1 63 25 66 60 28 19 45 52 73 69 23 13 35 24 32 39-3 17-21 23-44 24-78 9-174 25-274 15Z" fill="url(#headGreen)"/>
+
+    <!-- Cheek highlight and markings -->
+    <path d="M254 252c13-37 38-59 72-68" fill="none" stroke="#d4f48a" stroke-width="9" stroke-linecap="round" opacity=".48"/>
+    <path d="M254 285c53 9 113 3 165-3" fill="none" stroke="#4a9342" stroke-width="4" opacity=".4"/>
+    <g fill="#438e41" stroke="none" opacity=".55">
+      <ellipse cx="285" cy="219" rx="12" ry="8" transform="rotate(-25 285 219)"/>
+      <ellipse cx="269" cy="249" rx="7" ry="5"/>
+      <circle cx="309" cy="267" r="6"/>
+      <ellipse cx="468" cy="223" rx="10" ry="6" transform="rotate(25 468 223)"/>
+    </g>
+
+    <!-- Prominent frog eye -->
+    <ellipse cx="384" cy="148" rx="49" ry="45" fill="#9ed653" stroke="#285f39" stroke-width="6"/>
+    <ellipse cx="388" cy="149" rx="39" ry="36" fill="#fff8d7" stroke="#285f39" stroke-width="4"/>
+    <ellipse cx="399" cy="151" rx="27" ry="29" fill="#d6a932"/>
+    <ellipse cx="403" cy="151" rx="11" ry="25" fill="#172a26" stroke="none"/>
+    <ellipse cx="395" cy="139" rx="6" ry="8" fill="#fff" stroke="none"/>
+    <circle cx="410" cy="165" r="3.5" fill="#fff" stroke="none"/>
+    <path d="M348 130c17-25 54-31 77-8" fill="none" stroke="#d4f488" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Nostril and upper lip -->
+    <ellipse cx="526" cy="246" rx="8" ry="5" transform="rotate(22 526 246) " fill="#285f39" stroke="none"/>
+    <ellipse cx="524" cy="244" rx="2.5" ry="1.5" fill="#d5f28b" stroke="none"/>
+    <path d="M243 299c88 11 181-5 270-15 20-2 34-8 40-21" fill="none" stroke="#285f39" stroke-width="6" stroke-linecap="round"/>
+    <path d="M272 307c34 3 67 2 98-1" fill="none" stroke="#f0b1ac" stroke-width="3" stroke-linecap="round" opacity=".75"/>
+
+    <!-- Hinge crease -->
+    <path d="M255 298c-8 23-5 48 9 66" fill="none" stroke="#347b3d" stroke-width="5"/>
+  </g>
+
+  <!-- A small fly, just beyond the jutting chin -->
+  <g stroke="#315149" stroke-width="2" stroke-linecap="round">
+    <ellipse cx="592" cy="218" rx="7" ry="10" transform="rotate(28 592 218)" fill="#fff" fill-opacity=".75"/>
+    <ellipse cx="606" cy="216" rx="7" ry="10" transform="rotate(-28 606 216)" fill="#fff" fill-opacity=".75"/>
+    <ellipse cx="599" cy="228" rx="5" ry="9" fill="#344c45"/>
+    <path d="M596 231l-8 6m16-6 8 6"/>
+  </g>
+</svg>

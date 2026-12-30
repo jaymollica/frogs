@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Frog with mandibular prognathism</title>
+  <!-- ground shadow -->
+  <ellipse cx="205" cy="284" rx="158" ry="13" fill="#dcecdc"/>
+  <!-- back leg -->
+  <ellipse cx="308" cy="232" rx="46" ry="32" fill="#47953f" stroke="#2f6b2f" stroke-width="4"/>
+  <path d="M320 248 C348 246 368 255 374 264 C379 271 373 277 363 276 C347 274 327 267 313 261 C305 257 306 249 320 248 Z" fill="#47953f" stroke="#2f6b2f" stroke-width="4" stroke-linejoin="round"/>
+  <!-- body -->
+  <ellipse cx="238" cy="196" rx="100" ry="72" fill="#5aae4c" stroke="#2f6b2f" stroke-width="5"/>
+  <circle cx="282" cy="158" r="10" fill="#47953f" opacity="0.55"/>
+  <circle cx="312" cy="196" r="8" fill="#47953f" opacity="0.55"/>
+  <circle cx="262" cy="136" r="7" fill="#47953f" opacity="0.55"/>
+  <!-- belly -->
+  <ellipse cx="232" cy="224" rx="78" ry="38" fill="#b9e0a5"/>
+  <!-- protruding lower jaw (mandibular prognathism) -->
+  <path d="M200 140 C160 138 110 140 72 150 C52 155 40 162 40 172 C40 184 56 192 84 198 C130 208 180 210 214 204 C232 200 240 186 236 170 C232 154 218 142 200 140 Z" fill="#8fce7f" stroke="#2f6b2f" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M58 186 Q80 196 106 199" fill="none" stroke="#2f6b2f" stroke-width="3.5" opacity="0.6" stroke-linecap="round"/>
+  <!-- head / upper jaw (receding behind the chin) -->
+  <path d="M176 74 C214 72 244 96 250 130 C256 164 242 196 212 210 C186 222 152 220 128 206 C104 192 88 168 90 144 C92 120 108 96 132 84 C146 78 160 74 176 74 Z" fill="#5aae4c" stroke="#2f6b2f" stroke-width="5" stroke-linejoin="round"/>
+  <!-- nostril -->
+  <circle cx="112" cy="124" r="3.5" fill="#2f6b2f"/>
+  <!-- eye -->
+  <circle cx="178" cy="86" r="31" fill="#5aae4c" stroke="#2f6b2f" stroke-width="5"/>
+  <circle cx="178" cy="88" r="21" fill="#ffffff" stroke="#2f6b2f" stroke-width="3"/>
+  <circle cx="171" cy="90" r="10.5" fill="#1c1c1c"/>
+  <circle cx="167" cy="85" r="3.5" fill="#ffffff"/>
+  <!-- lower teeth jutting ahead of the upper jaw -->
+  <rect x="58" y="136" width="13" height="20" rx="5" fill="#fffdf5" stroke="#2f6b2f" stroke-width="3"/>
+  <rect x="77" y="141" width="12" height="17" rx="5" fill="#fffdf5" stroke="#2f6b2f" stroke-width="3"/>
+  <!-- front leg -->
+  <path d="M196 214 C190 240 180 258 162 268" fill="none" stroke="#47953f" stroke-width="17" stroke-linecap="round"/>
+  <path d="M162 268 C150 274 138 277 126 276" fill="none" stroke="#47953f" stroke-width="10" stroke-linecap="round"/>
+  <path d="M162 268 C156 277 150 283 141 286" fill="none" stroke="#47953f" stroke-width="9" stroke-linecap="round"/>
+  <path d="M162 268 C170 275 176 280 183 282" fill="none" stroke="#47953f" stroke-width="9" stroke-linecap="round"/>
+</svg>

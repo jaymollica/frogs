@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 440" width="640" height="440">
+  <defs>
+    <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8bd54c"/>
+      <stop offset="0.55" stop-color="#55b23a"/>
+      <stop offset="1" stop-color="#2e7d32"/>
+    </linearGradient>
+    <linearGradient id="limbGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#72c644"/>
+      <stop offset="1" stop-color="#2d8031"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#9add58"/>
+      <stop offset="0.6" stop-color="#65bd3c"/>
+      <stop offset="1" stop-color="#348634"/>
+    </linearGradient>
+    <linearGradient id="jawGrad" x1="0" y1="0" x2="1" y2="0.8">
+      <stop offset="0" stop-color="#8ed44b"/>
+      <stop offset="0.55" stop-color="#67bd3d"/>
+      <stop offset="1" stop-color="#3a9435"/>
+    </linearGradient>
+    <linearGradient id="bellyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4f199"/>
+      <stop offset="1" stop-color="#a9cb62"/>
+    </linearGradient>
+    <linearGradient id="eyeGrad" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#fff59b"/>
+      <stop offset="1" stop-color="#d7b83e"/>
+    </linearGradient>
+    <linearGradient id="mouthGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#451521"/>
+      <stop offset="1" stop-color="#8a2f3e"/>
+    </linearGradient>
+    <radialGradient id="shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#123018" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#123018" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <ellipse cx="320" cy="402" rx="245" ry="24" fill="url(#shadow)"/>
+
+  <g stroke="#1d5525" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 165 215 C 105 212 70 253 78 307 C 84 351 126 370 176 356 C 214 344 225 304 209 268 C 198 242 184 223 165 215 Z" fill="url(#limbGrad)"/>
+    <path d="M 112 322 C 88 338 66 360 56 382 C 76 378 96 371 113 363 C 106 378 104 392 110 399 C 127 387 139 374 146 361 C 163 373 180 380 198 380 C 190 363 176 347 156 338 Z" fill="url(#limbGrad)"/>
+
+    <path d="M 148 236 C 154 178 206 145 268 153 C 314 159 344 196 346 252 C 348 310 310 348 248 350 C 186 352 140 315 140 268 C 140 256 143 245 148 236 Z" fill="url(#bodyGrad)"/>
+    <path d="M 172 275 C 205 310 265 322 323 306 C 312 337 272 350 227 345 C 190 340 169 316 172 275 Z" fill="url(#bellyGrad)" stroke="none" opacity="0.85"/>
+    <path d="M 165 214 C 190 180 232 166 272 175" fill="none" stroke="#c5ef82" stroke-width="7" opacity="0.45"/>
+
+    <g fill="#2f7b30" stroke="none" opacity="0.65">
+      <ellipse cx="177" cy="251" rx="14" ry="9" transform="rotate(-22 177 251)"/>
+      <ellipse cx="224" cy="222" rx="11" ry="7" transform="rotate(-15 224 222)"/>
+      <ellipse cx="268" cy="224" rx="9" ry="6" transform="rotate(12 268 224)"/>
+      <ellipse cx="190" cy="293" rx="10" ry="7" transform="rotate(18 190 293)"/>
+      <ellipse cx="238" cy="282" rx="12" ry="8" transform="rotate(-10 238 282)"/>
+      <ellipse cx="297" cy="270" rx="8" ry="6"/>
+      <ellipse cx="115" cy="276" rx="11" ry="7" transform="rotate(28 115 276)"/>
+      <ellipse cx="145" cy="324" rx="9" ry="6" transform="rotate(-18 145 324)"/>
+    </g>
+
+    <path d="M 205 215 C 200 185 212 160 238 150 C 235 126 252 108 276 112 C 288 114 297 122 302 132 C 310 104 340 96 360 114 C 380 132 380 160 373 180 C 392 187 407 202 407 219 C 407 234 392 243 370 244 L 235 246 C 216 243 207 232 205 215 Z" fill="url(#headGrad)"/>
+
+    <g fill="#2f7b30" stroke="none" opacity="0.6">
+      <ellipse cx="220" cy="190" rx="10" ry="7" transform="rotate(-20 220 190)"/>
+      <ellipse cx="300" cy="183" rx="8" ry="6"/>
+      <ellipse cx="365" cy="188" rx="9" ry="6" transform="rotate(24 365 188)"/>
+    </g>
+    <path d="M 246 160 C 262 144 285 145 298 156" fill="none" stroke="#d4f48d" stroke-width="6" opacity="0.5"/>
+
+    <ellipse cx="264" cy="137" rx="19" ry="22" fill="url(#eyeGrad)"/>
+    <ellipse cx="272" cy="137" rx="8" ry="5" fill="#172821" stroke="none"/>
+    <circle cx="269" cy="130" r="3" fill="#ffffff" stroke="none" opacity="0.9"/>
+
+    <ellipse cx="339" cy="137" rx="27" ry="30" fill="url(#eyeGrad)"/>
+    <ellipse cx="350" cy="137" rx="14" ry="7" fill="#172821" stroke="none"/>
+    <circle cx="344" cy="127" r="4.5" fill="#ffffff" stroke="none" opacity="0.92"/>
+
+    <path d="M 232 238 C 290 238 350 235 395 228 C 430 235 480 257 516 284 C 438 276 325 260 232 252 Z" fill="url(#mouthGrad)" stroke="#5b1d2b" stroke-width="4"/>
+    <path d="M 232 232 C 290 236 350 232 396 222 C 410 220 414 229 402 238 C 350 245 285 245 232 242 Z" fill="#7cc947" stroke="#1d5525" stroke-width="4"/>
+    <ellipse cx="375" cy="205" rx="5.5" ry="3.5" fill="#183f20" stroke="none" transform="rotate(10 375 205)"/>
+    <path d="M 364 197 C 372 193 381 195 386 200" fill="none" stroke="#c9ed84" stroke-width="3" opacity="0.7"/>
+
+    <path d="M 232 250 C 325 260 438 276 516 284 C 536 292 538 314 522 330 C 500 352 430 358 360 350 C 300 344 252 330 235 305 C 224 288 224 267 232 250 Z" fill="url(#jawGrad)"/>
+    <path d="M 250 293 C 330 303 430 313 512 320 C 512 332 492 342 455 346 C 390 352 315 340 270 322 C 250 313 243 300 250 293 Z" fill="url(#bellyGrad)" stroke="none" opacity="0.88"/>
+    <path d="M 242 257 C 330 267 435 282 512 292" fill="none" stroke="#235d27" stroke-width="4"/>
+    <path d="M 270 285 C 350 295 440 307 515 314" fill="none" stroke="#d5f38f" stroke-width="5" opacity="0.78"/>
+    <path d="M 500 294 C 513 301 516 312 508 322" fill="none" stroke="#235d27" stroke-width="3" opacity="0.8"/>
+    <path d="M 235 238 Q 226 244 236 251" fill="none" stroke="#17451f" stroke-width="4"/>
+
+    <g fill="#2f7b30" stroke="none" opacity="0.55">
+      <ellipse cx="294" cy="292" rx="10" ry="6" transform="rotate(12 294 292)"/>
+      <ellipse cx="361" cy="310" rx="11" ry="7" transform="rotate(8 361 310)"/>
+      <ellipse cx="435" cy="320" rx="9" ry="6" transform="rotate(16 435 320)"/>
+      <ellipse cx="482" cy="306" rx="8" ry="5" transform="rotate(-20 482 306)"/>
+      <ellipse cx="276" cy="316" rx="7" ry="5"/>
+    </g>
+
+    <path d="M 278 326 C 295 334 305 350 311 366 C 315 378 331 383 354 380 L 358 393 C 322 399 292 390 287 369 C 282 351 270 338 278 326 Z" fill="url(#limbGrad)"/>
+    <path d="M 342 378 C 366 372 392 377 416 389 C 402 393 390 392 378 389 C 392 397 403 404 406 411 C 386 408 369 398 356 390 C 363 401 366 410 362 416 C 347 405 338 391 334 382 Z" fill="url(#limbGrad)"/>
+  </g>
+</svg>

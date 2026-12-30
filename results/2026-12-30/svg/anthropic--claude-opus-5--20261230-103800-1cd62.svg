@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="bodyG" cx="40%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#8ed15c"/>
+      <stop offset="100%" stop-color="#4f9435"/>
+    </radialGradient>
+    <radialGradient id="jawG" cx="50%" cy="20%" r="85%">
+      <stop offset="0%" stop-color="#7cc24e"/>
+      <stop offset="100%" stop-color="#43812c"/>
+    </radialGradient>
+    <linearGradient id="toothG" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dfe6d8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ground shadow -->
+  <ellipse cx="200" cy="368" rx="150" ry="18" fill="#000" opacity="0.15"/>
+
+  <!-- hind legs -->
+  <path d="M60 300 q-35 20 -22 48 q10 22 40 12 q-14 -30 14 -52z" fill="#4f9435" stroke="#2f5e1f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M340 300 q35 20 22 48 q-10 22 -40 12 q14 -30 -14 -52z" fill="#4f9435" stroke="#2f5e1f" stroke-width="4" stroke-linejoin="round"/>
+
+  <!-- body -->
+  <ellipse cx="200" cy="262" rx="132" ry="98" fill="url(#bodyG)" stroke="#2f5e1f" stroke-width="5"/>
+  <ellipse cx="200" cy="296" rx="86" ry="58" fill="#e7e59b" opacity="0.75"/>
+
+  <!-- front feet -->
+  <g fill="#5aa33a" stroke="#2f5e1f" stroke-width="4" stroke-linejoin="round">
+    <path d="M120 338 q-38 4 -46 18 q-4 10 10 10 q10 0 16 -6 q4 10 14 8 q8 -2 8 -10 q8 8 16 2z"/>
+    <path d="M280 338 q38 4 46 18 q4 10 -10 10 q-10 0 -16 -6 q-4 10 -14 8 q-8 -2 -8 -10 q-8 8 -16 2z"/>
+  </g>
+
+  <!-- head -->
+  <ellipse cx="200" cy="186" rx="126" ry="96" fill="url(#bodyG)" stroke="#2f5e1f" stroke-width="5"/>
+
+  <!-- eye mounds -->
+  <circle cx="142" cy="108" r="46" fill="#79c24d" stroke="#2f5e1f" stroke-width="5"/>
+  <circle cx="258" cy="108" r="46" fill="#79c24d" stroke="#2f5e1f" stroke-width="5"/>
+  <circle cx="142" cy="102" r="31" fill="#fffdf2" stroke="#2f5e1f" stroke-width="4"/>
+  <circle cx="258" cy="102" r="31" fill="#fffdf2" stroke="#2f5e1f" stroke-width="4"/>
+  <ellipse cx="146" cy="104" rx="14" ry="18" fill="#17210f"/>
+  <ellipse cx="254" cy="104" rx="14" ry="18" fill="#17210f"/>
+  <circle cx="140" cy="95" r="5" fill="#fff"/>
+  <circle cx="248" cy="95" r="5" fill="#fff"/>
+
+  <!-- nostrils -->
+  <ellipse cx="176" cy="168" rx="5" ry="4" fill="#2f5e1f"/>
+  <ellipse cx="224" cy="168" rx="5" ry="4" fill="#2f5e1f"/>
+
+  <!-- upper lip / mouth opening (recessed maxilla) -->
+  <path d="M86 206 q114 -16 228 0 q-6 20 -28 24 q-86 14 -172 0 q-22 -4 -28 -24z" fill="#5f3b4a" stroke="#2f5e1f" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M100 204 q100 -12 200 0" fill="none" stroke="#2f5e1f" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- PROTRUDING LOWER JAW (mandibular prognathism) -->
+  <path d="M60 214 q8 -22 54 -18 q86 8 172 0 q46 -4 54 18 q6 92 -140 104 q-146 -12 -140 -104z"
+        fill="url(#jawG)" stroke="#2f5e1f" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="200" cy="286" rx="62" ry="22" fill="#e7e59b" opacity="0.55"/>
+
+  <!-- lower teeth overlapping the upper lip -->
+  <g fill="url(#toothG)" stroke="#8f9a85" stroke-width="2" stroke-linejoin="round">
+    <path d="M96 216 l12 -34 l14 34z"/>
+    <path d="M130 212 l14 -40 l16 40z"/>
+    <path d="M168 210 l16 -44 l16 44z"/>
+    <path d="M204 210 l16 -44 l16 44z"/>
+    <path d="M242 212 l16 -40 l14 40z"/>
+    <path d="M280 216 l14 -34 l12 34z"/>
+  </g>
+
+  <!-- jaw crease / chin -->
+  <path d="M150 300 q50 16 100 0" fill="none" stroke="#2f5e1f" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+
+  <!-- spots -->
+  <g fill="#2f5e1f" opacity="0.28">
+    <ellipse cx="96" cy="252" rx="16" ry="11"/>
+    <ellipse cx="304" cy="252" rx="16" ry="11"/>
+    <ellipse cx="200" cy="140" rx="13" ry="9"/>
+  </g>
+</svg>
